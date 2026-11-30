@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-01",
+  "format": "summary",
+  "points": [
+    "Anthropic 把下一代模型预训练推迟至少六周，100 多名员工转入安全团队，CEO Dario Amodei 提出含政府阻断发布权的立法原则。",
+    "AWS 发布 Quick Docs、Quick Sheets、Quick Slides，12 月起推送，内置 agent 直接对标 Microsoft 365 与 Google Workspace。",
+    "36氪热榜：杭州壹横壹竖的 AI 漫剧播放量逼近 20 亿，9 月进账 50 万元、工资与算力支出超 100 万元，团队从 100 多人缩到 30 余人。"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "Anthropic 将下一代模型预训练推迟至少六周，同期把 100 多名员工调往安全团队；Dario Amodei 提出 AI 立法五项原则，要求政府有权阻断模型发布（TechCrunch）",
+        "OpenAI 表示宁可没有超级智能，也不要一个从人类手中夺走控制权的超级智能；Sam Altman 与 Greg Brockman 同日呼吁限制超级智能，但未提政府角色与执行机制（The Decoder）",
+        "密码学研究者 Nadim Kobeissi 披露，Anthropic 用 Claude 在抗量子的格基加密方案 ML-KEM、Falcon 与 ML-DSA 中找到潜在缺陷，目前只影响量子计算机场景（The Decoder）",
+        "OpenAI 博客：GPT-6 模型用推理与代码设计蛋白质结构与序列，实验室在五个靶点观察到结合证据"
+      ],
+      "insights": [
+        "两家头部实验室在同一周讲「放慢」，一家给出可执行的立法条款，一家只给立场表态，安全叙事同时在承担竞争定位的功能",
+        "模型能力开始溢出到蛋白质设计、密码分析这类专业领域，验收标准从跑排行榜变成实验室复现与同行复核"
+      ],
+      "actions": [
+        "把供应商的模型发布节奏写进项目排期假设，别把「下季度会有更强模型」当成既定前提",
+        "模型给出的专业结论先拿到可复核证据链，再决定是否进入正式流程"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "The Verge：AWS 发布 Quick Docs、Quick Sheets 与 Quick Slides，12 月起推送，官方称内置 agent 能主动写入和整理文档、表格与幻灯片",
+        "Amazon 以 75 亿美元收购 Decart，用意是提升自家 Trainium 芯片的推理效率；The Decoder 称 Amazon 计划从 2027 年底起向外部数据中心直售 Trainium（TechCrunch）",
+        "AWS 博客：Amazon Bedrock 推出 Trusted Access API，用一个入口发现、申请并加入模型供应商计划，首批是 Anthropic 的 Enterprise Frontier Safeguards 与 Enterprise Data Controls",
+        "iFood 在 15000 个代码仓库里规模化部署编码 agent；Latent Space 访谈 Canva AI 研究负责人，介绍其自研的 Craft 与 Brush 两个图像模型（OpenAI 客户案例）"
+      ],
+      "insights": [
+        "办公套件里的 agent 直接读写业务文档之后，采购评估的重点从功能清单转向它能拿到哪些数据、留不留审计轨迹",
+        "一边收购软件压缩芯片成本、一边对外直售自家芯片，说明算力竞争正从抢卡转向验证单位推理成本"
+      ],
+      "actions": [
+        "试点 AI 办公套件先给一个部门开只读权限，观察它生成的内容能否回溯到原始来源",
+        "模型供应商的数据条款通过统一入口登记，比逐家签合同更容易对齐合规口径"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "杭州壹横壹竖从真人短剧转做 AI 漫剧，首部作品在红果漫剧榜连霸八天；9 月进账 50 万元，工资与算力支出超过 100 万元，百人团队一月内缩到 30 余人（36氪热榜）",
+        "Simon Willison 引纽约时报报道：纽约时报提醒摄影师不要为 AI 功能升级 Photoshop，升级条款涉及作品授权",
+        "The Verge：42 位州检察长联名要求阻止 Character.AI 在破产程序中出售用户聊天记录"
+      ],
+      "insights": [
+        "播放量冲到近 20 亿仍撑不住现金流，AI 压低制作成本的同时抬高了内容供给，单条作品的分成被摊薄",
+        "工具方开始用升级条款回收素材使用权，创作者的议价点落在可核验的原创过程与未公开的原始文件"
+      ],
+      "actions": [
+        "做 AI 内容先算清单条制作成本与平台分成，再决定团队规模",
+        "上传作品前读一遍工具的 AI 训练条款，保留未上传的工程文件作为权属证据"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "punkpeye/awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "stars": "99K",
+      "track": "AI产业技术",
+      "note": "按用途分类的 MCP 服务端目录，收录上千个可接入模型的文件、数据库、搜索与办公工具。",
+      "why": "给 agent 配外部工具时先在这里按场景筛，能省掉自己写协议层的工作。"
+    },
+    {
+      "repo": "apache/doris",
+      "url": "https://github.com/apache/doris",
+      "stars": "16K",
+      "track": "企业AI应用",
+      "note": "实时分析型数据库，支持高并发点查与混合检索，官方定位是给 AI agent 提供实时数据底座。",
+      "why": "要让 agent 查业务数据又不拖慢线上库，先看它的物化视图与联邦查询能否覆盖你的查询模式。"
+    },
+    {
+      "repo": "shanliuling/dsh-image-gen",
+      "url": "https://github.com/shanliuling/dsh-image-gen",
+      "stars": "2K",
+      "track": "内容创作",
+      "note": "在对话里生成、编辑、对比图像的工作台，内置 500+ 提示词、图库与多模型工作流，可接 ComfyUI。",
+      "why": "做图先固定一组提示词与模型组合跑对照，把可复用的出图参数沉淀成自己的模板。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "第一批靠 AI 短剧发财的人，已经被裁员了",
+      "url": "https://www.36kr.com/p/4091435677940358",
+      "source": "36氪热榜",
+      "reason": "壹横壹竖的账本：一部剧播放量逼近 20 亿，9 月进账 50 万元，工资加算力支出 100 多万元，一个月内百人团队只剩 30 多人",
+      "why": "想把 AI 内容当生意，先把单条成本与平台分成算清楚，再决定要不要扩团队。"
+    },
+    {
+      "title": "最先被 AI 淘汰的，可能正是最早用 AI 跑通生意的人",
+      "url": "https://www.huxiu.com/article/4909713.html",
+      "source": "虎嗅",
+      "reason": "作者「不懂经」提出悖论：最早用 AI 跑通副业的人，做的事最容易被同样的工具复制，先发优势最先消失",
+      "why": "把自己流程里靠判断与关系的那部分单独沉淀，别只留下谁都能复制的工具链。"
+    },
+    {
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "source": "Simon Willison",
+      "reason": "作者把过去十二个月拆成三个能力拐点，逐个说明拐点之后哪些旧做法不再成立",
+      "why": "对照自己团队的工作流，找出还停在拐点之前的环节。"
+    }
+  ],
+  "consensus": {
+    "text": "这一轮动作指向同一条判断：能力越接近关键流程，能否被采用就越取决于边界能否被外部核验，而不是模型本身有多强。",
+    "quotes": [
+      "TechCrunch 报道 Anthropic 把下一代模型预训练推迟六周、100 多名员工转入安全团队，并称 1 月前未达安全标准将继续延后",
+      "TechCrunch 报道 Amazon 以 75 亿美元收购 Decart，用于提升 Trainium 芯片的推理效率",
+      "IT之家报道英伟达扩大国家安全与出口管制合规项目，并新设首席合规官"
+    ]
+  },
+  "division": {
+    "text": "分歧在于刹车由谁踩：一方要把门槛写进法律、由政府阻断发布，一方只接受企业内部等待期，还有人认为根本不该减速。",
+    "quotes": [
+      "TechCrunch 报道 Dario Amodei 提出立法，赋予政府阻止模型发布的权力",
+      "TechCrunch 报道 Sam Altman 与 Greg Brockman 呼吁限制超级智能，但未提出政府角色与执行机制",
+      "36氪热榜报道前 OpenAI 研究员 Leopold Aschenbrenner 在 167 页内部信中称除 Anthropic 外其他科技公司都是输家"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-01T07:10"
+}
