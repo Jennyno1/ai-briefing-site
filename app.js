@@ -73,7 +73,10 @@
     // 兼容两种来源写法：尾部「（来源）」与尾部「— 来源」（md 生成侧迁移时解析器不用动）
     // 破折号形态要求「—  + 空格」，避免把结尾的连字符数字（如 2026-09）误当来源
     var m = /（([^（）]{1,60})）\s*$/.exec(text) || /[—–]{1,2}\s+([^—–]{1,60})\s*$/.exec(text);
-    if (m) return { body: text.slice(0, m.index).trim(), source: m[1].trim() };
+    // Only an identifiable publication/official channel is a source, never a qualifier.
+    if (m && /(?:TechCrunch|The Decoder|The Verge|Latent Space|Simon Willison|36氪|量子位|虎嗅|知乎|IT之家|机器之心|OpenAI|Anthropic|Google|AWS|阿里云|arXiv|Hugging Face|Product Hunt|Reuters|Bloomberg|路透|官方博客|官方公告|研究论文)/i.test(m[1]) && !/^(?:推断|分析|判断|预测|建议)$/.test(m[1].trim())) {
+      return { body: text.slice(0, m.index).trim(), source: m[1].trim() };
+    }
     return { body: text, source: '' };
   }
 
@@ -85,7 +88,7 @@
     var list = cleanList(items);
     if (!list.length) return '';
     var itemsHtml = list.map(function (it) {
-      var parts = splitSource(String(it));
+      var parts = kind === 'news' ? splitSource(String(it)) : { body: String(it), source: '' };
       var meta = parts.source ? '<div class="item-meta">来源：' + esc(parts.source) + '</div>' : '';
       return '<div class="item"><div class="item-body">' + esc(parts.body) + '</div>' + meta + '</div>';
     }).join('');

@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-30",
-  "format": "summary",
-  "points": [
-    "36氪热榜：黎曼猜想的 7.6 万行 Lean 证明通过 MIT 与滑铁卢大学独立验证，794 个模块零拒绝。",
-    "The Decoder 引 Stripe 数据：黑五 AI 购物代理交易量较上次纪录增 36%，有用户让代理花掉超 1 万美元。",
-    "TechCrunch：CrowdStrike 宣布以 440 亿美元收购 Zscaler，称合并后更好支持客户使用 AI agents。"
-  ],
-  "tracks": [
-    {
-      "key": "ai_tech",
-      "emoji": "❶",
-      "name": "AI产业技术",
-      "news": [
-        "36氪热榜：黎曼猜想的 7.6 万行 Lean 形式化证明通过 MIT 与滑铁卢大学独立验证，794 个模块全部编译成功",
-        "Latent Space：Gemini 4 Neon 在 LiveBench 上超过 Astra 与 Fable，并把 TS Rust 基准的运行时间缩短 48.6%",
-        "Simon Willison：Z.ai 发布 GLM-5.4，这是其首个采用循环 Transformer 架构的模型，主打通用编码",
-        "阿里云：Qwen4-Max 旗舰模型发布，官方博客说明其能力边界"
-      ],
-      "insights": [
-        "数学证明开始批量产出后，验证成本从「找人读」转移到「跑编译器」，人的判断退到选题与建模这一步（推断）",
-        "新架构与新旗舰同期发布，说明竞争重心从参数规模转向单位算力能换到多少可用能力（推断）"
-      ],
-      "actions": [
-        "跟进开源模型时先用自己的代码库跑基准，别只看榜单名次",
-        "需要长链条推理的场景，把验证做成可重跑的脚本，别依赖人工抽查"
-      ]
-    },
-    {
-      "key": "enterprise_ai",
-      "emoji": "❷",
-      "name": "企业AI应用",
-      "news": [
-        "TechCrunch：CrowdStrike 以 440 亿美元收购 Zscaler，称合并后更好支持企业客户使用 AI agents",
-        "OpenAI 客户案例：Richpanel 用 GPT-6 Astra、GPT-6.1 Sol 与 GPT-6 Luna 分环节支撑客服，30 天自动化 50% 工作量",
-        "TechCrunch：OpenAI 合并 Chat 与 Work 体验，改用单一用量计量，重度用户可能更早触达上限",
-        "IT之家：阿里 Qoder IDE V1.42 恢复手机远程控制，可在手机上查看进度、确认与追加指令"
-      ],
-      "insights": [
-        "客服案例按对话、工具、流程拆成三个型号，说明企业采购正在按任务难度分档付费（推断）",
-        "安全厂商用并购补齐 agent 的身份与访问控制，说明 agent 落地先撞上权限边界（推断）"
-      ],
-      "actions": [
-        "评估客服自动化先定哪些环节必须留人工，再按环节选模型档位",
-        "给 agent 开权限先按最小集跑一轮，记录它实际访问了什么再放开"
-      ]
-    },
-    {
-      "key": "content_creation",
-      "emoji": "❸",
-      "name": "内容创作",
-      "news": [
-        "虎嗅：Artificial Analysis 测试显示 Claude Fable 5.2 回复长度缩短 43%，英文长破折号用量下降 99%",
-        "36氪：多个国外社交平台上线过滤工具，让用户屏蔽 AI 生成内容",
-        "虎嗅：Media Partners Asia 预计 2026 年中国以外微短剧市场约 36 亿美元，2031 年达 95 亿美元",
-        "Simon Willison：前沿模型用代码生成插画，比专用图像模型更实用"
-      ],
-      "insights": [
-        "平台开始给用户「屏蔽 AI」的开关，创作者的可辨识度比产出速度更值钱（推断）",
-        "短剧靠 AI 压低成本之后，竞争会回到题材与本地化（推断）"
-      ],
-      "actions": [
-        "发布前扫一遍自己的稿子有没有模型味句式，比如成串破折号与固定过渡词",
-        "系列内容留可核验的真人痕迹，比如现场照片与手写过程"
-      ]
-    }
-  ],
-  "github": [
-    {
-      "repo": "PrefectHQ/fastmcp",
-      "url": "https://github.com/PrefectHQ/fastmcp",
-      "stars": "29K",
-      "track": "AI产业技术",
-      "note": "用 Python 快速构建 MCP 服务端与客户端的框架，工具、资源和提示词按类型声明，省掉手写协议层。",
-      "why": "想把内部系统接给模型调用，先用它包一个只读接口，跑通鉴权再扩到写操作。"
-    },
-    {
-      "repo": "rocketride-org/rocketride-server",
-      "url": "https://github.com/rocketride-org/rocketride-server",
-      "stars": "20K",
-      "track": "企业AI应用",
-      "note": "基于 C++ 的 AI 运行时，定位是承载可长期运行、可测试、可发布的生产级 agent。",
-      "why": "自建 agent 服务前先看它的持久运行与发布流程，判断自己的运维能力够不够接。"
-    },
-    {
-      "repo": "cclank/lanshu-create-ai-presenter-video",
-      "url": "https://github.com/cclank/lanshu-create-ai-presenter-video",
-      "stars": "3K",
-      "track": "内容创作",
-      "note": "面向 Codex 的技能包，用脚本和授权的主播形象生成可核验的 AI 口播视频。",
-      "why": "要做口播内容，先用同一段稿子跑两条，检查口型与素材授权信息是否随成片留存。"
-    }
-  ],
-  "reading": [
-    {
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://www.36kr.com/p/4089413855164800",
-      "source": "36氪热榜",
-      "reason": "两组研究者各自从头编译同一份 7.6 万行 Lean 代码，再核对它证明了哪些定理、依赖哪些公理",
-      "why": "想判断机器产出的数学结果可信到什么程度，这篇给了可复制的验证流程。"
-    },
-    {
-      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "source": "The Decoder",
-      "reason": "Stripe 的黑五数据：AI 购物代理交易量比此前纪录高 36%，消费额环比接近翻倍，三分之一用户首次使用",
-      "why": "做电商的可以先看代理下单的品类分布，判断自己要不要开放 agent 通道。"
-    },
-    {
-      "title": "Claude戒掉了99%的破折号，人类却开始染上「AI味」",
-      "url": "https://www.huxiu.com/article/4909309.html",
-      "source": "虎嗅",
-      "reason": "Artificial Analysis 的对比测试：Claude Fable 5.2 回复更短、破折号几乎清零，反过来成了识别人类写作的线索",
-      "why": "改稿时重点删成串破折号与固定过渡词，比换同义词更能去掉模型味。"
-    }
-  ],
-  "consensus": {
-    "text": "三条事件指向同一条判断：当产出速度超过人工核验速度，决定结果的是验证流程和权限边界能不能真正执行。",
-    "quotes": [
-      "36氪热榜报道黎曼猜想的 7.6 万行 Lean 证明通过 MIT 与滑铁卢大学独立验证，794 个模块零拒绝",
-      "The Decoder 引用 Stripe 数据称黑五 AI 购物代理交易量较上次纪录增 36%，消费额较前一周接近翻倍",
-      "TechCrunch 报道 CrowdStrike 以 440 亿美元收购 Zscaler，称合并后更好支持客户使用 AI agents"
-    ]
+ "date": "2026-11-30",
+ "format": "summary",
+ "points": [
+  "36氪热榜：黎曼猜想的 7.6 万行 Lean 证明通过 MIT 与滑铁卢大学独立验证，794 个模块零拒绝。",
+  "The Decoder 引 Stripe 数据：黑五 AI 购物代理交易量较上次纪录增 36%，有用户让代理花掉超 1 万美元。",
+  "TechCrunch：CrowdStrike 宣布以 440 亿美元收购 Zscaler，称合并后更好支持客户使用 AI agents。"
+ ],
+ "tracks": [
+  {
+   "key": "ai_tech",
+   "emoji": "❶",
+   "name": "AI产业技术",
+   "news": [
+    "黎曼猜想的 7.6 万行 Lean 形式化证明通过 MIT 与滑铁卢大学独立验证，794 个模块全部编译成功（36氪热榜）",
+    "Gemini 4 Neon 在 LiveBench 上超过 Astra 与 Fable，并把 TS Rust 基准的运行时间缩短 48.6%（Latent Space）",
+    "Z.ai 发布 GLM-5.4，这是其首个采用循环 Transformer 架构的模型，主打通用编码（Simon Willison）",
+    "阿里云：Qwen4-Max 旗舰模型发布，官方博客说明其能力边界"
+   ],
+   "insights": [
+    "数学证明开始批量产出后，验证成本从「找人读」转移到「跑编译器」，人的判断退到选题与建模这一步（推断）",
+    "新架构与新旗舰同期发布，说明竞争重心从参数规模转向单位算力能换到多少可用能力（推断）"
+   ],
+   "actions": [
+    "跟进开源模型时先用自己的代码库跑基准，别只看榜单名次",
+    "需要长链条推理的场景，把验证做成可重跑的脚本，别依赖人工抽查"
+   ]
   },
-  "division": {
-    "text": "分歧在于选择权该放在哪一端：一方继续开放模型与生成能力，一方把过滤与分发控制收到平台手里。",
-    "quotes": [
-      "Simon Willison 介绍 Z.ai 的 GLM-5.4，采用循环 Transformer 架构并开放给开发者使用",
-      "36氪报道多个国外社交平台上线过滤工具，让用户屏蔽 AI 生成内容",
-      "The Verge 报道 Google 提交名为 My Channel 的个性化 AI 视频信息流专利，该专利已被驳回"
-    ]
+  {
+   "key": "enterprise_ai",
+   "emoji": "❷",
+   "name": "企业AI应用",
+   "news": [
+    "CrowdStrike 以 440 亿美元收购 Zscaler，称合并后更好支持企业客户使用 AI agents（TechCrunch）",
+    "Richpanel 用 GPT-6 Astra、GPT-6.1 Sol 与 GPT-6 Luna 分环节支撑客服，30 天自动化 50% 工作量（OpenAI 客户案例）",
+    "OpenAI 合并 Chat 与 Work 体验，改用单一用量计量，重度用户可能更早触达上限（TechCrunch）",
+    "阿里 Qoder IDE V1.42 恢复手机远程控制，可在手机上查看进度、确认与追加指令（IT之家）"
+   ],
+   "insights": [
+    "客服案例按对话、工具、流程拆成三个型号，说明企业采购正在按任务难度分档付费（推断）",
+    "安全厂商用并购补齐 agent 的身份与访问控制，说明 agent 落地先撞上权限边界（推断）"
+   ],
+   "actions": [
+    "评估客服自动化先定哪些环节必须留人工，再按环节选模型档位",
+    "给 agent 开权限先按最小集跑一轮，记录它实际访问了什么再放开"
+   ]
   },
-  "ai_generated": true,
-  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
-  "generated_at": "2026-11-30T07:10"
+  {
+   "key": "content_creation",
+   "emoji": "❸",
+   "name": "内容创作",
+   "news": [
+    "Artificial Analysis 测试显示 Claude Fable 5.2 回复长度缩短 43%，英文长破折号用量下降 99%（虎嗅）",
+    "多个国外社交平台上线过滤工具，让用户屏蔽 AI 生成内容（36氪）",
+    "Media Partners Asia 预计 2026 年中国以外微短剧市场约 36 亿美元，2031 年达 95 亿美元（虎嗅）",
+    "前沿模型用代码生成插画，比专用图像模型更实用（Simon Willison）"
+   ],
+   "insights": [
+    "平台开始给用户「屏蔽 AI」的开关，创作者的可辨识度比产出速度更值钱（推断）",
+    "短剧靠 AI 压低成本之后，竞争会回到题材与本地化（推断）"
+   ],
+   "actions": [
+    "发布前扫一遍自己的稿子有没有模型味句式，比如成串破折号与固定过渡词",
+    "系列内容留可核验的真人痕迹，比如现场照片与手写过程"
+   ]
+  }
+ ],
+ "github": [
+  {
+   "repo": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "stars": "29K",
+   "track": "AI产业技术",
+   "note": "用 Python 快速构建 MCP 服务端与客户端的框架，工具、资源和提示词按类型声明，省掉手写协议层。",
+   "why": "想把内部系统接给模型调用，先用它包一个只读接口，跑通鉴权再扩到写操作。"
+  },
+  {
+   "repo": "rocketride-org/rocketride-server",
+   "url": "https://github.com/rocketride-org/rocketride-server",
+   "stars": "20K",
+   "track": "企业AI应用",
+   "note": "基于 C++ 的 AI 运行时，定位是承载可长期运行、可测试、可发布的生产级 agent。",
+   "why": "自建 agent 服务前先看它的持久运行与发布流程，判断自己的运维能力够不够接。"
+  },
+  {
+   "repo": "cclank/lanshu-create-ai-presenter-video",
+   "url": "https://github.com/cclank/lanshu-create-ai-presenter-video",
+   "stars": "3K",
+   "track": "内容创作",
+   "note": "面向 Codex 的技能包，用脚本和授权的主播形象生成可核验的 AI 口播视频。",
+   "why": "要做口播内容，先用同一段稿子跑两条，检查口型与素材授权信息是否随成片留存。"
+  }
+ ],
+ "reading": [
+  {
+   "title": "最新：黎曼猜想证明通过独立验证！",
+   "url": "https://www.36kr.com/p/4089413855164800",
+   "source": "36氪热榜",
+   "reason": "两组研究者各自从头编译同一份 7.6 万行 Lean 代码，再核对它证明了哪些定理、依赖哪些公理",
+   "why": "想判断机器产出的数学结果可信到什么程度，这篇给了可复制的验证流程。"
+  },
+  {
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "reason": "Stripe 的黑五数据：AI 购物代理交易量比此前纪录高 36%，消费额环比接近翻倍，三分之一用户首次使用",
+   "why": "做电商的可以先看代理下单的品类分布，判断自己要不要开放 agent 通道。"
+  },
+  {
+   "title": "Claude戒掉了99%的破折号，人类却开始染上「AI味」",
+   "url": "https://www.huxiu.com/article/4909309.html",
+   "source": "虎嗅",
+   "reason": "Artificial Analysis 的对比测试：Claude Fable 5.2 回复更短、破折号几乎清零，反过来成了识别人类写作的线索",
+   "why": "改稿时重点删成串破折号与固定过渡词，比换同义词更能去掉模型味。"
+  }
+ ],
+ "consensus": {
+  "text": "三条事件指向同一条判断：当产出速度超过人工核验速度，决定结果的是验证流程和权限边界能不能真正执行。",
+  "quotes": [
+   "36氪热榜报道黎曼猜想的 7.6 万行 Lean 证明通过 MIT 与滑铁卢大学独立验证，794 个模块零拒绝",
+   "The Decoder 引用 Stripe 数据称黑五 AI 购物代理交易量较上次纪录增 36%，消费额较前一周接近翻倍",
+   "TechCrunch 报道 CrowdStrike 以 440 亿美元收购 Zscaler，称合并后更好支持客户使用 AI agents"
+  ]
+ },
+ "division": {
+  "text": "分歧在于选择权该放在哪一端：一方继续开放模型与生成能力，一方把过滤与分发控制收到平台手里。",
+  "quotes": [
+   "Simon Willison 介绍 Z.ai 的 GLM-5.4，采用循环 Transformer 架构并开放给开发者使用",
+   "36氪报道多个国外社交平台上线过滤工具，让用户屏蔽 AI 生成内容",
+   "The Verge 报道 Google 提交名为 My Channel 的个性化 AI 视频信息流专利，该专利已被驳回"
+  ]
+ },
+ "ai_generated": true,
+ "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+ "generated_at": "2026-11-30T07:10"
 }

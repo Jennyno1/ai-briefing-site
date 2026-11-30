@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-29",
-  "format": "summary",
-  "points": [
-    "量子位：8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全部开源。",
-    "OpenAI 客户案例：iFood 在 1.5 万个代码仓库里铺开 coding agents。",
-    "知乎：模特七海称自己的脸成了 AI 短剧里的反派，融脸维权困难。"
-  ],
-  "tracks": [
-    {
-      "key": "ai_tech",
-      "emoji": "❶",
-      "name": "AI产业技术",
-      "news": [
-        "量子位：8192 张昇腾训出 285B 大模型，权重开源，32 页训练手册全公开",
-        "知乎：DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限",
-        "The Decoder：Meta 与 AMI Labs 的三项研究支持 Yann LeCun 的 JEPA 世界模型路线，认为其优于大语言模型路线",
-        "OpenAI：GPT-6 模型展现出内生的蛋白质设计能力"
-      ],
-      "insights": [
-        "国产算力今天有两条线，一条在训练规模，一条在算子适配，后者决定芯片能不能跑满（推断）",
-        "世界模型与语言模型的路线分歧，实质是训练数据该不该以视频和物理交互为主（推断）"
-      ],
-      "actions": [
-        "评估国产芯片时把主流算子覆盖度写进验收清单，别只看峰值算力",
-        "看世界模型项目先问它用什么数据训练，再判断能力能否迁到自己的场景"
-      ]
-    },
-    {
-      "key": "enterprise_ai",
-      "emoji": "❷",
-      "name": "企业AI应用",
-      "news": [
-        "OpenAI 客户案例：iFood 把 coding agents 铺到 1.5 万个代码仓库",
-        "AWS：推出 Bedrock Trusted Access API，并附 Anthropic 的企业前沿防护与企业数据控制",
-        "TechCrunch：Amazon 以 75 亿美元收购 Decart 的 AI 优化技术，为销售 Trainium 芯片做准备",
-        "36氪：何小鹏称机器人交付后首年预计实现良好盈利"
-      ],
-      "insights": [
-        "coding agent 敢铺到上万个仓库，前提是仓库分级与权限收口，案例给出的是治理路径而不是模型参数（推断）",
-        "Amazon 把可审计接入和芯片销售绑在一起推，说明企业采购的第一道门是合规材料（推断）"
-      ],
-      "actions": [
-        "推 coding agent 前先给仓库分级，让它从只读和低风险仓起步",
-        "接入第三方模型统一走网关，记录调用与数据流向，便于审计和换供应商"
-      ]
-    },
-    {
-      "key": "content_creation",
-      "emoji": "❸",
-      "name": "内容创作",
-      "news": [
-        "知乎：模特七海称自己的脸成了 AI 短剧里的赛博恶役，讨论集中在 AI 融脸维权难",
-        "36氪：《AIGC内容生产行业自律公约》发布",
-        "The Verge：Samsung 正在测试一项能改变已拍照片视角的功能",
-        "The Verge：David Fincher 新片被质疑使用 AI，引发讨论"
-      ],
-      "insights": [
-        "生成内容从造新图转向改旧图，原始素材与肖像授权成了纠纷的起点（推断）",
-        "行业自律公约把责任压到生产环节，创作者的签署与留痕成本会先上升（推断）"
-      ],
-      "actions": [
-        "建一份素材授权台账，肖像、字体、音乐都留凭证，AI 生成前后各存一版",
-        "发布前按平台要求做 AI 标识，商业合作先确认对方对 AI 使用的条款"
-      ]
-    }
-  ],
-  "github": [
-    {
-      "repo": "DayuanJiang/next-ai-draw-io",
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "stars": "37K",
-      "track": "AI产业技术",
-      "note": "用对话生成和修改 draw.io 图表的工具，提供网页版、桌面版，以及面向 Claude Code、Cursor、Codex 与 VS Code 的 MCP 服务。",
-      "why": "常画架构图的团队，先拿一张现有图让它改，看输出能否继续在 draw.io 里手动编辑。"
-    },
-    {
-      "repo": "apache/apisix",
-      "url": "https://github.com/apache/apisix",
-      "stars": "17K",
-      "track": "企业AI应用",
-      "note": "Apache 的云原生 API 网关，同时提供 AI 网关能力，模型调用的路由、限流与密钥管理可以和既有接口流量放在同一层。",
-      "why": "已经在用网关管接口的团队，先把一路模型调用挂上去，验证限流与密钥轮换再扩量。"
-    },
-    {
-      "repo": "scenario-labs/skills",
-      "url": "https://github.com/scenario-labs/skills",
-      "stars": "4K",
-      "track": "内容创作",
-      "note": "面向 AI agent 的媒体生产技能集：按任务选模型、先报价再生成，并通过 Scenario MCP 保持角色与品牌一致，另带驱动 Blender、Maya、Unreal 的专家团队。",
-      "why": "做系列化图文或视频的，先用同一角色跑两条素材，看一致性够不够再谈批量。"
-    }
-  ],
-  "reading": [
-    {
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "source": "量子位",
-      "reason": "一次国产算力上的大模型训练复盘，权重和训练手册都放了出来，等于把方法与结果一起交底",
-      "why": "关心国产卡能不能训大模型的，直接翻训练手册里的并行策略与精度方案。"
-    },
-    {
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "source": "The Decoder",
-      "reason": "英国议会要求交出未涂黑的 METR 安全报告原文，起因是 Anthropic 在公开版本中删去大部分证据",
-      "why": "引用第三方安全评估做采购或对外说明时，先确认自己引用的是不是完整版本。"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "reason": "OpenAI 的客户案例，讲 iFood 如何在 1.5 万个仓库的范围内推广 coding agents",
-      "why": "准备全域推广 coding agent 前，照它的顺序排一遍：权限、仓库分级、评审流程。"
-    }
-  ],
-  "consensus": {
-    "text": "三项事件指向同一条判断：能力扩散之后，决定落地效果的是配套的授权、权限与验收材料。",
-    "quotes": [
-      "量子位报道 8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全部开放",
-      "OpenAI 客户案例称 iFood 把 coding agents 铺到 1.5 万个代码仓库",
-      "知乎提问记录模特七海称自己的脸被用于 AI 短剧反派，维权困难"
-    ]
+ "date": "2026-11-29",
+ "format": "summary",
+ "points": [
+  "量子位：8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全部开源。",
+  "OpenAI 客户案例：iFood 在 1.5 万个代码仓库里铺开 coding agents。",
+  "知乎：模特七海称自己的脸成了 AI 短剧里的反派，融脸维权困难。"
+ ],
+ "tracks": [
+  {
+   "key": "ai_tech",
+   "emoji": "❶",
+   "name": "AI产业技术",
+   "news": [
+    "8192 张昇腾训出 285B 大模型，权重开源，32 页训练手册全公开（量子位）",
+    "DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限（知乎）",
+    "Meta 与 AMI Labs 的三项研究支持 Yann LeCun 的 JEPA 世界模型路线，认为其优于大语言模型路线（The Decoder）",
+    "OpenAI：GPT-6 模型展现出内生的蛋白质设计能力"
+   ],
+   "insights": [
+    "国产算力今天有两条线，一条在训练规模，一条在算子适配，后者决定芯片能不能跑满（推断）",
+    "世界模型与语言模型的路线分歧，实质是训练数据该不该以视频和物理交互为主（推断）"
+   ],
+   "actions": [
+    "评估国产芯片时把主流算子覆盖度写进验收清单，别只看峰值算力",
+    "看世界模型项目先问它用什么数据训练，再判断能力能否迁到自己的场景"
+   ]
   },
-  "division": {
-    "text": "分歧在于推进与验证的次序：一方主张把训练方法和技术细节尽量开放以加速追赶，一方主张先把安全测试与授权边界公开再放开。",
-    "quotes": [
-      "知乎讨论 DeepSeek 把多个核心算子优化至昇腾 950 的硬件极限",
-      "The Decoder 报道英国议会要求公开未涂黑的 METR 安全报告，此前 Anthropic 删去大部分证据",
-      "The Decoder 报道一项新研究质疑 AI 公司测试 agent 安全系统的方法"
-    ]
+  {
+   "key": "enterprise_ai",
+   "emoji": "❷",
+   "name": "企业AI应用",
+   "news": [
+    "iFood 把 coding agents 铺到 1.5 万个代码仓库（OpenAI 客户案例）",
+    "AWS：推出 Bedrock Trusted Access API，并附 Anthropic 的企业前沿防护与企业数据控制",
+    "Amazon 以 75 亿美元收购 Decart 的 AI 优化技术，为销售 Trainium 芯片做准备（TechCrunch）",
+    "何小鹏称机器人交付后首年预计实现良好盈利（36氪）"
+   ],
+   "insights": [
+    "coding agent 敢铺到上万个仓库，前提是仓库分级与权限收口，案例给出的是治理路径而不是模型参数（推断）",
+    "Amazon 把可审计接入和芯片销售绑在一起推，说明企业采购的第一道门是合规材料（推断）"
+   ],
+   "actions": [
+    "推 coding agent 前先给仓库分级，让它从只读和低风险仓起步",
+    "接入第三方模型统一走网关，记录调用与数据流向，便于审计和换供应商"
+   ]
   },
-  "ai_generated": true,
-  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
-  "generated_at": "2026-11-29T07:10"
+  {
+   "key": "content_creation",
+   "emoji": "❸",
+   "name": "内容创作",
+   "news": [
+    "模特七海称自己的脸成了 AI 短剧里的赛博恶役，讨论集中在 AI 融脸维权难（知乎）",
+    "《AIGC内容生产行业自律公约》发布（36氪）",
+    "The Verge：Samsung 正在测试一项能改变已拍照片视角的功能",
+    "The Verge：David Fincher 新片被质疑使用 AI，引发讨论"
+   ],
+   "insights": [
+    "生成内容从造新图转向改旧图，原始素材与肖像授权成了纠纷的起点（推断）",
+    "行业自律公约把责任压到生产环节，创作者的签署与留痕成本会先上升（推断）"
+   ],
+   "actions": [
+    "建一份素材授权台账，肖像、字体、音乐都留凭证，AI 生成前后各存一版",
+    "发布前按平台要求做 AI 标识，商业合作先确认对方对 AI 使用的条款"
+   ]
+  }
+ ],
+ "github": [
+  {
+   "repo": "DayuanJiang/next-ai-draw-io",
+   "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+   "stars": "37K",
+   "track": "AI产业技术",
+   "note": "用对话生成和修改 draw.io 图表的工具，提供网页版、桌面版，以及面向 Claude Code、Cursor、Codex 与 VS Code 的 MCP 服务。",
+   "why": "常画架构图的团队，先拿一张现有图让它改，看输出能否继续在 draw.io 里手动编辑。"
+  },
+  {
+   "repo": "apache/apisix",
+   "url": "https://github.com/apache/apisix",
+   "stars": "17K",
+   "track": "企业AI应用",
+   "note": "Apache 的云原生 API 网关，同时提供 AI 网关能力，模型调用的路由、限流与密钥管理可以和既有接口流量放在同一层。",
+   "why": "已经在用网关管接口的团队，先把一路模型调用挂上去，验证限流与密钥轮换再扩量。"
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "stars": "4K",
+   "track": "内容创作",
+   "note": "面向 AI agent 的媒体生产技能集：按任务选模型、先报价再生成，并通过 Scenario MCP 保持角色与品牌一致，另带驱动 Blender、Maya、Unreal 的专家团队。",
+   "why": "做系列化图文或视频的，先用同一角色跑两条素材，看一致性够不够再谈批量。"
+  }
+ ],
+ "reading": [
+  {
+   "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+   "url": "https://www.qbitai.com/2026/11/513535.html",
+   "source": "量子位",
+   "reason": "一次国产算力上的大模型训练复盘，权重和训练手册都放了出来，等于把方法与结果一起交底",
+   "why": "关心国产卡能不能训大模型的，直接翻训练手册里的并行策略与精度方案。"
+  },
+  {
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source": "The Decoder",
+   "reason": "英国议会要求交出未涂黑的 METR 安全报告原文，起因是 Anthropic 在公开版本中删去大部分证据",
+   "why": "引用第三方安全评估做采购或对外说明时，先确认自己引用的是不是完整版本。"
+  },
+  {
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "source": "OpenAI",
+   "reason": "OpenAI 的客户案例，讲 iFood 如何在 1.5 万个仓库的范围内推广 coding agents",
+   "why": "准备全域推广 coding agent 前，照它的顺序排一遍：权限、仓库分级、评审流程。"
+  }
+ ],
+ "consensus": {
+  "text": "三项事件指向同一条判断：能力扩散之后，决定落地效果的是配套的授权、权限与验收材料。",
+  "quotes": [
+   "量子位报道 8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全部开放",
+   "OpenAI 客户案例称 iFood 把 coding agents 铺到 1.5 万个代码仓库",
+   "知乎提问记录模特七海称自己的脸被用于 AI 短剧反派，维权困难"
+  ]
+ },
+ "division": {
+  "text": "分歧在于推进与验证的次序：一方主张把训练方法和技术细节尽量开放以加速追赶，一方主张先把安全测试与授权边界公开再放开。",
+  "quotes": [
+   "知乎讨论 DeepSeek 把多个核心算子优化至昇腾 950 的硬件极限",
+   "The Decoder 报道英国议会要求公开未涂黑的 METR 安全报告，此前 Anthropic 删去大部分证据",
+   "The Decoder 报道一项新研究质疑 AI 公司测试 agent 安全系统的方法"
+  ]
+ },
+ "ai_generated": true,
+ "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+ "generated_at": "2026-11-29T07:10"
 }
