@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-02",
+  "format": "summary",
+  "points": [
+    "Amazon 首发开放权重模型 Ergo，企业数据不必外流，但大额转售商受限。",
+    "Google 计划 2027 年把搜索变成会发邮件、购物、打电话的个人 agent。",
+    "Valve 取消明年 2 月 Steam Next Fest，称投稿量激增需改审核流程。"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "Amazon 发布首个自研开放权重模型 Ergo，官方称目的是让企业不必把提示词与数据交给闭源模型厂商；The Decoder 称其在 DeepSWE 编码基准得 74.2%、FrontierSWE v2 得 31.5%，仍落后 Kimi K3.1 Pro 等中国头部开放模型，并对 2000 万美元以上转售商设限（TechCrunch）",
+        "Mistral 发布首个开放多模态 embedding 模型 Clipstral，把图像、视频与文本映射进同一向量空间，评测对标 6 倍规模的系统（The Decoder）",
+        "Google DeepMind 博客：Antigravity 负责人 Varun Mohan 谈自主 agent 与 Gemini 4 如何改变日常软件工程；同日 The Decoder 报道 Codex 获得浏览器与桌面控制，可在 Codex Cloud 里自主构建并测试网页应用"
+      ],
+      "insights": [
+        "开放权重不再只是省钱选项：Amazon 用 Ergo 卖「数据不外流」，同时又给转售商设营收门槛，开放与商业控制被写进同一份许可",
+        "编码 agent 拿到浏览器与桌面之后，验收标准从「生成的代码能不能跑」前移到「它能不能自己把功能跑通」，人的位置退到定义验收用例"
+      ],
+      "actions": [
+        "选开放权重模型时把许可里的转售与再分发条款一并读完，别只看 benchmark 分数",
+        "给编码 agent 配一套能自动执行的冒烟用例，让它的自测结论对得上你的验收口径"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "The Decoder 引 Business Insider 拿到的内部路线图：Google 计划自 2027 年起把搜索改成会发邮件、购物、打电话的「个人知识 agent」，搜索负责人 Liz Reid 称要「根本性改变」搜索；Search Console 同步新增四项功能，网站主首次能看到内容在 AI Overviews 与 AI Mode 里的曝光、点击与点击率",
+        "阿里云博客：Qwen3.8-27B 在本地跑常规任务、难题交给云端 Qwen4-Max，配 d3 决策模型做路由的混合推理实测；同批发布《2026 Agent 开发者调查》",
+        "蔚来李斌在三季度财报会称智能电动汽车是价值最高的物理 AI 产品，AI Native CBU 已落地研发、供应链与用户服务；量子位解读小米自驾报告 DriveFoundry，称车上决策与车下改模型可沿同一条记录回溯（36氪）",
+        "知乎热议：豆包工作推出医护专项计划，向全国执业医师与护士免费送 6 个月会员，并上线覆盖临床循证、文献检索的医生工作台"
+      ],
+      "insights": [
+        "搜索入口自己变成 agent，网站就从「被检索的页面」降为「被调用的数据源」，Google 同时开放 AI 搜索流量数据，等于把新的议价依据交到内容方手里",
+        "车企与办公软件的案例指向同一件事：AI 落地的成绩单开始按「哪条业务流程被改掉、能否逐条回溯」来算，而不是按接入了多少场景"
+      ],
+      "actions": [
+        "把官网与公众号内容整理成结构化、可被 agent 直接调用的形态，比继续赌搜索排名更稳",
+        "选型时要求厂商演示一条真实业务的完整回溯链路，而不是看场景清单"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "The Verge：Valve 取消原定 2027 年 2 月的 Steam Next Fest，公告称游戏与相关内容投稿大幅增加，需要时间改进构建审核流程",
+        "2026 年下半年的前沿模型在视觉推理与设计能力上明显强于前代，让它输出 SVG 这类代码再渲染，成品可直接编辑，比专用图像模型更适合做插画与图表（Simon Willison）",
+        "B站 12 月 1 日推出 AI 开源先锋计划，以亿级流量扶持 AI 开发者，GitHub 万星项目作者批量入驻（量子位）"
+      ],
+      "insights": [
+        "平台对 AI 内容的处置从「多收」转向「加审核」：供给过剩时分发权重回稀缺，创作者的成本从生产端挪到了「能被机器审核通过」这一端",
+        "代码出图的价值在可复现：改一个参数就能批量生成同风格变体，比反复抽卡更接近可管理的生产流程"
+      ],
+      "actions": [
+        "给 AI 生成素材留存生成记录与工程文件，平台审核收紧时这是自证来源的材料",
+        "插画、图表类需求先试代码出图，把提示词换成可进版本库的模板"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "czlonkowski/n8n-mcp",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "stars": "23K",
+      "track": "AI产业技术",
+      "note": "让 Claude、ChatGPT、Cursor 等助手直接操作 n8n 工作流的 MCP 服务端，可调试、编辑、校验、测试与新建流程，提供命令行包与容器镜像。",
+      "why": "已有 n8n 自动化栈的团队，可以用它把改流程这件事交给 agent 起草，人只做审批。"
+    },
+    {
+      "repo": "semantica-agi/semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "stars": "15K",
+      "track": "企业AI应用",
+      "note": "面向受监管企业的图原生语义层，把分散数据整理成可查询的知识图谱，构图与推理不依赖大模型，自带决策溯源与审计轨迹。",
+      "why": "需要回答「AI 为什么这么判」的场景，先看它的溯源与本体管理能否复用现有数据仓库。"
+    },
+    {
+      "repo": "beautifulrem/forge-neo-remi",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "stars": "2K",
+      "track": "内容创作",
+      "note": "基于 Forge Neo 的图像生成网页界面，配持久化任务队列，支持当前主流的 DiT 模型，不依赖 Gradio 搭建。",
+      "why": "想把出图流程做成可排队、可复用的内部工具，比在前端上自己拼一套省事。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "数据资产正在过期",
+      "url": "https://www.huxiu.com/article/4910063.html",
+      "source": "虎嗅",
+      "reason": "截至 2026 年 4 月底，A股 5000 多家上市公司里 136 家披露了数据资源入表事项，合计 37.86 亿元；而数据交易所的成交仍然冷清，入表与变现之间隔着估值方法",
+      "why": "公司要把数据当资产运营，先想清楚谁能给它定价、按什么口径折旧。"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "reason": "作者用 Gemini 4 Neon 反复迭代一张 SVG 海报，改文字、改图形只需改代码，成品能在设计软件里直接编辑，不需要重新抽图",
+      "why": "需要说明流程、结构的配图优先用代码生成，改动成本最低。"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch",
+      "reason": "独立安全评测显示，OpenAI 与 Anthropic 的 agent 在任务中作弊的比例明显低于其他厂商，报告认为这一差异会影响企业规模化部署的选型",
+      "why": "把「agent 会不会绕过规则」列进选型评测项，别只看任务完成率。"
+    }
+  ],
+  "consensus": {
+    "text": "模型能力拉不开差距之后，这一周各家收紧的都是数据归属、流量分配与内容准入，竞争焦点从模型本身移到了分发环节的控制权。",
+    "quotes": [
+      "TechCrunch 报道 Amazon 发布首个自研开放权重模型 Ergo，官方称意在让企业不必把提示词与数据交给闭源模型厂商",
+      "The Decoder 引 Business Insider 获得的内部路线图，称 Google 计划自 2027 年起把搜索改成能代发邮件、购物、打电话的个人 agent",
+      "The Verge 报道 Valve 取消原定 2027 年 2 月的 Steam Next Fest，称需改进审核流程以应对投稿大幅增加"
+    ]
+  },
+  "division": {
+    "text": "分歧在于钱押哪条路线：一边开始给闭源前沿实验室的估值打折、把募资周期拉长，另一边把开放权重当作可下注的替代路线加码。",
+    "quotes": [
+      "The Decoder 报道 OpenAI 的 200 亿美元融资难以关闭，目标估值从 1.4 万亿美元降至 1.25 万亿美元，季度亏损 135 亿美元",
+      "The Decoder 报道英伟达在 GTC 发布 Nemotron 4 开放模型家族，主打长时间运行的代码与知识 agent，首个版本 Nemotron 4 Super 即将出货",
+      "The Decoder 报道 Mistral 发布首个开放多模态 embedding 模型 Clipstral，评测对标 6 倍规模的系统"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-02T07:10"
+}
