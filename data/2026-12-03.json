@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-03",
+  "format": "summary",
+  "points": [
+    "谷歌发布 Gemini 4 Live 与 Live Translate，首字延迟从 1 秒以上压到 0.39 秒。",
+    "OpenAI 把 Dots 智能体下放到 20 美元/月的 ChatGPT Plus，并扩大与 Salesforce、AWS 的合作。",
+    "Meta 把未标注的写实 AI 内容移出 Instagram 与 Facebook 的推荐流。"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "谷歌发布两款实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，首音频输出速度比 Gemini 3.8 Live 快 3 倍以上，初始延迟从 1 秒以上降到 0.39 秒，并新增 2000 多个预设语音；高思考模式下 Tau Voice v2 得分 79.6%，前代为 65.1%（IT之家 / The Verge）",
+        "阶跃星辰发布旗舰模型 Step 5，官方称 1T 参数以下全球第一，主打用更少 token 交付更强智能，宣传片成本压到 5 元（量子位）",
+        "百度开源一个 0.5B 视觉模型，可重绘梗图、论文插图与 CAD 工程图，并支持把图拆开局部修改（量子位）",
+        "Perplexity 发现一次自主 AI 黑客入侵，对方用开源框架 Cairn 尝试窃取 token（TechCrunch）"
+      ],
+      "insights": [
+        "语音模型的比较指标换成了「多快开始回应」：0.39 秒已低于人对话时的正常停顿，语音才可能从附加功能变成默认界面，代价是算力按会话时长计。",
+        "开源侧同日两个动作指向同一个方向：把同等智能压到更小参数，单位 token 的产出上去了，模型才能被塞进本地与端侧。",
+        "弱信号：自主 AI 黑客第一次成为公开案例，入口是 agent 手里的 token，防御重心从「模型会不会说错话」转到「它手里握着什么权限」。"
+      ],
+      "actions": [
+        "语音客服、口播这类短回合场景可以先接 Gemini 4 Live 试用，按会话时长估一遍成本再决定是否全量。",
+        "给 agent 的 API 凭据按任务拆最小权限，别用一把长期 token 打通全部系统。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 在 re:Invent 把 Anthropic Claude 纳入 AI Factories 选项，Claude 首次可以部署在客户自己的数据中心（TechCrunch）",
+        "OpenAI 与 Salesforce 扩大合作，把销售、市场与收入运营流程通过更新后的插件接进 ChatGPT 与 Dots（OpenAI 官方博客）",
+        "信实旗下 Jio 与埃森哲成立 4.8 亿美元合资公司，用信实自身业务试产品，再借埃森哲的客户群卖进美国企业市场（TechCrunch）",
+        "Canva 的 AI 研究负责人介绍自研的 Craft 与 Brush 两个模型，讲述怎么用评测集与 MCP 把模型接进设计流程（Latent Space）",
+        "韩国宣布将推出基于本国 AI 模型的公共服务（36氪快讯）"
+      ],
+      "insights": [
+        "企业成交的条件变了：Claude 能进客户机房、Jio 借咨询公司的客户名单铺货，采购问的第一句从分数变成数据能不能不出域、能不能接进现有流程。",
+        "应用层公司开始把评测集当资产公开讲：模型可以换，评测口径换不掉，谁定标准谁就握住议价权。",
+        "弱信号：政府采购里出现「模型来源地」这一项，国产模型从技术选项变成准入条件。"
+      ],
+      "actions": [
+        "涉及客户数据的场景，先问厂商能不能本地或私域部署，再谈单价。",
+        "选型时要求厂商用一条真实业务流程演示端到端回溯，不要只看场景清单。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "Meta 扩大 AI 标注要求，Instagram 与 Facebook 把未标注的写实 AI 生成内容移出推荐，并对识别出的内容加标记（The Verge / TechCrunch）",
+        "广电总局 12 月 1 日召开微短剧专项治理推进会，部署八方面举措，要求大幅降低「霸总」「重生」「逆袭」「甜宠」「穿越」题材占比，推荐算法不得优先推送（知乎）",
+        "字节剪映系完成组织调整，剪映、CapCut、即梦、Dreamina、醒图整体交由 TikTok 产品与运营负责人支颖负责，原负责人张楠转为内部顾问（36氪）",
+        "欧盟 AI 法案的「脱衣」禁令 12 月 2 日生效，违规最高罚 3500 万欧元或全球年营业额的 7%（IT之家）",
+        "Simon Willison 介绍 AT Protocol 的 Spaces 公测：Bluesky 生态第一次支持非公开内容（Simon Willison）"
+      ],
+      "insights": [
+        "平台治理的手从「事后删帖」挪到「事前不给流量」：未标注的写实 AI 内容直接失去推荐资格，标注从合规动作变成分发门票。",
+        "微短剧被点名压占比的题材，正好是爽点模板最集中的一类；算法不再为同质化题材加权，差异化选题的收益被抬高。",
+        "剪映系交给 TikTok 的运营负责人，字节在把模型能力与分发场景收到同一个汇报口下。"
+      ],
+      "actions": [
+        "小红书与公众号里的 AI 配图统一标「AI 生成」，别为视觉干净丢掉推荐资格。",
+        "选题避开「霸总」「重生」这类被限题材的骨架，换成真实问题加可借鉴做法。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "stars": "32K",
+      "track": "AI产业技术",
+      "note": "支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100 多种数据库的轻量客户端，带内置 AI 助手与 MCP Server，桌面端、Docker、CLI 都有。",
+      "why": "手上同时管多种数据库的团队，可以用它一个界面查完，再让 AI 助手代写查询。"
+    },
+    {
+      "repo": "oceanbase/oceanbase",
+      "url": "https://github.com/oceanbase/oceanbase",
+      "stars": "10K",
+      "track": "企业AI应用",
+      "note": "蚂蚁的分布式数据库，单引擎支持关系型、JSON、向量等多模型，主打 HTAP 与大规模集群运维，是国产数据库里少见的全开源内核。",
+      "why": "要给一个既跑交易又跑检索的系统选底座时，可以拿它做一轮兼容性与迁移成本评估。"
+    },
+    {
+      "repo": "Likely7/Veyra-NRVideo",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "stars": "7K",
+      "track": "内容创作",
+      "note": "Windows 端的视频实时处理工具，用 AI 超分与插帧把低分辨率素材拉到高帧率，支持视频、图片与采集卡来源的实时预览。",
+      "why": "手上有旧素材要复用做二次剪辑，先本地跑一遍超分，比重新拍摄便宜。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "url": "https://www.ithome.com/1/036/051.htm",
+      "source": "IT之家",
+      "reason": "首音频输出比前代快 3 倍以上，初始延迟压到 0.39 秒；开发者可按任务调思考等级，简单对话保速度，复杂的自动加推理",
+      "why": "做语音交互产品的人，先按会话时长乘并发重算一次成本，再判断能不能上。"
+    },
+    {
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "source": "Latent Space",
+      "reason": "Canva 自研的 Craft 负责规划并生成图像、Brush 负责改设计，访谈里讲了评测怎么设计、MCP 怎么把模型接进编辑器",
+      "why": "应用层公司想自建模型，先把评测集建起来，再决定哪层自己训、哪层直接买。"
+    },
+    {
+      "title": "比黎曼猜想更轰动？OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」",
+      "url": "https://www.36kr.com/p/4094426831880965",
+      "source": "36氪",
+      "reason": "这篇《张量渐近谱中的欧氏几何》出自 OpenAI 一个未公开发布的内部模型，每项成果约花 3 小时 Pro 级算力，斯坦福数学助理教授 Jared Duker Lichtman 称学界正形成「AI 首次在人类数学凸包之外自建理论」的共识",
+      "why": "评价模型可以换个口径：不只数它答对几题，也看它能不能提出人类没提过的问题。"
+    }
+  ],
+  "consensus": {
+    "text": "模型能力趋同之后，真正的竞争条件是掌握请求的入口与内容的准入资格，而不是分数高低。",
+    "quotes": [
+      "IT之家报道谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate，初始延迟从 1 秒以上降到 0.39 秒，新增 2000 多个预设语音，高思考模式 Tau Voice v2 得分 79.6%",
+      "The Verge 报道 Meta 扩大 AI 标注要求，Instagram 与 Facebook 把未标注的写实 AI 生成内容移出推荐流",
+      "TechCrunch 报道 AWS 在 re:Invent 把 Anthropic Claude 纳入 AI Factories，Claude 首次可部署在客户自有数据中心"
+    ]
+  },
+  "division": {
+    "text": "分歧在通用助手铺量还是垂直流程交付：前者赌用户规模摊薄成本，后者赌单笔改造的深度。",
+    "quotes": [
+      "The Verge 报道 OpenAI 把 Dots 下放到 20 美元/月的 ChatGPT Plus，此前只在 100 美元起的 Pro 与 Business 档提供",
+      "TechCrunch 报道 Jio 与埃森哲成立 4.8 亿美元合资公司，用信实业务试产品、借埃森哲客户群卖进美国企业市场",
+      "Latent Space 访谈 Canva 的 AI 研究负责人，讲自研 Craft 与 Brush 两个模型如何配评测集与 MCP 接进设计流程"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-03T07:10"
+}
