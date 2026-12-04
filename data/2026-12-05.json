@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-05",
+  "format": "summary",
+  "points": [
+    "OpenAI 年化营收停在 500 亿美元，比第四季度内部预期低近 20%，连续两月基本没增长。",
+    "MiniMax 发布 2.74 万亿参数的 M4，称几周后开源，但能破解加密的那部分能力不放出。",
+    "豆包工作把 AI 同事放进企业通讯录与审批流，一个团队共用一个 AI 成员。"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "MiniMax 12 月 3 日晚发布 M4，总参数 2.74 万亿、单 Token 激活 660 亿、上下文 100 万 Token；国内 API 输入每百万 Token 5 元、输出 20 元，官方称几周后正式开源（虎嗅 / 36氪）",
+        "虎嗅注意到发布说明写明，这一代能破解加密的那部分能力没有放出（虎嗅）",
+        "阿里 Qwen4-35B-A3B 开源，35B 总参数每次只激活 3B，Artificial Analysis 称其为 150B 以下最聪明的模型，每任务 0.55 美元，比上一代便宜约 6 倍（The Decoder）",
+        "Hugging Face 秋季报告显示，平台最受喜欢的五个模型里三个来自中国，阿里 Qwen3.8-27B 排第一；开源模型在基准测试上落后闭源 2 到 5 个月（The Decoder）",
+        "量子位报道 Claude 攻破希尔伯特空间的不变子空间问题，这个数学公开问题已悬了数十年（量子位）",
+        "英伟达股价单日跌超 9%，公司预计推迟提交 10-Q 季报，黄仁勋在参议院的证词仍在发酵（IT之家 / TechCrunch）"
+      ],
+      "insights": [
+        "开源旗舰开始按能力分级发布。M4 敢开源，但把能破密码的部分留下，能力越强，可公开的边界越窄。",
+        "竞争轴从每百万 Token 单价转到「跑完一个任务多少钱」。Qwen4 每任务 0.55 美元、比上代便宜 6 倍。",
+        "弱信号：跑分继续涨，收入不跟涨。OpenAI 年化营收停在 500 亿美元，说明能力提升到商业变现之间还有一段没人填上的距离。"
+      ],
+      "actions": [
+        "选型时把报价换算成「跑完自家一个真实任务要花多少钱」，别只比 Token 单价。",
+        "用开源旗舰前先读许可证与能力限制条款，M4 这类模型可能对部分能力单独设限。",
+        "把模型升级和营收、效率指标放在同一张表里跟踪，半年后能说清升级带来了什么。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "豆包工作上线团队共用的 AI 同事，进入企业通讯录、走审批流程，一个组共用同一个 AI 成员（量子位）",
+        "阿里云发布 QBot，定位为持续推进任务的 AI 团队；同日发布 Qoder Forge，把需求直接做到可验证的交付物（阿里云）",
+        "阿里云发布《AI Agent 手册》，提出「智能表面积」概念，衡量 agent 能触达多少系统与数据（阿里云）",
+        "arXiv 新论文 ORGWorld 用真实公司环境评测 agent 能否在无人监督下完成一整天的组织工作，包括推断职责、按变化重排优先级、与同事协作（arXiv）",
+        "BankGateBench 专门评测银行 agent 何时必须升级到人工，判据来自监管规定与银行内部政策（arXiv）",
+        "欧盟与 ASML、SAP、西门子、Mistral 等八家公司启动八项芯片与工业 AI 项目，产业出资的芯片公司预计 2028 年出首批设计，参与方预计带动最高 1500 亿欧元（The Decoder）",
+        "DoorDash 披露 11 月数据泄露，黑客用「自动化 AI 工具」进入系统，用户地址与联系方式被获取（The Verge）"
+      ],
+      "insights": [
+        "AI 同事的产品形态开始对齐组织制度。进通讯录、走审批，意味着 agent 要能被分配任务、被审批、被追责。",
+        "评测重心从「答得对不对」转向「该不该自己做」。ORGWorld 看一整天的组织工作，BankGateBench 看何时必须交给人，正对应采购方最怕的两件事。",
+        "弱信号：攻击方开始用 AI 工具自动化入侵，防御方的检测频率得按机器速度而非人的速度设定。"
+      ],
+      "actions": [
+        "引入 AI 同事前先把权限、审批节点、责任人写进流程，别让它挂在个人账号下运行。",
+        "给 agent 列一份「必须转人工」的清单，按业务风险分级并写清触发条件。",
+        "安全侧把异常登录与批量操作的告警阈值调紧一档，先小范围看误报率。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "Meta 宣布未标注的写实 AI 内容不再进入 Instagram 推荐流，标注要求扩展到 AI 生成图片，重复违规者整个主页移出推荐；Meta 承认检测技术仍有盲区（The Decoder）",
+        "Black Forest Labs 发布 FLUX 3.1 Image，3 秒生成或编辑一张百万像素图，最高支持 1600 万像素、15 秒内完成，每张 1.5 美分起（The Decoder）",
+        "Google Labs 推出实验性游戏创作工具 Pillowfort，基于 Gemini 4，可搭建、迭代并发布 2D 与 3D 游戏，《纪念碑谷》开发商 ustwo 参与共创（The Verge / 36氪）",
+        "The Verge 报道新一批视频工具能用真实拍摄的画面做锚点，再生成现实中不存在的机位，观众很难分辨哪一帧是真的（The Verge）",
+        "彭博社报道中国工厂把 AI、仿生与传感器装进陪伴人偶，产品重心从成人用品转向聊天、陪伴与情绪分享（IT之家）"
+      ],
+      "insights": [
+        "标注成了分发门槛。不标注就不进推荐，先合规再谈流量，这条规则会顺着平台传导到每个创作者。",
+        "生成成本继续下探，3 秒一张百万像素图、1.5 美分，竞争点从「能不能生成」转到「能不能稳定批量产出可用素材」。",
+        "弱信号：真实素材加假机位的混合视频，让真假从整段判断变成逐镜头判断，平台审核标准迟早要跟着细化。"
+      ],
+      "actions": [
+        "发布前给所有 AI 生成或改写的画面加显式标注，别指望平台自动识别兜底。",
+        "把常用素材做成模板与提示词，用低价工具批量出图，省下的时间花在筛选上。",
+        "试新工具先做一条 15 秒样片，确认风格与账号一致再批量投入。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "apify/apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "stars": "19K",
+      "track": "AI产业技术",
+      "note": "Apify 官方 MCP server，让 agent 调用 Apify 商店里数千个现成爬虫与自动化工具，抓取社媒、搜索引擎、地图与电商数据。",
+      "why": "要让 agent 接外部实时数据、又不想自己维护爬虫的团队，先接两三个现成 actor 跑通再扩。"
+    },
+    {
+      "repo": "GaiZhenbiao/ChuanhuChatGPT",
+      "url": "https://github.com/GaiZhenbiao/ChuanhuChatGPT",
+      "stars": "15K",
+      "track": "企业AI应用",
+      "note": "开源的 LLM 聊天界面，支持多家 API、文件问答、agent 与联网搜索，可自建部署，适合做内部知识库的统一入口。",
+      "why": "内网要给同事一个统一入口的，先用它跑起来，重点调文件检索质量与账号权限。"
+    },
+    {
+      "repo": "lcy362/agnes-video-generator",
+      "url": "https://github.com/lcy362/agnes-video-generator",
+      "stars": "843",
+      "track": "内容创作",
+      "note": "可自托管的免费 AI 视频生成器，把文字或图片做成 4 到 12 秒 720P 片段，自带配音与字幕，无水印、不占本地显卡。",
+      "why": "做口播或产品短片又不想付订阅费的，先拿它出样片，确认画质能接受再考虑批量。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "source": "The Decoder",
+      "reason": "讲 OpenAI 营收预期落空近 20%、年化停在 500 亿美元的原因，归因于 GPT-6.2 没带来新一轮商业增长",
+      "why": "关心 AI 商业化节奏的人，可以拿它的口径对照自家明年的预算假设。"
+    },
+    {
+      "title": "2.74万亿参数的M4发了，能破密码的那部分没放出来",
+      "url": "https://www.huxiu.com/article/4911085.html",
+      "source": "虎嗅",
+      "reason": "逐项拆 M4 的参数、上下文与国内外定价，重点在发布说明里那行「能破密码的能力未放出」的小字",
+      "why": "要评估开源旗舰能不能用的人，先读限制条款再看跑分。"
+    },
+    {
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "source": "The Decoder",
+      "reason": "交代 Meta 新规：未标注写实 AI 内容不进推荐、重复违规整个主页移出，也写了平台自认的检测盲区",
+      "why": "做账号的人可以照它把发布流程里的标注环节补上。"
+    }
+  ],
+  "consensus": {
+    "text": "模型能力的提升不再自动换成收入，能收到钱的是把能力嵌进具体流程、又算得清单位成本的那一方。",
+    "quotes": [
+      "The Decoder 报道 OpenAI 年化营收停在 500 亿美元，比第四季度内部预期低近 20%，连续两个月基本没有增长",
+      "The Decoder 报道阿里 Qwen4-35B-A3B 每任务成本 0.55 美元，比上一代便宜约 6 倍",
+      "量子位报道豆包工作上线团队共用的 AI 同事，进入企业通讯录与审批流程"
+    ]
+  },
+  "division": {
+    "text": "分歧在放开还是收紧：一方用低价开源抢开发者，一方把最强能力关在门内，用分级发布换合规与安全空间。",
+    "quotes": [
+      "虎嗅报道 MiniMax M4 总参数 2.74 万亿，官方称几周后开源，但能破解加密的那部分能力没有放出",
+      "The Decoder 报道 Hugging Face 秋季报告显示最受喜欢的五个模型里三个来自中国，阿里 Qwen3.8-27B 排第一",
+      "The Decoder 报道 Meta 把未标注的写实 AI 内容挡在 Instagram 推荐流外，重复违规者整个主页移出推荐"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-05T07:10"
+}
