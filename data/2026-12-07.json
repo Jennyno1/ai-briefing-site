@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-07",
+  "format": "summary",
+  "points": [
+    "The Decoder 报道，OpenAI 模型宣称证伪四维光滑庞加莱猜想、其中一条证明路径已在 Lean 中通过形式化验证；Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明被 Clay 数学研究所称为具巨大历史意义，100 万美元奖金要等数学家理解并接受后再发。",
+    "英伟达向 SEC 承认内部财务报告控制存在重大缺陷、无法按期提交 10-Q 季报，当日股价下跌 7.8%；同期 SemiAnalysis 数据显示 B300 与 GB300 的租赁合同价格 11 月首次环比下跌，跌幅 10%。",
+    "谷歌 DeepMind 在 GitHub 开源 Formal Papers 项目：42 个按年代划分的仓库，约 2.8 万篇数学与计算机论文被转成 Lean 4 代码逐条验证，发现原命题有误时会构造反例。"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "摩尔线程公告，全功能 GPU 产品 MTT S5000 首次在单体智算集群实现 20000 卡交付，客户侧集群已全部上架点亮（36氪快讯）",
+        "CoreWeave 敲定 43 亿美元延迟提款定期贷款，以数千块 GPU 抵押、获投资级信用评级，利率为 SOFR 加 300 个基点（36氪快讯）",
+        "台积电宣布向亚利桑那工厂追加 1000 亿美元投资（TechCrunch）",
+        "Google 发布 Gemini API 的对话中途指令能力：可在会话中更新系统指令与可用工具，同时保留 prompt 缓存（Google/DeepMind Blog）",
+        "量子位报道 MSRA 开源一套 Agent 框架，用一个 bash 脚本在评测中胜过三家大模型厂商的官方 harness（量子位）"
+      ],
+      "insights": [
+        "三笔钱指向同一件事：算力还在按资本开支定价，但租赁市场的现货价已经松动，两个价格信号第一次分开走。",
+        "Gemini 允许对话中途改系统指令，等于把人格与权限从会话级设置降为运行时状态，多轮产品要把切换逻辑写进状态机。",
+        "弱信号：MSRA 用一条 bash 脚本赢过厂商官方 harness，agent 框架的竞争点正从功能多少转向少封装、少损耗。"
+      ],
+      "actions": [
+        "用 Gemini 的团队，把中途改指令接进角色切换与权限降级场景，先测上下文一致性再上线。",
+        "谈算力合同时把训练与推理分开定价，别用同一份涨价预期覆盖两类需求。",
+        "评估国产 GPU 交付时，问清是芯片、整机还是已点亮的集群，三者可用性差很远。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "OpenAI 向加州州与地方机构开放 ChatGPT Enterprise：不收每用户月平台费，用量费用减半（OpenAI）",
+        "阿里云发布 Qoder Forge，主打从需求走到可验证的交付物（阿里云）",
+        "阿里云披露 Qoder 托管云 agent 架构的演进，已支撑日均 2000 万个任务（阿里云）",
+        "AWS 发布 Quick 与 Kiro 的四套用量数据集，可按组织查看谁在使用、agent 工时花在哪，支持自然语言提问与读取权限控制（AWS）",
+        "Latent Space 访谈 Ode：Anthropic 以 15 亿美元下注 AI 服务业务，团队保持小而精，按项目定价（Latent Space）"
+      ],
+      "insights": [
+        "采购的关注点从模型能不能做，挪到做完怎么核：Qoder Forge 卖可验证交付物，AWS 卖用量账本，都是验收与计量工具。",
+        "OpenAI 对加州政府免平台费、只收用量，是把获客成本换成使用习惯；这轮价格战抢的是入口，不是单价。",
+        "日均 2000 万个任务这类数字出现，说明 agent 进入长跑运维阶段，稳定性与单位任务成本比演示效果更决定续约。"
+      ],
+      "actions": [
+        "每个 agent 任务都要求留下可复查的产物与执行轨迹，验收按产物过、不按演示过。",
+        "把模型用量接到内部账单，按团队看采用率与单位任务成本，别只看总调用数。",
+        "需要行业落地的项目，先问供应商有没有驻场或联合交付选项，再谈模型选型。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "苹果正内部讨论为 AI 助手单独建应用商店，Siri 的第三方扩展可能获得独立入口（IT之家 / The Verge）",
+        "The Verge 报道，最新视频工具能用真实拍摄素材重构机位与场景：画面里的人和景是真的，视角是假的（The Verge）",
+        "Pangram CEO Max Spero 承认检测器并非无懈可击，在人与 AI 混合写作上公司自测只有 65% 判对（TechCrunch / The Decoder）",
+        "知乎讨论帖称，抖音 CLI 上线约 12 小时后可用命令从 47 个减到 9 个，发布、评论互动与自建 agent 相关能力被移除，服务端搜索 API 同时下线（知乎）"
+      ],
+      "insights": [
+        "AI 助手有了商店，分发权就从模型厂商挪到平台入口，做工具的要先判断自己进别人的货架，还是自建入口。",
+        "检测器自己承认在混合写作上只有 65% 准确，靠判定是不是 AI 写这条路走不通，能自证的只有创作过程。",
+        "抖音把客户端功能与搜索 API 一起收掉，说明平台开放边界随时可以回调；依赖单一平台接口的工作流要有替代路径。"
+      ],
+      "actions": [
+        "把 prompt、素材、版本与时间戳留档，需要自证时拿得出完整过程，比任何检测报告都硬。",
+        "接平台开放能力前先写一份接口下线预案，明确哪些能力必须自建。",
+        "关注苹果 AI 助手商店的第三方接入政策，先判断自己的工具属于被收编还是被替代。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "GLips/Figma-Context-MCP",
+      "url": "https://github.com/GLips/Figma-Context-MCP",
+      "stars": "16K",
+      "track": "AI产业技术",
+      "note": "把 Figma 的布局与样式信息整理成 MCP 工具，供 Cursor 这类 AI 编码 agent 直接读取设计稿。",
+      "why": "设计稿转代码来回对不齐的团队，先拿一个页面接它，看 agent 读到的布局信息够不够用。"
+    },
+    {
+      "repo": "encoredev/encore",
+      "url": "https://github.com/encoredev/encore",
+      "stars": "13K",
+      "track": "企业AI应用",
+      "note": "Go 写的后端开发平台，把云资源与基础设施声明化，目标是让 AI agent 写出的服务能安全上生产、跑在自己的云里。",
+      "why": "要让 agent 参与后端开发又怕它改坏生产环境的团队，可以用它把能改什么交给框架约束。"
+    },
+    {
+      "repo": "nexmoe/VidBee",
+      "url": "https://github.com/nexmoe/VidBee",
+      "stars": "11K",
+      "track": "内容创作",
+      "note": "从 1000 多个站点下载视频与音频，本地转写并区分说话人，再用自选模型做摘要、翻译与问答。",
+      "why": "做访谈与课程二创的，先用它把素材转成带说话人标注的文字，再决定剪辑方向。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google/DeepMind",
+      "reason": "说明怎么在对话中途更新系统指令与工具，以及这样改为什么还能保住 prompt 缓存",
+      "why": "正在做多轮产品的开发者，可以照它把角色切换与权限调整做成运行时能力。"
+    },
+    {
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "source": "The Decoder",
+      "reason": "讲 Ai2 用 17.52 美元搭出的模拟网络训练 DR Tulu 2，4B 参数在 10 项测试里赢过 9 项更大的开源模型",
+      "why": "要训研究型 agent 又付不起商用搜索 API 的团队，值得看它怎么造合成环境。"
+    },
+    {
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "source": "Latent Space",
+      "reason": "用系统工程视角拆 AI 应用：数据、评测与运行环境怎么互相牵制，而不是只盯模型",
+      "why": "正在把演示推成生产系统的负责人，可以拿它当团队检查清单。"
+    }
+  ],
+  "consensus": {
+    "text": "声明越强，越要靠可复核的证据兑现：奖金要等人看懂再发，交付物要能被验证，用量要能被审计。",
+    "quotes": [
+      "The Decoder 报道，Clay 数学研究所称 Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明具历史意义，但要等数学家理解并接受后才发 100 万美元奖金",
+      "阿里云发布 Qoder Forge，主打从需求到可验证的交付物",
+      "AWS 发布 Quick 与 Kiro 的用量数据集，可按组织查看谁在使用、agent 工时花在哪"
+    ]
+  },
+  "division": {
+    "text": "分歧在用什么指标判断供需：盯租赁价格的人认为供给已经追上需求，盯资本开支的人认为需求才刚开始。",
+    "quotes": [
+      "虎嗅援引 SemiAnalysis 数据，B300 与 GB300 的租赁合同价 11 月首次环比下跌 10%，马斯克称现在有两个算力市场",
+      "TechCrunch 报道台积电向亚利桑那工厂追加 1000 亿美元投资",
+      "36氪快讯报道 CoreWeave 敲定 43 亿美元 GPU 抵押贷款，获投资级评级，利率为 SOFR 加 300 个基点"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-07T07:10"
+}
