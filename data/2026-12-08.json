@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-08",
+  "format": "summary",
+  "points": [
+    "英伟达、微软、OpenAI 与 Notion 筹建联盟，扩大对\"可互操作上下文\"标准的支持，让不同智能体共享数据、上下文与技能（IT之家 / The Verge）",
+    "量子位报道 MiniMax M4 把 KV Cache 成本降低 99.4%；阿里云同日披露 M4 把 agentic RL 扩到百万级沙箱（量子位 / 阿里云）",
+    "YouTube 把\"完全 AI 生成\"曲目移出订阅分成池，并上线肖像检测工具标记 AI 模仿者（The Verge / TechCrunch）"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "英伟达、微软、OpenAI 与 Notion 宣布筹建联盟，扩大对现有与新增\"可互操作上下文\"标准的支持，让不同智能体共享数据与上下文；不加入联盟的开发商也可通过 API 提高产品兼容性（IT之家 / The Verge）",
+        "量子位报道 MiniMax M4 把 KV Cache 成本降低 99.4%；阿里云博客同期披露 M4 把 agentic RL 扩到百万级沙箱，用可验证交互做大规模后训练（量子位 / 阿里云）",
+        "Cohere 发布开源语音识别模型 Transcribe 2 与 Nano 版，The Decoder 称其登顶开源语音识别基准（TechCrunch / The Decoder）",
+        "中国电信正式发布 285B 参数大模型，量子位在 7 个场景做了实测（量子位）",
+        "意大利经济部长焦尔杰蒂警告，大型科技公司为 AI 大举发债，美国今年投资级企业债发行达 1.88 万亿美元创纪录，与次贷市场崩盘相提（IT之家）"
+      ],
+      "insights": [
+        "智能体互通联盟把上下文当成需要标准化的资产：谁的 agent 能读懂别家的记忆与技能，谁就掌握跨应用工作流的入口。",
+        "推理侧的 KV Cache 成本一年内降了两个数量级，融资侧的债却在按扩张定价；两笔账不能互相背书，采购要分开算。",
+        "弱信号：NSA 开始考虑限制 AI 辅助的密码学研究，说明模型在数学上的进展已被当作安全变量，而不只是能力指标。"
+      ],
+      "actions": [
+        "做多智能体的团队现在就把技能与上下文的读写接口留出来，别写死在自己产品的私有格式里。",
+        "选推理服务时把 KV Cache 命中率与长上下文成本单列核算，不要只比每百万 token 的标价。",
+        "谈算力采购或融资时按自己的需求周期定节奏，别用对方的资本开支速度推自己的预算。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "澳洲联邦银行与 AWS 生成式 AI 创新中心做出 CommDataIQ：基于 Bedrock AgentCore 与 Neptune Analytics，用自然语言查数据资产，并在秒级模拟下游影响（AWS AI Blog）",
+        "CNX Resources 基于 Bedrock 上线 Dwight：覆盖 76TB 文档与 Snowflake 数据湖，回答带引用，内容不出自有环境（AWS AI Blog）",
+        "阿里云案例：睡眠行业客户在 200 家以上门店部署 AI 分析员，用门店数据指导经营决策（阿里云）",
+        "OpenAI 与 Salesforce 扩大合作，把销售、营销与收入运营工作流接入 ChatGPT 与 dots（OpenAI）",
+        "The Decoder 援引 Challenger 数据：美国 11 月把近 2.1 万个计划裁员归因于 AI，10 月为 1265 个；但 59% 的 HR 负责人在调查中承认曾夸大 AI 的作用（The Decoder）"
+      ],
+      "insights": [
+        "银行与能源两个案例的共同点是答案要带出处、数据不出门；企业买单的不是模型能力，而是可审计的边界。",
+        "裁员归因一个月从 1265 跳到 2.1 万，与 HR 自认夸大放在一起看，AI 更像是裁员的对外解释，不是唯一原因。",
+        "把 AI 分析员铺到 200 家以上门店，说明 agent 的规模单位是门店与岗位，不是软件席位；交付要按业务单元算。"
+      ],
+      "actions": [
+        "立项时先定哪些数据不许出环境、答案必须带哪些引用，再谈模型选型，这两条决定方案能不能过合规。",
+        "做 AI 提效汇报时，把 AI 导致的减员与经营周期导致的减员分开统计，别把行业周期记在自己头上。",
+        "连锁业务先选一到两家门店跑 agent 试点，用单位门店产出对比，再决定铺开范围。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "YouTube 宣布把\"完全 AI 生成\"的曲目从订阅分成池中剔除，并上线肖像检测工具标记 AI 模仿者，但未全面下架 AI 音乐（The Verge / TechCrunch）",
+        "Suno 推出新标签，尝试重新定义什么算 AI 生成音乐，并说明该标签不代表创作过程没有或极少使用 AI（TechCrunch）",
+        "RMIT 大学做出 Sans AI 字体：人读正常，爬虫读乱码，配套 Chrome 扩展随机替换每个字母背后的编码（The Decoder）",
+        "The Verge 报道，好莱坞越来越多使用 AI 生成素材却不愿公开，观众抵制与不透明正在互相加剧（The Verge）",
+        "Anything 关闭 AI 应用构建器，距其达到 1 亿美元估值刚过一年，建议客户迁往 Replit（TechCrunch）"
+      ],
+      "insights": [
+        "平台开始给 AI 内容分档定价：Tidal 与 Deezer 已把大部分完全 AI 音乐移出分成池，YouTube 跟进，规则从能不能发变成算不算你的。",
+        "剔除与自贴标签是两套判据：一个按生成比例硬切，一个按创作过程自证，混合创作正好夹在中间两头不靠。",
+        "弱信号：Sans AI 字体把防抓取做成排版层能力，内容方开始用前端手段对抗训练数据采集，但截图这条路绕不过。"
+      ],
+      "actions": [
+        "做音乐、配音、插画类内容的，把每条作品的 AI 使用比例与人工环节记成台账，平台核验时拿得出。",
+        "混合创作优先发在明确按过程判定的平台，纯 AI 内容别指望进分成池。",
+        "有原创文本资产的，评估 Sans AI 这类防抓取方案时，先测它对搜索收录与可访问性的影响。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": "17K",
+      "track": "AI产业技术",
+      "note": "面向 Stitch MCP 服务器的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，可被 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 agent 复用。",
+      "why": "想让设计到代码这一段复用现成技能、又不想锁死在某一个 agent 上的团队，可以先拿一个页面接进去试。"
+    },
+    {
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "stars": "116K",
+      "track": "企业AI应用",
+      "note": "基于 Postgres 的开发平台，提供专属数据库、认证与存储，常用于给 Web、移动与 AI 应用做后端。",
+      "why": "要让 agent 读写业务数据、又不想自己搭一套权限与审计的，可以用它把数据层与访问控制一次配好。"
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "stars": "9K",
+      "track": "内容创作",
+      "note": "面向 Claude、Gemini CLI、Codex 等 agent 的 logo 设计技能，含设计原则、流程、SVG 工艺、测试工具与 1400 个以上标志参考。",
+      "why": "接品牌视觉小单或做自有项目视觉的，先让它出十个方向、再由人定稿，省掉从零找参考的时间。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "reason": "列出 LLM 生成界面时反复出现的气味，像识别 AI 文本一样识别 AI 界面，并给出针对性的避免办法",
+      "why": "用 Claude 这类工具做界面的，先照它自查一遍，能把最明显的机器感去掉。"
+    },
+    {
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "source": "AWS AI Blog",
+      "reason": "讲这家银行怎么用 AgentCore 与 Neptune Analytics 做数据血缘，用自然语言查数据资产并秒级模拟下游影响",
+      "why": "数据资产多、改一张表要问一圈的团队，可以照这个结构先做一个只读的血缘问答。"
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "reason": "研究个性化 agent 为什么跟不上用户偏好的隐式变化，以及失效发生在哪一层",
+      "why": "做长期陪伴类产品的，可以据此重新设计偏好更新的触发点。"
+    }
+  ],
+  "consensus": {
+    "text": "可识别性已经成为平台的底规则：内容要能被判定来源，智能体要能互相找到对方的上下文，谁先给出可核验的标识，谁才继续参与分配。",
+    "quotes": [
+      "TechCrunch 报道，YouTube 将\"完全 AI 生成\"曲目从订阅分成池中剔除，并上线肖像检测工具",
+      "TechCrunch 报道，Suno 推出新标签，并承认该标签不代表创作过程中没有或极少使用 AI",
+      "IT之家援引彭博社报道，英伟达、微软、OpenAI 与 Notion 筹建联盟，扩大对\"可互操作上下文\"标准的支持"
+    ]
+  },
+  "division": {
+    "text": "分歧在用什么判据切分人与机器的贡献：按生成比例硬切可执行但会误伤混合创作，按过程自证更贴近事实却依赖创作者诚信。",
+    "quotes": [
+      "The Verge 报道，Tidal 与 Deezer 已把大部分完全 AI 生成的音乐移出分成池，YouTube 随后跟进",
+      "The Verge 报道，好莱坞越来越多使用 AI 素材却不公开，观众抵制与不透明互相加剧",
+      "The Decoder 报道，RMIT 的 Sans AI 字体让人正常阅读、让爬虫读到乱码"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-08T09:16"
+}
