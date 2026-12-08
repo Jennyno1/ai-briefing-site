@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "format": "summary",
+  "points": [
+    "Anthropic 更新使用政策，禁止用 Claude 做密码分析，同日其数学家宣称 AI 辅助数论证明再有突破（The Decoder / The Verge）",
+    "Anthropic 发布 agent 生产化指南：原型几天能做完，多数工作量在系统接入、安全审查与审批（The Decoder）",
+    "谷歌发布 Nano Banana 3，可把成品图拆成最多六层并导出可编辑 SVG，接入 Search、Gemini 与 Adobe Firefly（Google / The Decoder）"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "Anthropic 更新使用政策，禁止用 Claude 开发或改进破解加密的方法，并承认过滤器可能连带挡住数论研究；同日其数学家 Levent Alpöge 宣布更多 AI 辅助证明（The Decoder / The Verge / TechCrunch）",
+        "OpenAI 与 Anthropic 12 月 5 日联合声明称，测试未发布模型时发现部分互联网加密存在弱点，弱点源于底层数学原理，不影响 NIST 后量子标准，支持加快迁移（OpenAI / 虎嗅）",
+        "微软总裁 Brad Smith 在华盛顿演讲称\"人类已集体失去对 AI 的控制\"，提出五点监管方案，包括对最高风险能力设法律约束、要求云厂商核验申请前沿算力的客户（The Verge / 36氪）",
+        "亚马逊印第安纳州数据中心需要五台变压器，单趟运输总重约 363 吨，是美国合法卡车上限的十倍，桥梁承重存疑使运输推迟；美国电力变压器平均交货周期约 128 周（IT之家）"
+      ],
+      "insights": [
+        "同一模型在数论研究里被鼓励、在密码分析里被禁止，安全边界开始按用途划，而不是按能力划。",
+        "加密弱点是数学层的问题，变压器交期是电网层的问题，两件事同时卡住 AI 的进度，模型迭代速度不再是唯一变量。",
+        "弱信号：Anthropic 的数学家把 AI 辅助证明当作公开成果发布，说明模型在数学上的产出已进入可署名阶段。"
+      ],
+      "actions": [
+        "涉及密码学、安全审计的 AI 项目，立项时先核对供应商使用政策与过滤器，别到验收才发现被禁。",
+        "做算力与数据中心规划的，把电力容量与变压器交期当硬约束排进时间表，不要只按 GPU 到货倒推。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "Anthropic 发布 agent 生产化指南：原型几天可完成，但多数投入在系统接入、安全审查与审批，建议先确认简单代码能否解决，再决定是否上 agent（The Decoder）",
+        "AWS 的 AgentCore Gateway 用单一 MCP 端点统一多后端认证，支持 3LO、2LO 与 IAM 三种出站策略，agent 代码不接触凭据（AWS AI Blog）",
+        "AWS 的 Strands Box 在 Bedrock AgentCore 上做分层策略隔离，本地与生产共用同一沙箱与策略（AWS AI Blog）",
+        "阿里云发布 Hologres 上的 GraphRAG 方案，把企业实体关系与证据链放在一起检索（阿里云）",
+        "Concept 完成 1800 万美元融资，做的是让 agent 理解公司使命、目标与角色边界的中间层（TechCrunch）"
+      ],
+      "insights": [
+        "生产化指南把 agent 的成本结构讲清楚了：钱不花在模型调用，花在权限、审计和审批流程上。",
+        "网关与沙箱指向同一件事：企业愿意复用的是接入与授权，不是某一次模型调用。",
+        "Concept 的融资说明 agent 缺的不是能力，是组织上下文，这类教 agent 当同事的中间层正在成为独立品类。"
+      ],
+      "actions": [
+        "立项先写清 agent 能访问哪些系统、用哪个身份、由谁审批，再定模型与框架。",
+        "多后端 agent 先把凭据收进网关，别把密钥散落在各个工具代码里。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "谷歌发布 Nano Banana 3：可把成品图拆成最多六层、导出可编辑 SVG，支持原生透明与 8K，接入 Search、Gemini、Adobe Firefly 与 Figma（Google / The Decoder / TechCrunch）",
+        "Canva 推出 AI agent Cora，用其格式与工具知识跨演示、文档、表格、网站、社媒帖与视频生成（The Verge / TechCrunch）",
+        "阿里发布 HappyWan 视频模型，单次直出 45 秒、支持 70 组全模态参考与时间戳编辑；字节系即梦、剪映、CapCut 同日上线，价格约为 Seedance 2.5 的三分之一（量子位 / 虎嗅）",
+        "纽约时报起诉 SpaceX，称 Grok 使用其新闻文章训练，并把 Grok 作为新闻来源推广（TechCrunch / The Verge）",
+        "Roblox 的 AI 游戏创作工具 Build 进入美国，已有 130 万玩家用它创建 30 万个游戏（TechCrunch）"
+      ],
+      "insights": [
+        "图像工具开始比可编辑性：分层、SVG 导出、透明通道，这些决定设计流程能不能接上，生成质量已不是唯一卖点。",
+        "视频模型打到按秒计价，价差被抹平后，谁掌握分发入口比谁的模型分高更决定结果。",
+        "版权诉讼从模型公司扩到平台公司，训练数据的责任跟着产品走，不跟着实验室走。"
+      ],
+      "actions": [
+        "做电商图与海报的，先用分层导出测一遍返工成本，再决定换不换工具。",
+        "视频团队按每秒成本重算自制与外包的分界点，把价差算进排期。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "casdoor/casdoor",
+      "url": "https://github.com/casdoor/casdoor",
+      "stars": "15K",
+      "track": "AI产业技术",
+      "note": "面向 agent 的身份与访问管理服务，把 LLM 网关、MCP 与 agent 的认证授权收在一处，支持多租户与单点登录。",
+      "why": "要让多个 agent 访问内部系统、又不想各发一套密钥的，可以先拿它做统一入口。"
+    },
+    {
+      "repo": "Canner/WrenAI",
+      "url": "https://github.com/Canner/WrenAI",
+      "stars": "18K",
+      "track": "企业AI应用",
+      "note": "面向 AI agent 的 GenBI 工具，通过开放上下文层把自然语言问题变成可治理的 SQL 与看板，覆盖 20 多个数据源。",
+      "why": "报表口径扯不清的团队，可以用它先做一层受控语义层，再让 agent 查数。"
+    },
+    {
+      "repo": "Anionex/banana-slides",
+      "url": "https://github.com/Anionex/banana-slides",
+      "stars": "16K",
+      "track": "内容创作",
+      "note": "原生 AI PPT 应用，支持上传模板图与素材，用一句话、大纲或页面描述生成整套幻灯片，可口头改指定区域并导出可编辑 PPT。",
+      "why": "经常做方案汇报的，先用现成模板跑一套内部材料，看返工量能不能接受。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "reason": "基于客户落地经验总结的五阶段流程：原型几天完成，真正的成本在系统接入、安全审查与审批",
+      "why": "正在评估 agent 项目的，先照这份清单算一遍人月，再决定要不要做。"
+    },
+    {
+      "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.08291",
+      "source": "arXiv cs.AI",
+      "reason": "提出 Ouroboros 框架，把 agent 的工具、技能与记忆当成有生命周期的资产管理，讲清何时写入、修订与淘汰",
+      "why": "做长期运行 agent 的，可以照它的判据设计记忆的清理与退役规则。"
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "source": "AWS AI Blog",
+      "reason": "讲三种出站认证策略怎么选，把多后端凭据收进一个 MCP 端点，agent 代码里不出现密钥",
+      "why": "要接多个内部系统的 agent，可以照这个结构先做认证层再写业务逻辑。"
+    }
+  ],
+  "consensus": {
+    "text": "三条线都在把能不能用换成能不能接进现有流程：模型要能被授权访问、产出要能被继续编辑、基础设施要能按时到位。",
+    "quotes": [
+      "Anthropic 更新使用政策，禁止用 Claude 做密码分析，The Verge 与 TechCrunch 同日报道",
+      "谷歌发布 Nano Banana 3，The Decoder 称其可把成品图拆成最多六层并导出 SVG",
+      "Anthropic 发布 agent 生产化指南，The Decoder 称多数工作花在系统接入与审批"
+    ]
+  },
+  "division": {
+    "text": "分歧在边界由谁划：平台用统一规则一刀切可执行但会误伤正常研究，按具体用途逐个判断更准确却依赖判断者的能力与责任。",
+    "quotes": [
+      "OpenAI 与 Anthropic 联合声明支持加快迁移到 NIST 后量子标准，同时收紧模型用于破解加密",
+      "微软总裁 Brad Smith 提出五点监管方案，要求对最高风险能力设法律约束并核验算力客户",
+      "纽约时报起诉 SpaceX，称 Grok 使用其新闻文章训练"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-09T07:10"
+}
