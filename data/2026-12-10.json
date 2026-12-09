@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-10",
+  "format": "summary",
+  "points": [
+    "Google 全球铺开企业版 Gemini agent，可调用 Claude 与 OpenAI 模型，并推出带公司邮箱的 Minis（The Verge / The Decoder / IT之家）",
+    "AWS 上线 AgentCore payments，接 Stripe、PayPal 与 Amazon Pay，买家逐笔确认后 agent 可在对话内付款（AWS AI Blog）",
+    "秘塔把 AI 视频做到 1 分钱每秒，15 秒 2K 约 2 毛，用的是满血 MiniMax H3（量子位）"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 称其内部模型在流体、结构与机器人仿真中自主优化工程设计，思考时间加长后，未见任务的平均分从 0.26 翻到 0.52（The Decoder）",
+        "中国信通院公布全球大模型评测，前十席位中只有 MiniMax M4 来自国内，代码能力强弱分化明显（量子位）",
+        "谷歌论文称破解比特币私钥需 13 台互联量子计算机，目前无实际威胁（36氪）",
+        "微软 CEO 发长文称，只往数据中心塞人才建不起前沿经济体，被媒体解读为回应 Dario Amodei 的观点（量子位）",
+        "地平线发布具身基座世界模型 HWM-0，从逾 10 万小时人类、机器人与仿真交互数据学习，DROID 八项真机任务平均进展分 75.75%（IT之家）"
+      ],
+      "insights": [
+        "26 到 0.52 的翻倍来自给模型更多推理时间，涨点开始用算力时长买，而不只是换更大的模型。",
+        "评测前十只剩一家国内公司，国产模型在代码项上的差距比总分更难补。",
+        "13 台量子计算机的门槛说明，当下的急迫性是密码迁移的排期，不是明天的破解。"
+      ],
+      "actions": [
+        "做设计或仿真优化的，先试同一模型加更长推理预算，再评估要不要换模型或上专用工具。",
+        "加密迁移按标准节奏排期，别按\"量子计算明天就来\"或\"永远不来\"两种极端做预算。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 上线 AgentCore payments：一个 API 打通 Stripe、PayPal 与 Amazon Pay，带买家逐笔批准、签名授权与调用可观测（AWS AI Blog）",
+        "Google 全球铺开企业版 Gemini agent，可在 Workspace 与 Slack 内执行任务，同期推出可自建的 Minis，用公司邮箱作为身份（The Verge / The Decoder）",
+        "澳洲联邦银行与 AWS 生成式 AI 创新中心做出数据血缘应用 CommDataIQ，用自然语言问数据资产、秒级模拟下游影响（AWS AI Blog）",
+        "阿里云博客记录睡眠行业客户把 AI 分析师铺到 200 多家门店（阿里云）",
+        "SACR 分析称 agent 已把漏洞发现变成商品，企业修复仍滞后数周，原因在归属不清与安全检查流于形式（The Decoder）"
+      ],
+      "insights": [
+        "支付能力补齐后，agent 从推荐直接走到下单，门槛移到了授权凭证与退款责任。",
+        "给 agent 发公司邮箱、允许它调用竞品模型，说明企业入口的竞争点落在身份与编排，不在单个模型分数。",
+        "银行案例里最被认可的是回答\"这个数从哪来、改了下游会怎样\"，生成报表只是顺带。",
+        "弱信号：漏洞发现商品化之后，安全团队的瓶颈从发现转到派单、验收与追责。"
+      ],
+      "actions": [
+        "让 agent 碰支付的，先确认通道是否支持买家逐笔确认与签名授权，再把额度上限与退款责任写进流程。",
+        "给每个 agent 单独身份和最小权限，别把它的访问挂在员工账号上，出事时审计才分得清人与机器。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "秘塔把 AI 视频打到 1 分钱每秒，15 秒 2K 约 2 毛，调用满血 MiniMax H3（量子位）",
+        "昆仑万维 Skywork 推出全音频一体化模型 SkyAudio，把声音理解、生成与编辑接进同一创作流程（量子位）",
+        "千问创作上线 HappyWan，首次生成限时免费（量子位）",
+        "ChatGPT 重回美国 iPhone 免费榜第一，CapCut 位列前十（TechCrunch）",
+        "虎嗅报道 AI 角色陪伴应用开始出海，靠虚构人设与关系卖订阅（虎嗅）"
+      ],
+      "insights": [
+        "1 分钱每秒意味着一分钟成片成本约 6 毛，试错比人工改一版便宜，瓶颈从生成转到挑选与审片。",
+        "音频把理解、生成、编辑收进一个模型，工具价值落在\"改到满意\"的往返次数，不在单次出声质量。",
+        "陪伴类产品卖的是关系而不是作品，留存与付费曲线跟创作工具完全不同，选题与投放不能照搬。",
+        "生成与剪辑同时出现在美国免费榜前十，两个环节在大众侧已经并列，不必再分先后。"
+      ],
+      "actions": [
+        "视频排期先按每秒单价重算自制与外包的分界，把 1 分钱每秒这类报价放进比价表。",
+        "做音频内容的，用一体化模型跑一版配音与改音，量一遍从脚本到成品的实际耗时，再决定采购。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": "16K",
+      "track": "AI产业技术",
+      "note": "2 MB 的纯 Rust 3D 建模引擎，面向 AI agent，支持 B-rep 建模、CLI 与 MCP server，定位是无头 Blender 的替代。",
+      "why": "要让 agent 直接产出可编辑三维模型的，先拿它跑一个零件，看几何精度与调用开销能不能接受。"
+    },
+    {
+      "repo": "Skyvern-AI/skyvern",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "stars": "24K",
+      "track": "企业AI应用",
+      "note": "用 AI 驱动浏览器完成网页流程自动化，页面改版时靠视觉与语义判断继续走，不用逐个维护选择器。",
+      "why": "有大量重复网页操作的对账、录单、取数团队，可以挑一条流程先自动化，量一遍人工节省。"
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "stars": "33K",
+      "track": "内容创作",
+      "note": "开源 Office SDK，把文档与表格的编辑、计算、协作、文件处理嵌进自有产品，同时面向人和 agent 调用。",
+      "why": "想把报表或文档能力嵌进自己产品的，先用它搭一个最小页面，验证协作与导入导出够不够用。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge",
+      "reason": "讲企业版 Gemini agent 的可用范围与自建 Minis 的机制，包含跨模型调用以及身份、权限的边界说明",
+      "why": "正在选企业 agent 平台的，可以照这篇核一遍身份、数据范围与可审计项。"
+    },
+    {
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "source": "AWS AI Blog",
+      "reason": "拆解 agent 收付款的授权链路：买家批准、签名授权、额度控制与可观测，三家支付通道走同一接口",
+      "why": "计划让 agent 直接下单的，先照它的授权结构画一遍自己的付款流程，再定技术方案。"
+    },
+    {
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "reason": "记录秘塔用 MiniMax H3 把视频生成压到 1 分钱每秒的定价与实测效果",
+      "why": "做短视频批量生产的，用它算一遍单条成本，再对比现有工具与外包报价。"
+    }
+  ],
+  "consensus": {
+    "text": "三条线都在把智能体的可用性换成可结算性：谁能证明授权、留下凭证、报出单价，谁才被放进真实流程。",
+    "quotes": [
+      "AWS 上线 AgentCore payments，支持 Stripe、PayPal 与 Amazon Pay，买家逐笔确认并带签名授权",
+      "Google 全球铺开企业版 Gemini agent，Minis 用公司邮箱作为身份，可调用 Claude 与 OpenAI 模型",
+      "秘塔把 AI 视频定价到 1 分钱每秒，15 秒 2K 约 2 毛，调用 MiniMax H3"
+    ]
+  },
+  "division": {
+    "text": "分歧在入口归属：借用人账号把智能体塞进现有工作台，上手快但权限边界混在账号里；给它独立身份与专属通道隔离清楚，却要重建分发与审批。",
+    "quotes": [
+      "Google 的 Minis 在 Workspace 内用用户现有凭证运行，只访问本人授权的数据",
+      "AgentPhone 融资 450 万美元，让 agent 自行注册电话号码并跨平台通信",
+      "澳洲联邦银行把数据血缘做在 AgentCore 与 Neptune 上，权限与取证留在平台侧"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-10T07:10"
+}
