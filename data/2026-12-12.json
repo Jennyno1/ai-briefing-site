@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-12",
+  "format": "summary",
+  "points": [
+    "OpenAI 发布 GPT-6.3 Astra，原生处理音频与视频、不再先转成文字，持久模式可自主工作一天以上（OpenAI）",
+    "Anthropic 把内部 Model 7 的 AI 自动化研发风险从低上调为不确定，下一代前沿模型预训练推迟到 2027 年 1 月（The Decoder）",
+    "阿里 Qwen 发布 Qwen-SVG，用 SVG 与自研 CodeAudio 把画面、动画、字幕与声音都写成代码（阿里云）"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 发布 GPT-6.3 Astra，原生理解音频与视频，不再依赖转写稿，新增持久模式可连续自主工作超过一天，距上一代发布不到一个月（OpenAI / The Decoder）",
+        "OpenAI 首次公布能耗口径：一次典型请求耗电 0.33 瓦时，用量最高的 10% 把它抬到 2.9 瓦时，不含 API 与预训练（The Decoder）",
+        "Anthropic 内部模型 Model 7 已能自行提出、实现并验证部分研发改进，部分达到生产可用标准，能力提升速度为历史水平的 2.17 倍（The Decoder）",
+        "阿里 Qwen 发布 Qwen-SVG，产物是 SVG 代码与自研音频格式 CodeAudio，每个元素都能单独改动，一条提示词出带字幕与配音的动画场景（阿里云 / The Decoder）",
+        "量子位报道 OpenAI 已解散数学团队，该团队此前在攻关数学猜想（量子位）"
+      ],
+      "insights": [
+        "模型能直接读视频与音频之后，产品要解决的就不再是把内容转成文字，而是一段连续输入里哪些片段该被记住。",
+        "能耗数据把成本拆成两层：平均成本很低，少数重度用户却贡献了大部分负载，按席位收费与按用量收费的报价会越拉越开。",
+        "风险等级从低改成不确定，等于官方承认已经观测到模型能自己改进研究流程；能力评估只能前置到每次训练之前，发布后再补测没有意义。",
+        "弱信号：生成结果写成代码而不是隐向量，产物天然可编辑、可版本管理，批量内容的返工从重生成变成改几行。"
+      ],
+      "actions": [
+        "要接长任务的，先把中途断掉怎么续、状态存在哪写进方案，再谈持久模式能省多少人力。",
+        "有模型采购预算的，按典型请求与重度用户两档重算成本，别只拿官方平均值做报价。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 上线 Claude Managed Agents for Amazon Bedrock 预览版：Anthropic 的托管 agent 循环作为 AWS 服务运行，模型调用走客户账户内的 IAM 角色，工具跑在客户自控环境，私有系统经 AgentCore Gateway 访问（AWS AI Blog）",
+        "高盛考虑把投行初级员工年度招聘规模削减至少 10%，涉及减少社招人数与 2028 年暑期实习名额，讨论限于投行咨询与融资团队，不涉及交易员，计划未最终确定（36氪）",
+        "闲鱼发布 AI 商品治理公告，列出六类重点治理对象，禁止境外大模型账号买卖、出租、共享与会员代充，点名 ChatGPT、Claude、Gemini、Sora（IT之家）",
+        "腾讯云通报 HashiCorp 安全事件 HCSEC-2026-64：其维护的 Terraform Provider 不受直接影响，但用 HCP Terraform 管理腾讯云资源的客户需立即轮换凭据（IT之家）",
+        "高途教育称部分业务系统遭未授权访问，可能涉及用户手机号、昵称与订单信息，12 月 9 日发现当天即阻断，公司称不含密码与身份证号（IT之家）"
+      ],
+      "insights": [
+        "托管 agent 把模型调用与工具执行放进两个信任域，采购时第一个问题从数据存在哪变成哪些权限还留在自己手里。",
+        "招聘缩编先动初级岗位，说明被替代的是可标准化的产出环节，组织要先改的是入口岗位的培养路径。",
+        "账号与 API 中转被平台封禁，灰色供给断掉以后企业只能走云厂商与合规渠道，单价会上涨但账单可审计。",
+        "弱信号：两起安全事件都出在 CI 与业务系统的链路上，不碰模型本身也能让下游所有客户一起轮换凭据。"
+      ],
+      "actions": [
+        "要用托管 agent 的，先画一张权限图：哪些工具留在自己环境、哪些走网关，再定谁能发布新版本。",
+        "查一遍自己有没有在用 HCP Terraform 或类似的托管 CI，有就今天轮换凭据并记下时间点。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "Midjourney 把全部用户迁到 V9，支持更长的提示词，可生成排版与图表，新增 Thinking 模式、4K 放大与保持人脸一致的编辑模型（The Decoder）",
+        "商汤 SenseNova Realita 让国产 AI 视频模型做到 24 小时直播，官方称 1 分钟的成本比离线生成 1 秒还低（量子位）",
+        "Google 更新 SynthID Detector，可核查 C2PA 内容凭证，并推出 Verify AI API 供外部系统调用（Google）",
+        "阿里 Qwen-SVG 用代码生成整段动画场景，字幕、配音与画面在同一份产物里，改一个字不必重新生成整张图（The Decoder）"
+      ],
+      "insights": [
+        "排版与图表进了图像模型，做信息图与长图的流程从设计软件里拼版变成一次生成再改字，改字要多久决定这类内容能不能日更。",
+        "视频能 24 小时实时生成，内容单位从一条作品变成一个频道，排期逻辑换成持续供给。",
+        "生成标识开始能被外部验证，商用交付要预留可核查的元数据，光在角落写一行 AI 生成不够。",
+        "弱信号：代码成了新的画布，模板与素材的复用方式跟着变，做模板生意的壁垒在被重画。"
+      ],
+      "actions": [
+        "做长图与信息图的，先拿 V9 出一版带中文标题的图，量一遍改字与重排要花多久。",
+        "做直播或日更视频的，按分钟算清实时生成与预生成的价差，再定哪些时段用哪一档。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": "24K",
+      "track": "AI产业技术",
+      "note": "开源的 AI 剪辑桌面工具，本地运行，把播客、访谈、课程等长视频自动切成短视频，生成字幕、封面与发布文案，附带 MCP server。",
+      "why": "做短视频分发的可以先拿一期长访谈跑一遍，量从上传到出片的返工次数。"
+    },
+    {
+      "repo": "simstudioai/sim",
+      "url": "https://github.com/simstudioai/sim",
+      "stars": "30K",
+      "track": "企业AI应用",
+      "note": "把公司业务流程翻译成后台 agent 的开源平台，在可视化画布里编排模型、工具与数据，跑无人值守的任务。",
+      "why": "选一条每周重复三次以上的流程，先做成 agent 跑两周，比较人工耗时。"
+    },
+    {
+      "repo": "sarpstar/cinecode",
+      "url": "https://github.com/sarpstar/cinecode",
+      "stars": "3K",
+      "track": "内容创作",
+      "note": "用代码拍片的开源项目：AI 编程 agent 写脚本、逐帧生成画面、设计声音，最后交付一个 MP4。",
+      "why": "想做短片的可以先看它的示例工程，判断能不能只改分镜与配音就出片。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "source": "The Decoder",
+      "reason": "讲 Astra 的两个变化：直接吃音频与视频而不靠转写，以及持久模式可以无人值守跑一天以上，同时给出每任务成本的第三方对比",
+      "why": "在选主力模型的，可以照这篇核一遍音视频输入的适用场景与长任务的中断处理。"
+    },
+    {
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "source": "The Decoder",
+      "reason": "记录风险等级上调的依据：Model 7 已能自行产出可上生产的研发改进，而防御手段还挡不住装备充分的攻击者，因此推迟预训练并设观察期",
+      "why": "管模型发布的团队，可以照它的判据设计自己的门槛，把评级调整写成有触发条件的流程。"
+    },
+    {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "source": "AWS AI Blog",
+      "reason": "拆解托管 agent 的权限边界：模型调用跑在客户账户的 IAM 角色下，工具留在客户环境，私有系统通过 AgentCore Gateway 访问",
+      "why": "要过审计的，可以照这篇画一遍自己的信任域分界，再决定哪些工具允许托管。"
+    }
+  ],
+  "consensus": {
+    "text": "自动化的上限取决于模型能否在无人盯着的时候把长任务做完，并留下可核验的中间产物。",
+    "quotes": [
+      "OpenAI 发布 GPT-6.3 Astra，原生处理音频与视频，新增可连续工作超过一天的持久模式（OpenAI）",
+      "Anthropic 内部模型 Model 7 能自行提出、实现并验证部分研发改进，部分达到生产可用标准（The Decoder）",
+      "商汤 SenseNova Realita 实现 24 小时视频直播，官方称 1 分钟成本低于离线生成 1 秒（量子位）"
+    ]
+  },
+  "division": {
+    "text": "两边真正的分歧不是速度快慢，而是能力放出去之前要不要先证明自己能被叫停。",
+    "quotes": [
+      "Anthropic 把 AI 自动化研发风险从低上调为不确定，下一代前沿模型预训练推迟到 2027 年 1 月，并加 14 天等待期（The Decoder / 知乎）",
+      "MiniMax 内部模型 MIM 向科研机构分级开放，称部分前沿研究能力超出预期（量子位）",
+      "IDC 称 2026 年第三季度全球服务器收入 2276 亿美元，同比增长 97.3%，GPU 加速服务器占 57.3%（IT之家）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-12T07:10"
+}
