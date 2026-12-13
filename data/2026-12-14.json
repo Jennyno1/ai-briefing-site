@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-14",
+  "format": "summary",
+  "points": [
+    "GPT-6.3 Astra 发布：原生读音视频、可连续工作数小时，单任务成本降约三分之二",
+    "OpenAI 12 篇数学手稿给出扩展黎曼猜想新证明，数学家称难以辨认",
+    "AWS 预览 Claude 托管智能体：模型与工具留在企业自己的账号和环境"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 发布 GPT-6.3 Astra，首次原生理解音频与视频，不再需要先把画面拆成静帧、把声音转成文字再喂给模型（The Verge / OpenAI）",
+        "OpenAI 自报 Terminal-Bench 4.1 成绩高于 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本约为 Fable 的十分之一（Simon Willison）",
+        "Codex 上线 Persistent Mode，模型围绕一个多步项目自己迭代，进入 Resting 状态时不消耗 token，代价是更容易触及用量上限（The Decoder）",
+        "OpenAI 挂出 12 篇数学手稿、约 1200 页，其中约 150 页给出扩展黎曼猜想的证明；苏黎世大学数学教授 Abhishek Saha 称其\"像超人 AI 臆想的迷幻梦，与可辨认的人类数学差别很大\"（The Decoder / 量子位）",
+        "Allen 人工智能研究所发布开源模型 Molmo 3，40 亿与 80 亿参数版本在深度估计上超过 Gemini 4 Argon、GPT-6 Astra 等闭源 API 模型（The Decoder）",
+        "200 多名密码学者联名致信，要求 OpenAI 与 Anthropic 放开密码研究限制（36氪）",
+        "NVIDIA 研究团队提出 Nanolize，让负责写代码的 agent 与负责设计测试的 agent 之间加一道防火墙，重写开源项目平均少 45%–59% 代码且功能不变（The Decoder）"
+      ],
+      "insights": [
+        "原生音视频加持续工作，把模型从一次问答变成一段工时，计价单位会从 token 转向任务与时长的组合。",
+        "数学证明既是能力展示，也暴露验证难题：结论可校验，推理路径人读不懂，核验成本集中到少数专家身上。",
+        "小模型在深度估计上超过旗舰闭源模型，通用榜单不能替代分项选型。",
+        "弱信号：密码学界主动要求放开研究边界，说明 AI 的证明能力与安全红线迟早正面相撞。"
+      ],
+      "actions": [
+        "挑一个现在要跑一整天的多步任务，统计它需要几次人工介入，再决定值不值得给模型开长任务模式。",
+        "用长任务模式前先设额度上限与检查点，别让它在没人看的时候把当月用量烧完。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 上线 Claude Managed Agents for Amazon Bedrock 预览版，Anthropic 的托管智能体循环作为云服务运行：模型调用走企业账号里的 IAM 角色，工具跑在企业自己控制的环境，私有系统经 AgentCore Gateway 接入（AWS AI Blog）",
+        "Jamf 用 Bedrock、Strands Agents SDK 与 AgentCore 搭建生产级 IT 助手，管理员用自然语言查自家苹果设备群（AWS AI Blog）",
+        "Databox 给 AI 分析师 Genie 接上 AgentCore Memory，跨对话保留每个用户的上下文，小团队选托管记忆而非自建（AWS AI Blog）",
+        "AgentCore 新增 Continuous insights，把反复出现的 agent 失败聚成带固定 ID 的 insights，用来看 prompt、工具或模型改动到底修好了哪类问题（AWS AI Blog）",
+        "GUESS 在 Bedrock 上做虚拟搭配助手，把\"约会夜闪亮造型\"这类开放请求，经可检查的 JSON 检索计划转成在售目录里的整套搭配（AWS AI Blog）",
+        "虎嗅一篇复盘：团队月报从三周压到一天半，但作者说自己的工作强度反而更大（虎嗅）"
+      ],
+      "insights": [
+        "托管的重心从交给第三方代管，移到边界留在自己账号里：模型用谁的权限调、工具在谁的环境跑，说清了才敢上生产。",
+        "企业缺的往往不是新功能，而是持续追踪失败的能力。失败能按固定编号归类，改一次才知道有没有效。",
+        "周期压缩不等于负担下降：省下的时间被审稿、对齐与决策填满，人从执行者变成了瓶颈。",
+        "弱信号：先落地的是设备运维、客服分析、零售搭配这类明确职能，通用\"企业大脑\"的说法在退后。"
+      ],
+      "actions": [
+        "上线前画一张运行边界图：模型调用用哪个角色、工具在哪个环境、私有系统走哪个网关，三者写不出来就先别接。",
+        "先接失败归集再接新功能，拿现有 agent 跑一周，看重复失败集中在哪一类。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "Google 更新 SynthID Detector，除自家水印外还能识别 C2PA Content Credentials，并开放 Verify AI API（Google / The Verge）",
+        "昆仑万维方汉在 MEET2027 称，中国短剧正在成为全球第四大视听形态（量子位）",
+        "阿里云公开 Qwen-SVG，用纯代码表示统一生成视觉、语言与音频（阿里云 / 量子位）",
+        "Product Hunt 上 Gemini Transcribe 1 与 Live 1 上榜，主打把语音内容快速转成文字（Product Hunt）"
+      ],
+      "insights": [
+        "标识正从\"加水印\"走向\"验来源\"：读制作链条上的凭据，比单点检测更接近平台真正想要的可追责。",
+        "短剧的产能与投放已经成型，AI 的增量落在改本子、做多语版本和批量出素材，而不是替代拍摄。",
+        "视觉、语言、音频用同一套代码表示之后，改一处就能让多个形态同步，重复制作会先被吃掉。",
+        "弱信号：平台开始认凭据，创作者交付时可能被要求附带生成与编辑记录。"
+      ],
+      "actions": [
+        "发布前用 SynthID Detector 与 C2PA 信息自查一遍，AI 生成图与实拍图分开标注，减少被平台误判的概率。",
+        "拿一条已有剧本跑两三个语区的字幕与配音，比同一内容的完播率，再决定投哪个市场。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "CursorTouch/Windows-MCP",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "stars": "13K",
+      "track": "AI产业技术",
+      "note": "Windows 上的电脑操作 MCP 服务端，让 AI 助手直接控制桌面应用、键鼠与窗口，把\"打开软件、点按钮、填表\"这类动作交给模型执行。",
+      "why": "想让 agent 接管本机重复操作的，先装一遍量它能独立完成几步，再决定哪些步骤必须留人工确认。"
+    },
+    {
+      "repo": "holaboss-ai/holaOS",
+      "url": "https://github.com/holaboss-ai/holaOS",
+      "stars": "11K",
+      "track": "企业AI应用",
+      "note": "企业可自建的开源智能体工作台，接 100 多个系统与 MCP，共享记忆，支持 Claude Code、Codex 或自带模型，数据留在自己机器上。",
+      "why": "内部系统多、又不想把数据交给第三方的，先在本地起一套，接一个真实系统验证权限与记忆是否够用。"
+    },
+    {
+      "repo": "pymupdf/PyMuPDF",
+      "url": "https://github.com/pymupdf/PyMuPDF",
+      "stars": "11K",
+      "track": "内容创作",
+      "note": "面向 AI 的版面感知文档引擎，把 PDF 与 Office 文件转成高质量 Markdown 并保留页码溯源，在 CPU 上就能跑，适合做 RAG 与内容再利用。",
+      "why": "把旧资料变成可检索内容库的，先用它转十份最难的 PDF，看表格与版式还原到什么程度再决定批量跑。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "reason": "官方说明新模型的三处变化：原生理解音频与视频、支持跨小时的持续任务、单任务成本大幅下降，并给出编程与视觉设计的自报分数",
+      "why": "正在做模型选型的，可以照它的分项成绩核对自家任务，再拿一个真实项目跑一轮对比。"
+    },
+    {
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "source": "The Decoder",
+      "reason": "拆解持续模式的机制：模型自己推进多步项目，休息状态不计 token，但连续运行会更快撞上订阅额度",
+      "why": "想把长任务交给它的，先按这篇的机制设计预算与检查点，别只看演示效果。"
+    },
+    {
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "source": "AWS AI Blog",
+      "reason": "讲一个小团队如何用托管记忆服务让 AI 分析师跨对话记住用户上下文，包括每轮对话前怎么加载记忆、上线全量用户后的结果",
+      "why": "自建客服或分析师助手的，可以照它的记忆加载顺序评估自研与托管的成本差。"
+    }
+  ],
+  "consensus": {
+    "text": "智能体能不能进生产，取决于它长时间自己干活时边界清不清楚、出错能不能复盘。",
+    "quotes": [
+      "AWS 预览 Claude Managed Agents for Amazon Bedrock，模型调用走企业账号的 IAM 角色，工具跑在企业控制的环境，私有系统经 AgentCore Gateway 接入（AWS AI Blog）",
+      "AWS AgentCore 的 Continuous insights 把反复出现的 agent 失败聚成带固定 ID 的 insights，用来判断 prompt、工具或模型改动是否真的修好了问题（AWS AI Blog）",
+      "OpenAI 的 Codex Persistent Mode 让模型在数小时里围绕同一项目自己迭代，Resting 状态不消耗 token，但用户更容易触及用量上限（The Decoder）"
+    ]
+  },
+  "division": {
+    "text": "一方愿意用超长证明和连续工时去证明能力上限，一方坚持没被独立核验的长链条不能进生产，分歧在可验证性是不是入场前提。",
+    "quotes": [
+      "OpenAI 发布 12 篇数学手稿、约 1200 页，含约 150 页的扩展黎曼猜想证明，数学教授 Abhishek Saha 称其\"像超人 AI 臆想的迷幻梦\"，与可辨认的人类数学差别很大（The Decoder）",
+      "200 多名密码学者联名致信 OpenAI 与 Anthropic，要求放开密码研究限制（36氪）",
+      "NVIDIA 的 Nanolize 在写代码的 agent 与设计测试的 agent 之间加防火墙，重写开源项目平均少 45%–59% 代码且功能保留（The Decoder）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-14T07:10"
+}
