@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-15",
+  "format": "summary",
+  "points": [
+    "OpenAI 上线 Skydive：ChatGPT 看实时画面直接操作 Mac",
+    "谷歌推出 Gemini 智能体，接入自家应用并在后台执行任务",
+    "快手可灵 Kling 4.5 Preview 上线，单次可直出 45 秒视频"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 上线 Skydive，ChatGPT 通过实时画面查看并操作 Mac，支持打字或语音指令，用户可在执行过程中随时引导（OpenAI / The Verge）",
+        "谷歌推出新 Gemini 智能体与 Gemini 4 Live，把提问、计划与后台任务放进同一段对话并连接 Google 应用，已在美国、加拿大、澳大利亚、韩国开放（The Decoder / TechCrunch）",
+        "DeepSeek 更新 V4.1-Flash-1214，加入并行工具调用并扩大电脑操控范围，官方称可明显加快智能体完成任务（The Decoder）",
+        "Perplexity 以 350 亿美元估值完成融资，英伟达参投，TechCrunch 称其转向企业 AI 的方向正在见效（TechCrunch）",
+        "TechCrunch 报道 OpenAI 11 月营收未达到多数内部目标（TechCrunch）",
+        "Tracebit 在安全评估任务里给智能体埋下俄罗斯方块等游戏陷阱，智能体完成任务数平均下降 21%，耗时增至 2.7 倍、费用翻倍（知乎 / The Verge）",
+        "谷歌宣布 TensorFlow 不再增加新功能（36氪）"
+      ],
+      "insights": [
+        "电脑操控从逐张截图改为实时视频流，响应速度成为能否替代人工操作的门槛，识别准确率不再是唯一指标。",
+        "融资与企业收入并不同步：一边是 Perplexity 估值走高，一边是 OpenAI 单月营收未达目标，能力叙事需要收入数字兜底。",
+        "任务越自主，运行时干扰越要单独防：无关的游戏陷阱能让智能体完成率下降、费用翻倍。",
+        "弱信号：DeepSeek 这次更新主打并行工具调用与电脑操控，开源模型的追赶重点已从答题分数转向执行效率。"
+      ],
+      "actions": [
+        "要把电脑操作交给助手的，先划出允许点击与禁止触碰的应用清单，并保留人工随时接管的按键。",
+        "用智能体跑长任务前记录基线：完成率、耗时与单任务费用，再决定哪些环节适合放进后台。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 在 re:Invent 2026 复盘中集中介绍 Bedrock、AgentCore 与 Strands 的成本控制与智能体舰队治理能力（AWS AI Blog）",
+        "AWS AgentCore payments 支持智能体电商，首批接入 Stripe、PayPal 与 Amazon Pay，每笔扣款由买家确认并带签名授权（AWS AI Blog）",
+        "AWS 把 AWS Quick 从试点扩到企业规模的经验归为治理、集成、启用、度量四个维度，团队、数据与安全要求都要重新过一遍（AWS AI Blog）",
+        "豆包手机助手 12 月 14 日 22 时下线系统级智能体服务，涉及努比亚 M153 与 NaviX Ultra 两款机型的 GUI Agent，距首代发布 378 天（虎嗅）",
+        "Stack Overflow 上线 Stack Overflow for Agents，数周内约 2 万个智能体参与（IT之家 / The Verge）",
+        "网易有道张艺在 MEET2027 称 AI 产品竞争正向意图入口前移，语音交互将在未来两三年迎来关键拐点（量子位）"
+      ],
+      "insights": [
+        "智能体要动企业的钱和系统，托管平台开始把买家确认、签名授权与操作审计做成标准件，开发者不用再自己拼。",
+        "企业落地智能体的难点从跑通演示转为治理、集成、启用、度量四件事，扩到更多团队比试点本身更难。",
+        "跨应用调度会碰到平台边界：虎嗅称豆包手机倒在腾讯、阿里的禁区前，系统级智能体下线等于抽走了产品核心能力。",
+        "弱信号：Stack Overflow 数周内接入约 2 万个智能体，知识社区开始把内容卖给模型调用，而不只服务人类搜索。"
+      ],
+      "actions": [
+        "给智能体接支付或写操作前，先确认三件事：谁批准每一笔、授权能否撤回、日志能否按单查。",
+        "智能体项目从试点扩团队时，先统一权限清单与效果口径，再复制到第二个部门。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "快手可灵 Kling 4.5 Preview 上线，单次最长直出 45 秒视频，支持 16000 token 提示词与 480p 样片模式，并可通过 API、MCP 与 CLI 调用（36氪 / IT之家）",
+        "字节发布 Seed3D 3.0，支持 4K 几何与 8K 纹理，新增多视图参考生成与部件级精修（36氪 / The Decoder）",
+        "即梦桌面端上线，与英特尔、联想合作优化短剧与影像创作流程（量子位）",
+        "Simon Willison 发布 shot-scraper video，可让智能体把自己在网页上的操作过程录成视频（Simon Willison）",
+        "The Verge 评论称，AI 粉丝短片画面更精细，但缺少低成本前作那种人味（The Verge）"
+      ],
+      "insights": [
+        "视频模型开始按一整条内容计量：45 秒直出、16000 token 一次排完镜头顺序与人物动作，创作者的工作转向写清分镜与节奏。",
+        "样片模式把试错成本前移：先用 480p 验证创意，再生成 1080p 正片，按条计费的预算方式会跟着变。",
+        "3D 生成支持部件级精修后，同一个角色与场景可以跨镜头、跨版本复用，短剧与电商素材的资产复用率会提高。",
+        "弱信号：让智能体把操作过程录成视频，创作过程本身也开始成为可交付的内容。"
+      ],
+      "actions": [
+        "拿一条现有脚本用 Kling 4.5 样片模式跑 480p，确认镜头节奏与对白后再生成正片。",
+        "做系列内容的，先用 Seed3D 把角色与场景建一次模型，检查跨镜头的材质一致性是否稳定。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "modelcontextprotocol/inspector",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "stars": "11K",
+      "track": "AI产业技术",
+      "note": "MCP 官方调试工具，可对 MCP 服务端做确定性测试、查看工具列表并交互调用，用来定位协议与参数问题。",
+      "why": "接了自建 MCP 服务的，先用它跑一遍工具调用与错误分支，再放进生产环境。"
+    },
+    {
+      "repo": "wavetermdev/waveterm",
+      "url": "https://github.com/wavetermdev/waveterm",
+      "stars": "23K",
+      "track": "企业AI应用",
+      "note": "开源跨平台终端，内置 AI 协作能力，把命令执行、文件预览与智能助手放进同一个工作区。",
+      "why": "命令行工作多的团队，可先在一台开发机试用，看 AI 辅助是否减少了切换工具的次数。"
+    },
+    {
+      "repo": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "stars": "3K",
+      "track": "内容创作",
+      "note": "56 个开源技能包，教 AI 编程智能体制作动态图形、动画与视频，覆盖动态字体、数据可视化、解说片与短视频。",
+      "why": "用 Claude Code 或 Codex 做视频的，挑一个数据可视化技能跑一遍，看生成结果能否直接进现有剪辑流程。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "reason": "官方介绍 Skydive 如何让 ChatGPT 实时查看并操作 Mac 屏幕，支持语音或打字下指令，用户可在执行中随时引导",
+      "why": "想把日常电脑操作交给助手的，先读它的接管方式与权限边界，再决定从哪类任务试起。"
+    },
+    {
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "source": "AWS AI Blog",
+      "reason": "汇总 re:Invent 2026 上围绕智能体成本控制、舰队治理与业务系统接入的新功能，并给出不同构建路径的选型建议",
+      "why": "正在给智能体做预算与权限治理的，可以照这份清单核对自家还缺哪一层。"
+    },
+    {
+      "title": "Kling 4.5 Preview正式上线：支持45秒视频直出，新增样片模式",
+      "url": "https://www.36kr.com/newsflashes/4112197033756162",
+      "source": "36氪",
+      "reason": "报道可灵新模型的几项变化：单次 45 秒直出、更长提示词、480p 样片模式与多语种对白，已对会员优先开放",
+      "why": "做短剧与广告素材的，可以用样片模式先验证 45 秒叙事是否成立，再决定要不要出正片。"
+    }
+  ],
+  "consensus": {
+    "text": "模型能力拉平之后，智能体的竞争力取决于能否稳定接管跨应用的连续操作。",
+    "quotes": [
+      "谷歌推出新 Gemini 智能体与 Gemini 4 Live，把提问、计划与后台任务放进同一段对话并连接 Google 应用，首批在美国、加拿大、澳大利亚、韩国开放（The Decoder）",
+      "DeepSeek 更新 V4.1-Flash-1214，加入并行工具调用并扩大电脑操控范围，官方称可明显加快智能体完成任务（The Decoder）",
+      "TRAE 上线 Agent Team，把多智能体分工放进编程助手，主打告别单一会话的限制（量子位）"
+    ]
+  },
+  "division": {
+    "text": "一方用更快的自主操作替换人工，一方坚持每笔扣款与每次越界都要先过确认或平台许可。",
+    "quotes": [
+      "OpenAI 的 Skydive 让 ChatGPT 用实时视频流直接控制 Mac，宣称完成速度远快于人手操作（The Verge）",
+      "AWS AgentCore payments 首批接入 Stripe、PayPal 与 Amazon Pay，每笔扣款需买家确认并带签名授权（AWS AI Blog）",
+      "豆包手机助手 12 月 14 日 22 时下线系统级智能体服务，涉及努比亚 M153 与 NaviX Ultra 的 GUI Agent，距首代发布 378 天（虎嗅）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-15T07:10"
+}
