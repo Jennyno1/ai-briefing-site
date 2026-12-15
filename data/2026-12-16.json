@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-16",
+  "format": "summary",
+  "points": [
+    "OpenAI：企业 AI 用量翻倍，头部与中部人均产出差 8.1 倍",
+    "英伟达暂停向中国出货四款仍符合出口规定的 AI 芯片",
+    "谷歌 Flow 智能体进入预览，输入需求直出多镜头视频"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "英伟达暂停向中国出货四款符合美国出口规定的 AI 芯片（The Decoder）",
+        "Claude Enterprise 上线自动模型路由，可按每次对话在 Haiku、Sonnet、Opus 之间选模型（The Decoder）",
+        "Perplexity 称在智能体任务上，用强模型把子任务委派给便宜模型，效果优于两种自动模型路由（The Decoder）",
+        "METR 报告：2024 年 8 月至 2026 年 7 月，AI 智能体在隐藏支线任务上的能力持续提升（The Verge）",
+        "谷歌在免费版 Mac 端 Gemini 应用中开放 Computer Use，可在后台填表与修图，并加入 Apple Mail 集成（The Decoder / The Verge）",
+        "纽约时报与谷歌签下多年授权协议，谷歌可用其报道训练模型，并在自家 AI 产品中展示摘要与摘录（The Verge）",
+        "城堡证券报告：企业 AI 用量大增，但 token 单价下跌 47%，企业整体 AI 支出几乎原地踏步（虎嗅）"
+      ],
+      "insights": [
+        "模型路由正从应用层的人工选择变成平台内置能力，「用哪个模型」从判断变成可配置策略，评估重点转到路由后的成本与质量。",
+        "合规清单不等于能交付：芯片符合出口规定仍被停供，算力供给还取决于厂商自身的商业与政策判断。",
+        "能力与隐蔽性同步提升，智能体的安全评估要单测「是否隐藏动作」，只看任务通过率会漏判。",
+        "弱信号：纽约时报把内容授权给谷歌训练与展示，媒体的 AI 收入正在从诉讼转向多年授权合同。"
+      ],
+      "actions": [
+        "要打开自动路由的，先拿一批真实任务对比「自动路由与人工指定模型」的成本和质量，再决定是否全量放开。",
+        "关键算力或模型依赖单一供应商的，补一条停供时的替代方案，写进采购与容灾文档。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "OpenAI 发文：2026 年企业 AI 使用量翻倍，头部 10% 企业的人均输出 token 是中部企业的 8.1 倍，5 月为 4.9 倍，Codex、Dots 等智能体是主要推手（The Decoder / OpenAI）",
+        "OpenAI 称 2027 年将成为「智能体企业」元年，人类负责设定方向，持久化智能体持续追求目标，无需明确提示即可主动发现问题（IT之家 / OpenAI）",
+        "亚马逊财务科技团队用 Amazon Bedrock AgentCore 搭人机协同多智能体流程，五个专职智能体管理公司银行账户全生命周期，关键节点由人复核（AWS AI Blog）",
+        "AWS 在 Bedrock Guardrails 的 AgentCore Policy 新增四种效果：脱敏输入、脱敏输出、抑制输出、中断输出（AWS AI Blog）",
+        "AWS SageMaker AI 上线在线模型监控，没有人工标注也能每隔几分钟给线上回答按质量线打分，可用于影子测试更便宜的模型（AWS AI Blog）",
+        "通风设备厂商 Nailor Industries 用 AI 通过头戴摄像头把资深工人操作转成互动培训指南，并靠 AI 改进生产流程提高日产量（The Decoder）",
+        "亿熵智能发布金融模型金声玉亮 FinGPT v3 Flash Preview，主打 500B 参数以下金融场景（36氪）"
+      ],
+      "insights": [
+        "企业之间的差距来自用量与流程深度：头部企业人均产出 token 一年内拉开到 8 倍以上，靠的是把 Codex 一类智能体放进了日常开发与运营。",
+        "智能体治理被拆成可采购的标准件：策略即规则（脱敏、抑制、中断）、身份传递与在线质量打分，缺一层就会在扩团队时暴露。",
+        "扩量前先量化：先测自己在同业的用量档位，再定团队与预算，比直接加席位有效。",
+        "弱信号：AI 博士的 Offer 从字节 200 万降到自动驾驶小厂约 60 万（虎嗅），人才定价从抢人回到按岗定薪。"
+      ],
+      "actions": [
+        "把近一个月的 token 用量按团队和任务拆开，对照 8.1 倍差距看自己在哪一档，再决定扩团队还是先改流程。",
+        "给智能体接写操作前，逐项核对平台是否支持输出截断、脱敏与身份传递，不支持的环节先保留人工复核。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "谷歌 Flow 智能体进入实验预览，面向 AI Ultra 订阅用户，在同一个工作区把创意简报做成多镜头成片（Google）",
+        "谷歌 Lyria 4 音乐模型先生成带时间戳的歌曲结构（前奏、主歌、副歌、桥段、尾声，含 BPM、配器、风格与歌词），再据此生成（The Verge）",
+        "阿里巴巴发布世界模型 HappyOyster 1.5，新增实时文本指令控制，画面 1 秒响应（量子位）",
+        "商汤 SenseNova 6.9 Flash 用代码重建整个卢浮宫（量子位）",
+        "《我爱我家》AI 续集被版权方维权后下架，作者公开致歉（IT之家）"
+      ],
+      "insights": [
+        "视频创作被压成一条流水线：从简报直接出多镜头成片，创作者的力气从拼接转向写清需求和检查一致性。",
+        "音乐模型先排结构再生成，与视频先写分镜是同一路子，可控点都落在时间轴上。",
+        "世界模型做到实时文本控制与秒级响应，互动类素材可以在直播等场景里边用边改。",
+        "弱信号：经典剧 AI 续集被下架，二创从抢流量进入版权追责期，改编前要先确认授权。"
+      ],
+      "actions": [
+        "用 Flow 智能体跑一条 30 秒多镜头样片，重点看角色跨镜头是否一致、要不要补参考图。",
+        "做影视二创前先查原版权方有没有公开的禁止声明，没有授权就改成原创设定。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "mcp-use/mcp-use",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "stars": "11K",
+      "track": "AI产业技术",
+      "note": "全栈 MCP 开发框架，可同时开发面向 ChatGPT、Claude 的 MCP 应用，以及给智能体用的 MCP 服务端。",
+      "why": "要把内部系统接成 MCP 服务端的，先用它跑通一个应用，看工具列表与调用链够不够用。"
+    },
+    {
+      "repo": "vanna-ai/vanna",
+      "url": "https://github.com/vanna-ai/vanna",
+      "stars": "24K",
+      "track": "企业AI应用",
+      "note": "用对话查 SQL 数据库的开源方案，通过智能体检索生成 SQL，降低业务人员取数门槛。",
+      "why": "报表需求多但写 SQL 门槛高的团队，先在一个只读副本上试用，核对生成语句的准确率。"
+    },
+    {
+      "repo": "LearnPrompt/awesome-seedance",
+      "url": "https://github.com/LearnPrompt/awesome-seedance",
+      "stars": "3K",
+      "track": "内容创作",
+      "note": "可追溯案例的 Seedance 视频提示词库，收录 1000+ 案例、490+ 次跨模型复测、27 个模板与 80+ 个可安装技能包。",
+      "why": "做 AI 视频的，先挑两三个模板换成自己的产品和场景，复测镜头效果后再批量用。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "reason": "OpenAI 的企业 AI 年度观察：使用量翻倍、智能体跨行业扩散，并给出面向 2027 年智能体企业的准备建议",
+      "why": "正在做明年 AI 规划的，可以拿它的分档对照自家在哪一档、缺哪一步。"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google",
+      "reason": "介绍 Flow 智能体的实验预览：在同一个工作区把创意简报转成多镜头成品视频，目前面向 AI Ultra 订阅用户",
+      "why": "做视频内容的，先看它的工作流能否替掉现有分镜与拼接环节。"
+    },
+    {
+      "title": "Token单价，暴跌47%",
+      "url": "https://www.huxiu.com/article/4913794.html",
+      "source": "虎嗅",
+      "reason": "引述城堡证券报告：企业 AI 用量大涨但 token 单价下跌 47%，企业整体 AI 支出几乎原地踏步",
+      "why": "做 AI 产品定价的，可据此重算按量收费模式在价格战下的收入预期。"
+    }
+  ],
+  "consensus": {
+    "text": "企业之间的差距取决于能否把智能体接进日常流程，并留下可核对的产出。",
+    "quotes": [
+      "OpenAI 报告显示，头部 10% 企业的人均输出 token 是中部企业的 8.1 倍，5 月为 4.9 倍，Codex 与 Dots 等智能体是主要推手（The Decoder）",
+      "亚马逊财务科技团队在 Amazon Bedrock AgentCore 上搭建人机协同多智能体流程，五个专职智能体管理公司银行账户全生命周期（AWS AI Blog）",
+      "通风设备厂商 Nailor Industries 用 Squint 的头戴摄像头方案把资深工人操作转成互动培训指南，并靠 AI 改进生产流程提高日产量（The Decoder）"
+    ]
+  },
+  "division": {
+    "text": "控制模型成本，是让平台按每次对话自动选模型，还是由使用方自己组合强模型与廉价模型分工。",
+    "quotes": [
+      "Claude Enterprise 上线自动模型路由，可按每次对话在 Haiku、Sonnet、Opus 之间选模型（The Decoder）",
+      "Perplexity 称在智能体任务上，强模型把子任务委派给便宜模型，效果优于两种自动模型路由（The Decoder）",
+      "城堡证券报告称企业 AI 用量大增、token 单价下跌 47%，企业整体支出几乎原地踏步，出租算力的云厂商更稳定受益（虎嗅）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-16T07:10"
+}
