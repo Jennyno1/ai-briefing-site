@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-18",
+  "format": "summary",
+  "points": [
+    "摩根大通给1.1万财富顾问每人配25个专业智能体",
+    "美国五州起诉九家AI公司，要求叫停超强模型开发",
+    "谷歌Flow开放创意智能体，文字简报可出多镜头成片"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "美国五个州在联邦法院起诉九家 AI 公司，要求叫停超强模型开发，被告包括 OpenAI、Anthropic、谷歌、Meta、SpaceX 与阿里巴巴、DeepSeek、月之暗面、智谱（虎嗅 / The Verge）",
+        "OpenAI 公布 Dynamic Weird Machine Programming，GPT-6 Cyber 能在攻击过程中按目标内存状态实时改写利用代码，对 NGINX HTTP/2 漏洞的测试每次运行都成功（OpenAI / The Decoder）",
+        "Anthropic 公布数百条由 AI 智能体生成的生物学假设，属于 Claude Conjectures 计划，并出资 12 万美元请研究者验证（The Decoder）",
+        "Mistral 发布两款更小的开放权重模型，称在性能与效率上对标中国开源模型（TechCrunch）",
+        "Physical Intelligence 发布新机器人模型，首次把动作与语言、图像、视频一起训练，内部测试可完成近 7 分钟的任务，前代只有 39 秒（The Decoder）",
+        "Allstate 把持续数周的 IT 中断归因于疑似 AI 驱动的网络攻击，同时微软 IIS 漏洞的一波入侵影响到约 80 家美国机构（The Decoder）",
+        "DeepSeek 开源昇腾推理代码之后，国产大模型开始反过来优化国产芯片（量子位）"
+      ],
+      "insights": [
+        "诉讼把矛头对准模型开发本身，监管重心从追究生成内容转向限制能力上限，模型发布节奏会多一层法律变量。",
+        "漏洞挖掘和攻击改写都开始由模型实时完成，同一批漏洞能打出机构级扩散，防御方的产出速度成了短板。",
+        "弱信号：开放权重小模型开始以推理效率对标中国开源模型，开源竞争的胜负手从参数规模转向单位成本。"
+      ],
+      "actions": [
+        "依赖外部前沿模型做安全的，先确认自己是否在受限分发名单里，不在就按公开版能力规划。",
+        "把对外暴露的 IIS、NGINX 类组件做一次版本核对，模型让漏洞复现变快后，补丁节奏要跟着改。",
+        "让 AI 出研究假设的团队，先写明验证由谁做、预算怎么批。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "摩根大通推出 AI 平台，近 1.1 万名财富管理顾问每人可调用 25 个专业智能体，覆盖贷款审批、投资组合分析、信托管理与税务策略（IT之家）",
+        "亚马逊财务科技在 Bedrock AgentCore 上搭人机协同多智能体流程，由事件驱动对账循环协调五个专职智能体，管理对公银行账户全生命周期（AWS AI Blog）",
+        "Bedrock AgentCore Policy 新增四种效应，可对工具输出做脱敏、抑制与中断（AWS AI Blog）",
+        "SageMaker AI optimizer 上线在线模型监控，不用标注数据也能每几分钟给线上回答打分，用来发现检索回归或影子测试更便宜的模型（AWS AI Blog）",
+        "OpenAI 报告 2026 年企业 AI 使用量翻了一倍以上，前沿公司与其他公司的差距在拉大（OpenAI）",
+        "花旗、美国银行、摩根大通等机构警告客户，授权 AI 智能体操作账户产生的损失由客户自负（The Verge）",
+        "劲牌公司宣布 2027 年起全员每周工作 4.5 天、年涨薪 6000 元且不减员（知乎）"
+      ],
+      "insights": [
+        "智能体在岗位上按专业分工，一个顾问背后有 25 个专职智能体，入口还是一个；采购该问的是接管了多少岗位动作。",
+        "治理动作被做进平台策略层，脱敏、抑制输出与中断调用成为策略项，不依赖提示词约束。",
+        "责任边界先由金融机构划出：客户授权智能体动账户，风险回到客户一侧，企业上线前须自己写明谁签字。",
+        "弱信号：AI 省下的工时开始分给员工，每周 4.5 天工作制被企业当成对外招聘与品牌的卖点。"
+      ],
+      "actions": [
+        "挑一个顾问或客服岗位，把它一天的动作列成清单，标出哪些可以交给智能体。",
+        "给智能体开账户或写权限前，先确认平台策略层能截断输出与调用，再谈放权范围。",
+        "上线前写清「谁授权、谁承担损失」一句话，交业务负责人签字。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "谷歌 Flow 的创意智能体进入实验预览，面向 AI Ultra 订阅用户，可在同一工作区把文字简报做成多镜头成片（Google）",
+        "Claude 桌面端上线 Quick Write，可用快捷键在任意应用里口述并自动润色；同时支持语音触发任务、写邮件与实时翻译（The Decoder / The Verge）",
+        "腾讯混元发布 Hy Image3.5，称内部盲测综合能力比上一版提升超过 30%，主打精准可控的专业创作工作流（量子位）",
+        "Adobe 在 Photoshop 与 Lightroom 加入全局开关，可关闭 Creative Cloud 里的全部生成式 AI 功能（The Verge）",
+        "Meta 的 Muse 智能体现在能生成图片和视频并分发到旗下各应用，其语音模型同步开放给开发者（TechCrunch）"
+      ],
+      "insights": [
+        "视频工具的产品形态从出一段素材变成接管一条流程，简报、分镜、多镜头进入同一个工作区。",
+        "创作者要的是可控和可关：国产图像模型主打可控工作流，Adobe 给出全局关闭开关，选择权成了卖点。",
+        "语音成了所有应用的通用输入层，听写落到任意窗口，键盘的份额被切走。",
+        "弱信号：Meta 把语音模型开放给第三方开发者，语音交互从自家硬件走向别家应用。"
+      ],
+      "actions": [
+        "做短视频的，拿一份真实简报在 Flow 里跑一次从脚本到多镜头，对比现有人工分镜的耗时。",
+        "常写口播稿或会议记录的，启用 Quick Write 直接在常用应用里口述成稿。",
+        "商用素材涉及生成内容的，先确认 Adobe 版本的关闭开关位置与团队合规要求。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "awslabs/mcp",
+      "url": "https://github.com/awslabs/mcp",
+      "stars": "10K",
+      "track": "AI产业技术",
+      "note": "AWS 官方开源的 MCP 服务端集合，让支持 MCP 的智能体直接调用 AWS 服务。",
+      "why": "已在 AWS 上跑业务的，先挑一个只读服务接入，验证权限边界再扩大范围。"
+    },
+    {
+      "repo": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "stars": "82K",
+      "track": "企业AI应用",
+      "note": "开源全栈可观测平台，覆盖指标、日志、链路与告警，内置 AI SRE 辅助定位故障。",
+      "why": "想给运维减负的，先在一小批机器上部署，对比它给出的根因建议与人工排查的差距。"
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "stars": "3K",
+      "track": "内容创作",
+      "note": "用 Three.js 与 Canvas 代码复刻 100 多个热门科普频道的视觉风格，做成 Claude Code、Codex 可调用的技能，不产生 AI 视频费用。",
+      "why": "做知识类视频的，挑一个对标风格，看生成的代码动画能否直接用作分镜。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "reason": "介绍 OpenAI 的 Dynamic Weird Machine Programming 方法：GPT-6 Cyber 在攻击中根据目标内存状态实时改写利用代码",
+      "why": "做安全评估的，可对照它判断自动化漏洞利用会怎样改变补丁优先级。"
+    },
+    {
+      "title": "九家AI被诉，下一轮估值先看谁签字",
+      "url": "https://www.huxiu.com/article/4914432.html",
+      "source": "虎嗅",
+      "reason": "梳理美国五州起诉九家 AI 公司的被告名单与诉讼逻辑，讨论估值与责任签字的关系",
+      "why": "关注 AI 监管与投融资的，可据此看清诉讼会从哪几个角度影响模型公司的估值。"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google",
+      "reason": "介绍 Flow 创意智能体的预览功能：在同一工作区把文字简报推进到多镜头视频",
+      "why": "做视频内容的，可据此判断下一代工具会把哪些环节收进一条流水线。"
+    }
+  ],
+  "consensus": {
+    "text": "智能体能否进生产，取决于权限与责任能否在系统里被限定并留痕。",
+    "quotes": [
+      "摩根大通推出 AI 平台，近 1.1 万名财富管理顾问每人可调用 25 个专业智能体，覆盖贷款审批、投资组合分析与税务策略（IT之家）",
+      "亚马逊财务科技在 Bedrock AgentCore 上搭人机协同多智能体流程，管理对公银行账户全生命周期，关键环节保留人工审批（AWS AI Blog）",
+      "花旗、美国银行、摩根大通警告客户，授权 AI 智能体操作账户产生的损失由客户自负（The Verge）"
+    ]
+  },
+  "division": {
+    "text": "内容工具的方向之争，是把生成流程一路自动化，还是把控制权与关闭权交还创作者。",
+    "quotes": [
+      "谷歌 Flow 创意智能体进入实验预览，可在同一工作区把文字简报做成多镜头成片（Google）",
+      "Adobe 在 Photoshop 与 Lightroom 加入全局开关，可关闭 Creative Cloud 全部生成式 AI 功能（The Verge）",
+      "腾讯混元发布 Hy Image3.5，称内部盲测综合能力较上一版提升超过 30%，主打精准可控的专业创作工作流（量子位）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-18T07:10"
+}
