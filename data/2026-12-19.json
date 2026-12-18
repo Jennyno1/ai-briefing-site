@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-19",
+  "format": "summary",
+  "points": [
+    "谷歌发布 Gemini Helium，编程档速度最快 2 倍，成本约三分之一",
+    "OpenAI 上线 GPT-Live-1.2，ChatGPT 能边看屏幕边听边说",
+    "谷歌 2027 年 1 月起禁止 AI 智能体无许可访问广告平台"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "谷歌发布 Gemini Helium，默认思考档位达到上代 Hydrogen 的最高智能评分，xhigh 档编程速度最快达 2 倍，100 万 token 上下文、五个可配思考档位，输入每百万 token 1.5 美元、输出 7.5 美元（IT之家 / The Decoder）",
+        "Helium 最高推理档在 Artificial Analysis 智能指数上与 Claude Opus 5.5 持平，成本约三分之一（The Decoder）",
+        "OpenAI 用 GPT-Live-1.2 取代 Advanced Voice Mode，ChatGPT 可以边说边看摄像头或共享屏幕，新增 15 种声音，开发者可通过 API 调用全双工视频（OpenAI / The Decoder）",
+        "谷歌发布 Gemini Titanium 前沿网络安全模型，称在 Chromium 发现 140 个此前未知漏洞，仅向获批伙伴开放（Google / Latent Space）",
+        "英国议会就 METR 被涂黑的安全报告向 Anthropic 施压，委员会主席 Liam Byrne 要求进安全阅览室看原文，并召回 Anthropic 英国负责人 Pip White 作证（The Decoder）",
+        "Scale Labs 发布 PSI Bench，测智能体处理跨数天到数周的日历与群聊任务，85 项里最强的 GPT-6.3 Astra 只完成约 52%，社交意识与坚持度明显不足（The Decoder）",
+        "英国《金融时报》调查称，谢尔盖·布林重新主导谷歌 AI 战略，部分算力分配连 CEO 皮查伊事先都不知情；效力谷歌 27 年的杰夫·迪恩负责的芯片项目算力被划给 Gemini 训练与 RSI 研究，随后离职创业（量子位 / 知乎）",
+        "微软把抗量子加密期限从 2029 提前到 2027 年底，称 AI 能找出攻击现有加密的新方法（The Decoder）"
+      ],
+      "insights": [
+        "Helium 在默认档给出上代最高分、价格压到三分之一，模型厂比拼的重点落到同一档能力下的单位成本。",
+        "智能体评测从单轮问答转向跨天任务，PSI Bench 的完成率说明卡点在社交判断与长期坚持，不在单步能力。",
+        "安全治理从追问模型能做什么，转向要求可查的报告原文，涂黑后的报告不再算合规交付。",
+        "弱信号：算力分配决策由创始人直接拍板、绕过 CEO，研究方向跟着显卡走。"
+      ],
+      "actions": [
+        "日常批处理与长文档任务切到 Gemini Helium，按每百万输入 1.5 美元、输出 7.5 美元重算月成本。",
+        "客服、教学这类要实时看屏幕的场景，用 GPT-Live-1.2 的 API 做一次带共享屏幕的试点。",
+        "要派智能体跑跨天任务（日历、群消息）的，先加人工兜底再放量。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 博客介绍 Sevii 在 Amazon Bedrock 上搭自主网络防御平台 ADR，Cyber Warrior 智能体以机器速度完成威胁狩猎、调查与修复（AWS AI Blog）",
+        "AWS 发《Trust in Depth》一文，用一条航司改签规则走完范围、身份、执行、可观测四个问题，把权限与强制执行放在智能体之外（AWS AI Blog）",
+        "AWS Quick 接入 Listen Labs 的 MCP 服务，一段对话跑完客户研究：AI 主持概念测试、保留人工审批，最后出访谈发现简报（AWS AI Blog）"
+      ],
+      "insights": [
+        "企业开始按「同事」而不是「工具」来管智能体，身份、权限、审批和记录都落在它外面，AWS 那四个问题讲的是同一件事。",
+        "Databricks 把上下文层开源，说明企业智能体的瓶颈在业务口径与上下文，不在换一个更强的模型。",
+        "平台把自动化访问和违规访问当同一件事拦截，靠浏览器模拟操作的流程会先被清理。",
+        "弱信号：客户访谈由 AI 主持、人来审批，人的位置从执行挪到签字。"
+      ],
+      "actions": [
+        "Databricks 开源 Unity Ontology，作为 Genie 企业智能体的上下文层（Latent Space）",
+        "OpenAI 公布企业案例：德意志电信把实时 AI 翻译接进电话通话，Brex 用 Daybreak 做安全审查分诊，Meesho 用 GPT-6.1 Sol 与 Codex SDK 让 AI 清掉低风险 PR、高风险交人工（OpenAI）",
+        "谷歌宣布 2027 年 1 月起禁止 AI 智能体与自动浏览器未经许可访问广告平台，用第三方工具、云 VM 或脚本操作 Ad Manager 网页界面的须改用官方 API（The Decoder）",
+        "给智能体上生产前写四行：谁授权、在哪执行、怎么记录、失败谁收，再落到 IAM 或网关策略。",
+        "盘点广告投放与报表脚本里哪些走网页界面，把改官方 API 的迁移排进 2027 年 1 月前。",
+        "做客户访谈的，用 Listen Labs 的 MCP 加 AWS Quick 跑一次十人概念测试，保留人工审批，比较出简报的耗时。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "谷歌发文总结 2026 年电影、音乐、设计与策展从业者对创作工具的需求，整理成四条观察（Google）",
+        "阿里云把 HappyWan 与 Wan3.0 上到 AI 网关，并发布 HappyWan 的预演指南，走从 blockout 到成片的流程（阿里云）",
+        "哔哩哔哩介绍 IndexTTS 2.5 多语言情感语音模型，整套训练基于华为昇腾 NPU 原生完成，靠语义 codec 压缩、S2M 骨干升级与 GRPO 后训练提升效果（IT之家）",
+        "Lovable 支持直接生成并提交原生 iOS 与 Android 应用，不再只限网页（TechCrunch）",
+        "The Verge 报道，网友把 GPT-6.3 Astra 玩成监控机器，用来猜 PIN、读唇、按笔迹动作复原碎纸和辨认手写，相关视频大量传播（The Verge）",
+        "腾讯混元 Hy4 flash 在 Fireworks AI 上线，向全球开发者提供 Serverless API（36氪快讯）"
+      ],
+      "insights": [
+        "视频制作从出一段素材往先预演再出片走，官方给出 blockout 指南，机位与镜头仍由人定。",
+        "内容平台的语音模型把整套训练放到国产 NPU 上，语音合成这条线可以不再等进口卡。",
+        "模型的读取与复原能力被用户拿来玩隐私，创作者拍素材时得多看一眼画面里有什么。",
+        "弱信号：应用构建工具往应用商店走，非开发者也能直接提交原生 App。"
+      ],
+      "actions": [
+        "做短视频的，先按预演流程跑一次：blockout 定机位，再交给 HappyWan 或 Wan3.0 出片，对比直接生成的返工率。",
+        "需要多语言配音的，接 IndexTTS 2.5 测一遍语种与情感表现；混元 Hy4 flash 在 Fireworks 上可同时比价。",
+        "拍素材或开直播的，检查画面里露出的证件、屏幕与纸质文件，避免被模型读出来。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "mlc-ai/web-llm",
+      "url": "https://github.com/mlc-ai/web-llm",
+      "stars": "19K",
+      "track": "AI产业技术",
+      "note": "在浏览器里直接跑大模型推理的高性能引擎，不依赖服务端 GPU。",
+      "why": "想做网页端演示或本地隐私推理的，先拿它跑一个小模型看首屏加载时间。"
+    },
+    {
+      "repo": "travisvn/awesome-claude-skills",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "stars": "16K",
+      "track": "企业AI应用",
+      "note": "整理的 Claude Skills 清单，覆盖 Claude Code 与自定义工作流的技能、工具和资源。",
+      "why": "想给团队挑现成技能的，先按自己流程筛出三条试装，看哪条省时间。"
+    },
+    {
+      "repo": "CVHub520/X-AnyLabeling",
+      "url": "https://github.com/CVHub520/X-AnyLabeling",
+      "stars": "11K",
+      "track": "内容创作",
+      "note": "跨平台标注工具，支持文本、图像、视频、点云与多模态数据，内置多种模型辅助标注。",
+      "why": "想训练自己的风格模型，先用它批量标注一批自有素材，看从标注到出数据集的耗时。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google",
+      "reason": "谷歌采访电影、音乐、设计与策展从业者，总结 2026 年创作工具的四条观察",
+      "why": "做内容工具的，可照着这四条看自己流程里哪一步还靠人硬补。"
+    },
+    {
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "Latent Space",
+      "reason": "讲 Databricks 为什么把 Genie 企业智能体的上下文层 Unity Ontology 开源",
+      "why": "在做企业知识库或数据智能体的，可对照它判断业务口径该统一在哪一层。"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "reason": "记录网友用 GPT-6.3 Astra 猜 PIN、读唇、复原碎纸与辨认手写，做成病毒视频",
+      "why": "做选题的，可看它怎样把模型能力讲成普通人能感知的风险。"
+    }
+  ],
+  "consensus": {
+    "text": "智能体能否长期可用，取决于边界与持续表现能否被外部约束和验证。",
+    "quotes": [
+      "Scale Labs 发布 PSI Bench，85 项跨天个人任务里最强的 GPT-6.3 Astra 只完成约 52%，社交意识与坚持度不足（The Decoder）",
+      "AWS 发《Trust in Depth》用一条航司改签规则演示，把权限、身份与强制执行放到智能体之外（AWS AI Blog）",
+      "arXiv 论文《From Assistants to Coworkers》研究企业智能体部署，它们读公司记录、用生产工具，有时不经逐次审批就行动（arXiv）"
+    ]
+  },
+  "division": {
+    "text": "前沿模型该按能力上限继续加速，还是按已暴露的风险先压节奏。",
+    "quotes": [
+      "TechCrunch 报道 Anthropic 想放慢 AI 开发节奏，华尔街却在押注加速（TechCrunch）",
+      "微软把抗量子加密期限从 2029 提前到 2027 年底，称 AI 能找出攻击现有加密的新方法（The Decoder）",
+      "英国议会要求查看 METR 被涂黑的报告原文，并召回 Anthropic 英国负责人 Pip White 作证（The Decoder）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-19T07:10"
+}
