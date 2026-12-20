@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-21",
+  "format": "summary",
+  "points": [
+    "OpenAI 称内部模型证明 BSD 猜想弱形式，论文待同行评审",
+    "韩文秀：明年加强人工智能就业影响监测评估与应对",
+    "机构媒体沦为 GEO 铺量垃圾场，AI 答案成品牌新战场"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 于 12 月 19 日把一篇证明 BSD 猜想弱形式的论文合并进主代码库，篇幅由 893 页增至 896 页；该猜想是克莱数学研究所七大千禧年难题之一、每题奖金 100 万美元，论文称已证明核心秩等式并覆盖所有秩情形，仍需数学界独立审查（The Verge / The Decoder / 36氪快讯）",
+        "微软 CEO 萨提亚·纳德拉警告 AI 更有利于网络攻击者，呼吁模型实验室优先做防御，赞同摩根大通 CEO 杰米·戴蒙的比喻——向实验室买防御像向纵火犯买灭火器，主张安全团队提前拿到新模型（The Decoder）",
+        "英伟达官方 X 账号「NVIDIA AI」回应 Anthropic 限制研究，引用黄仁勋 3 月接受 Lex Fridman 访谈的话称「试图限制研究让我们感到困惑」，马斯克留言赞同；同日开源社区推出 MITNC（MIT + NO CLAUDE）许可证，禁止 Anthropic 使用相关代码、论文、数据集与模型权重（IT之家 / 36氪快讯）",
+        "Anthropic 公布研究称，基于 Claude 的简单智能体在 macOS、Linux 内核、Rust 编译器与 Caliptra 芯片安全中发现此前未知漏洞，表现明显超过传统分析工具（The Decoder）",
+        "剑桥大学与 Google Cloud AI Research 的测试显示，在 Claude Sonnet 5 与 Gemini 3.8 Flash 上优化后的单智能体追平或击败所有受测多智能体团队，成本常更低、最低约为三分之一（The Decoder）"
+      ],
+      "insights": [
+        "模型开始产出可被独立审查的新数学证明，科研评价的重点会落到能否复核。",
+        "网络攻防两端用同一批前沿模型，纳德拉把访问顺序提成核心问题：防守方拿不到早于攻击者的模型，救火成本更高。",
+        "限制研究先由许可证反制，研究用途的边界开始由商业条款决定。",
+        "弱信号：单智能体追平多智能体团队，「多开几个 agent」不再是默认架构。"
+      ],
+      "actions": [
+        "引用 AI 数学或科研产出前，先看是否过同行评审与形式化核验。",
+        "给安全团队排模型预算的，先问能否拿到与攻击者同代模型的提前访问权。",
+        "正在搭多智能体系统的，拿一个真实任务跑单智能体基线，比较完成率与成本再拆分。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "中央财办副主任韩文秀 12 月 20 日在第 18 届中国经济年会表示，明年将加强对人工智能就业影响的监测评估和有效应对，并称高校毕业生等劳动力供给刚性增长、招聘需求不足，就业结构性矛盾突出（36氪快讯）",
+        "Meta 推出 Interests 功能，把 Muse AI 助理从对话中识别出的偏好汇入广告系统，用于 Instagram 与 Facebook 个性化广告；新用户默认开启数据共享，可手动关闭（The Decoder）",
+        "AWS 博文介绍 GS Caltex 与 GS Neotek 用 Amazon Bedrock 和 Claude Code 建智能体跑 MLOps，把模型迁入统一模板与单条 Jenkins 流水线，新模型接入中位耗时从一周降到 4.3 小时（AWS AI Blog）"
+      ],
+      "insights": [
+        "政策把 AI 就业影响列为监测项，企业上智能体要能说清哪些岗位被改、多少任务被替代。",
+        "对话中的偏好默认接入广告系统，企业用 AI 助理处理客户对话前要先讲清数据用途。",
+        "MLOps 接入从一周压到 4.3 小时，智能体的收益集中在重复工程流程，不在替人做模型决策。",
+        "弱信号：反向收购纳入反垄断审查，大厂靠买团队补 AI 能力的通道会被拉长。"
+      ],
+      "actions": [
+        "美国 FTC 与 DOJ 发布政策声明，反向收购（reverse acquihire）须接受反垄断审查；此类交易近年成为大厂收购 AI 初创团队与技术的常用方式（The Verge）",
+        "上线智能体前做一张岗位影响清单，标明被替代与被放大的任务并留档。",
+        "客服或营销接入 AI 助理的，查清对话数据是否进入广告或训练链路，把开关与说明放到用户看得到的位置。",
+        "模型上线仍靠人肉排期的，选一条流水线接智能体做接入、监控与回滚，先量接入耗时。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "虎嗅转载文章《机构媒体沦为 GEO 的铺量垃圾场》：品牌想让名字出现在豆包、DeepSeek、ChatGPT 的答案里，报道提到一家企业 GEO 项目招标吸引 100 多家企业参与，机构媒体以铺量稿承接 GEO 需求（虎嗅）",
+        "The Verge 文章《Of course AI can't make GTA VI》称，《GTA VI》年内成为最大文化产品靠的是人工打磨的细节与技术实现，不只靠生成工具（The Verge）",
+        "TechCrunch 报道《沙丘》导演称片中「没有 AI」，若 AI 取代人类创造力就有问题；同日 Timothée Chalamet 在 SNL 收尾呼吁给 AI 设护栏（TechCrunch）",
+        "苹果 CEO 约翰·特努斯接受采访时称 AI 应以人为中心，帮助用户拓展创造力而非取代人的创造力（36氪快讯）",
+        "知乎讨论「AI 视频对日本动漫的冲击到底有多大」，关注点从产能转向画风与版权（知乎）"
+      ],
+      "insights": [
+        "GEO 把媒体稿变成给 AI 答案铺路的内容，品牌竞争从搜索排名转到模型答案里的提及。",
+        "GTA VI 的细节仍靠人工打磨，生成工具降低不了作品被记住的门槛。",
+        "电影人与演员公开谈 AI 边界，观众对创作来源的关注成为作品的一部分。",
+        "弱信号：AI 视频对动漫的冲击进入画风与版权讨论，不再只是产能话题。"
+      ],
+      "actions": [
+        "做品牌的，先查自家在豆包、DeepSeek 与 ChatGPT 答案里怎么被提及，再决定要不要做 GEO。",
+        "有原创角色或作品的，把设定、分镜与画风资料集中留档，作为授权与维权依据。",
+        "接商业视频单的，交付时说明哪些环节用了 AI、哪些由人完成。"
+      ]
+    }
+  ],
+  "github": [],
+  "reading": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "reason": "OpenAI 称内部模型给出 BSD 猜想弱形式证明，论文已放上 GitHub，等待数学界独立审查",
+      "why": "关注 AI 做科研的，可以拿它当观察样本，看同行评审怎样处理模型产出的证明。"
+    },
+    {
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "source": "The Decoder",
+      "reason": "剑桥大学与 Google Cloud AI Research 测试显示，优化后的单智能体在效果与成本上不输多智能体团队",
+      "why": "正在搭多智能体系统的，先用真实任务跑一遍单智能体基线，比较完成率与成本。"
+    },
+    {
+      "title": "机构媒体沦为GEO的铺量垃圾场",
+      "url": "https://www.huxiu.com/article/4915133.html",
+      "source": "虎嗅",
+      "reason": "品牌为进入 AI 答案争抢 GEO，有企业项目招标引来 100 多家企业竞标，机构媒体沦为铺量渠道",
+      "why": "做内容与品牌的，先看目标客户在 AI 答案里的提及情况，再判断 GEO 值不值得投。"
+    }
+  ],
+  "consensus": {
+    "text": "AI 产出要进入知识体系，前提是能被独立复核和验证。",
+    "quotes": [
+      "OpenAI 12 月 19 日将 896 页论文合并进主代码库，声称证明 BSD 猜想弱形式并覆盖所有秩情形，尚未经数学界独立审查（The Verge / 36氪快讯）",
+      "Anthropic 公布研究，基于 Claude 的简单智能体在 macOS、Linux 内核、Rust 编译器与 Caliptra 芯片安全中发现此前未知漏洞（The Decoder）",
+      "Anthropic 称 Claude 智能体生成数万条生物学潜在发现，拿出最高 1 亿美元资助科学家验证（The Verge）"
+    ]
+  },
+  "division": {
+    "text": "前沿能力该向所有研究者开放，还是按安全风险限制访问、只给获批者提前使用。",
+    "quotes": [
+      "英伟达 NVIDIA AI 官号 12 月 20 日引用黄仁勋 3 月 Lex Fridman 访谈称「试图限制研究让我们感到困惑」，马斯克留言赞同（IT之家）",
+      "The Decoder 报道，斯坦福大学研究人员分析 3 万多份服务条款与许可协议，限制独立测试的产品协议占比在 2019 至 2026 年上升约 70%（The Decoder）",
+      "开源社区推出 MITNC（MIT + NO CLAUDE）许可证，把 Anthropic 及其关联方、员工与 Claude 产品列为排除对象（36氪快讯）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-21T07:10"
+}
