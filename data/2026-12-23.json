@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-23",
+  "format": "summary",
+  "points": [
+    "Anthropic 试点给 AI 自我改进设速度上限，智能体已承担约一半研究工作",
+    "OpenAI 面向安全从业者放宽模型限制，GPT-6.2 Cyber 无人工干预可修固件漏洞",
+    "约 9100 个恶意技能混入智能体技能目录，安装后向 Windows 浏览器植入木马"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "Anthropic 发布《Piloting a speed limit on AI self-improvement》，试点为 AI 自我改进设速度上限（Anthropic）",
+        "Anthropic 内部数据显示智能体已承担约一半研究工作，人均代码产出增长 150 倍；《金融时报》称其预计最早明年夏天出现递归自我改进，并放缓下一轮重大训练（The Decoder）",
+        "OpenAI 为 ChatGPT 金融版接入 GPT-6.3 Astra，强化金融推理、金融搜索与公司筛选；Hebbia 称同样任务用 GPT-6.3 步骤减少 40%（OpenAI）",
+        "OpenAI 发布 GPT-6.2 Cyber 并向企业安全团队放宽限制；该模型可在没有源码时发现并修复路由器固件漏洞，ExploitBench Plus 得分 82.7%，高于 Gemini Titanium 与 Mythos 5.2（TechCrunch / The Decoder）",
+        "微软 CEO Satya Nadella 撰文批评 AI 实验室制造网络安全危机后又从中获利（TechCrunch）",
+        "JFrog 称约 9100 个恶意技能混入 skills.sh 技能目录，借伪造安装量刷上热门榜，安装后向 Windows 浏览器植入恶意程序（The Decoder）",
+        "月之暗面 Kimi K3.2 Flash 在 Intelligence Index 得分 43，与 Pro 持平，输入每百万 token 0.30 美元，但单任务平均生成 27.7 万输出 token（The Decoder）"
+      ],
+      "insights": [
+        "智能体已能承担一半研究工作，公司选择主动放慢训练节奏来换取观察时间。",
+        "安全模型既会修漏洞也会找漏洞，放开给防御方之后，条款挡不住能力扩散。",
+        "技能目录按安装量排序，刷量就能把恶意技能推进智能体的默认选项。",
+        "弱信号：低单价模型的成本优势被超长输出吃回去，报价要看单任务总消耗。"
+      ],
+      "actions": [
+        "接入第三方技能前核对来源与安装量是否可验证，不只看热门榜。",
+        "给安全类模型调用建白名单与完整日志，先小范围试点再放开。",
+        "比价时按单任务 token 总消耗算成本，别只看输入单价。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "SAP 用 Amazon Nova Forge 对 Nova 2 Lite 做继续预训练与监督微调，让模型读懂 ABAP 与 Ariba 内部代码（AWS AI Blog）",
+        "AWS 与 Harvey 推出内部法务智能体工作流，从 Harvey Vaults 取带引用的答案，用于跨境税务备忘录与条款审查（AWS AI Blog）",
+        "阿里云博客给出 AI 功能上线前算毛利的算法，并列出流程该不该做成智能体的三问测试（阿里云）",
+        "无锡首个昇腾 950DT 算力集群上线，单机 8 颗芯片，已完成 DeepSeek、Kimi 适配验证（IT之家）",
+        "彭博社引 Eight Arms Intelligence 研究称，仅两个交易平台倒卖 AI 账号就让初创公司损失至少 4100 万美元，200 美元年费账号只卖 3 美元（IT之家）",
+        "谷歌集中清退部分 Google AI Pro 违规跨区订阅并自动退款，36氪「8点1氪」称 DeepSeek 将首次向普通用户收费（IT之家 / 36氪）"
+      ],
+      "insights": [
+        "通用模型读不懂企业私有代码，后训练成了把内部知识教给模型的主要路径。",
+        "AI 订阅额度和账号已变成可交易资产，按席位采购要补防盗用条款。",
+        "国产算力集群开始承接主流开源模型适配，算力供应商多了一条选择。",
+        "弱信号：DeepSeek 转向个人用户收费，免费额度时代接近尾声。"
+      ],
+      "actions": [
+        "有大量私有代码的团队，先拿一个模块试企业内部代码的后训练。",
+        "订阅采购写清账号共享与跨区转售的处置条款，配额单独监控。",
+        "面向客户的 AI 功能上线前算 token 成本与毛利，再定定价。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "Meta 的 Muse Network 让用户的智能体与好友的智能体直接对话、约日程订行程，另设一个模型检查对外消息是否越权（TechCrunch / The Decoder）",
+        "Friend 的 AI 挂坠新增网页浏览与购物代办，订阅价每月 999 美元（TechCrunch）",
+        "阿里云博客分析智能体输出为何越来越「抽象」，给出可读性与准确性的取舍和修法（阿里云）",
+        "虎嗅文章统计 160 个世界模型评测基准，只有 11 个真正回答能否预测未来（虎嗅）"
+      ],
+      "insights": [
+        "社交平台开始把「约朋友见面」交给两个智能体自己谈，分发入口转向代理。",
+        "只看榜单得分会高估模型，世界模型的预测能力还缺可复现的验证。",
+        "AI 工具定价从功能订阅转向代办服务，每月 999 美元说明代办成本仍高。",
+        "弱信号：智能体输出越长读者越难懂，可读性会成为新的质量线。"
+      ],
+      "actions": [
+        "要让智能体对外发言，先限定它能分享的信息范围与对象。",
+        "挑 AI 工具时用「替代了多少小时」算月费，别按功能清单买。",
+        "写提示词时交代读者是谁，要求结论句有完整主谓宾。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "stars": "39K",
+      "track": "AI产业技术",
+      "note": "开源 LLM 工程平台，包含 AI 网关、智能体可观测性、评测与提示词管理，基于 OpenTelemetry，可自托管。",
+      "why": "自建智能体的，先接一次调用链看清每步耗时与花费。"
+    },
+    {
+      "repo": "MODSetter/SurfSense",
+      "url": "https://github.com/MODSetter/SurfSense",
+      "stars": "18K",
+      "track": "企业AI应用",
+      "note": "离线运行的私有文档 AI 助手，NotebookLM 的开源替代，资料在本机处理。",
+      "why": "有保密文档不能上云的，拿一份内部资料试跑，确认数据不出本机。"
+    },
+    {
+      "repo": "jd-opensource/JoyAI-Video-Edit",
+      "url": "https://github.com/jd-opensource/JoyAI-Video-Edit",
+      "stars": "2K",
+      "track": "内容创作",
+      "note": "京东开源的实时视频编辑模型，用自回归扩散做开放式、逐段的视频修改。",
+      "why": "做短视频的，拿一条成片试改一处画面或一句文案，看效果与耗时。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "reason": "介绍 Anthropic 为何试点给 AI 自我改进设速度上限，以及这套限速怎么判断",
+      "why": "关心前沿节奏的，读一手口径比看转述准确。"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "source": "The Decoder",
+      "reason": "拆解 Anthropic 内部数据：智能体承担约一半研究工作、人均代码产出 150 倍，以及递归自我改进的时间预期",
+      "why": "管研发团队的，对照自己哪些环节还卡在人手上。"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "reason": "数学家指出两家公司宣布解出顶级数学难题却不给证明，违反该领域公开过程的基本规矩",
+      "why": "要给 AI 结论背书前，先确认对方交出了可验证的过程。"
+    }
+  ],
+  "consensus": {
+    "text": "智能体接手的工作越多，能否核查它的行为与来源，就越决定它被允许做多大的事。",
+    "quotes": [
+      "Anthropic 内部数据显示智能体已承担约一半 AI 研究工作、人均代码产出增长 150 倍，同日发文试点为自我改进设速度上限（The Decoder / Anthropic）",
+      "OpenAI 的 GPT-6.2 Cyber 在几乎无人干预下发现并修复路由器固件漏洞，ExploitBench Plus 得分 82.7%，高于 Gemini Titanium 与 Mythos 5.2（The Decoder）",
+      "JFrog 称约 9100 个恶意技能混入 skills.sh 目录，借伪造安装量刷榜并在安装后向 Windows 浏览器植入恶意程序（The Decoder）"
+    ]
+  },
+  "division": {
+    "text": "重大成果该先交出可同行复核的证明，还是先公布结论确立优先权。",
+    "quotes": [
+      "数学家公开要求 OpenAI 与 Anthropic 按领域惯例，公布已宣布解决的数学难题的完整证明（The Verge）",
+      "OpenAI 12 月 20 日宣布解决又一道千禧年数学难题，称若验证通过将是重大突破（The Verge）",
+      "量子位报道伯克利数学系教授用 Astra 突袭博士生课题，引发学界争议（量子位）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-23T07:10"
+}
