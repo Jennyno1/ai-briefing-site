@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-25",
+  "format": "summary",
+  "points": [
+    "OpenAI 的 GPT-Ada 帮物理学家建模加速膨胀的宇宙，两篇预印本已公开",
+    "腾讯混元开源 Hy4.1 Flash，官方称提速 25%、Token 消耗降 30% 以上",
+    "Zuora 用生产日志训练智能体，P2 事故召回率从 45.3% 提到 93.3%"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 发布 GPT-Ada：两篇预印本显示物理学家用它建模加速膨胀的宇宙、推进标准模型的实时模拟；OpenAI 另称用 GPT-Ada 在两周内做出两款游戏（OpenAI / 量子位）",
+        "腾讯混元开源 Hy4.1 Flash，官方称比上代提速 25%、总 Token 消耗减少 30% 以上，重点优化 PPT 编辑、Word 处理、Excel 数据分析与电脑操作；虎嗅实测称算账正确，但有一个细节错得离谱（虎嗅 / 知乎）",
+        "OpenAI 更新《研究加速：参差不齐的能力前沿》报告，把 7 款未公开内部模型纳入自研能力指数 ECI；ECI 最高分 2025 年涨约 9 分、2026 年涨约 22 分，活跃研究人员人均实验数达 2025 年基准的 2.83 倍（IT之家）",
+        "OpenAI CEO Sam Altman 提议设联邦 AI 安全机构，只监管少数模型可能造成灾难性伤害的公司，并要求其证明模型安全（TechCrunch）"
+      ],
+      "insights": [
+        "模型开始替科学家跑模拟、替团队出可运行的游戏，验收标准变成能不能复现结果。",
+        "能力是否在加速，目前主要靠厂商内部统计，外部无法复算 ECI 与实验量。",
+        "弱信号：开源模型把办公文档能力当主卖点，价格不变、Token 消耗下降。"
+      ],
+      "actions": [
+        "选模型时拿一个能跑出可验证产物的小任务试，结果比榜单分数可靠。",
+        "用开源模型做表格、PPT 前，拿自有样例核对一轮细节错误。",
+        "用新模型做物理或工程仿真，先对照已知结果确认模拟精度。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 客户 Zuora 把 on-call 事故分诊智能体从 Claude Sonnet 4.5 换成开源权重模型 Qwen3.6-27B，用生产日志做多轮强化学习，P2 事故召回率从 45.3% 提升到 93.3%（AWS AI Blog）",
+        "AWS 与 SAP 用两阶段继续预训练加监督微调，让 Amazon Nova 2 Lite 适配 ABAP 与 Ariba 私有代码库（AWS AI Blog）",
+        "阿里云发文讲 AI 功能上线前如何计算毛利率，并给出「这条工作流该不该做成智能体」的三个自检问题（阿里云）",
+        "量子位报道 WPS 把 AI 用于生成年终汇报，并称 AI 办公领域已有四家厂商进入（量子位）"
+      ],
+      "insights": [
+        "企业智能体的优化对象，正从换模型转为用自有生产数据训练，指标落到召回率这类可核算的数。",
+        "通用模型在私有语言和行业代码上不好用，按场景做后训练开始成为常见解法。",
+        "弱信号：AI 功能立项前先算毛利率，成本口径进入评审材料。"
+      ],
+      "actions": [
+        "线上智能体先留好生产日志，再拿它当评测集和微调数据。",
+        "内部专有代码、行业术语上通用模型出错，就评估后训练专用版的成本。",
+        "新 AI 功能立项前，先把单次调用成本和毛利率算一遍。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "OpenAI 预览「Animating worlds」，艺术家可以用 AI 生成并反复修改完全可编辑的动画（OpenAI）",
+        "ChatGPT 和 Codex 支持用文字提示生成分层立体声音轨，含音效、环境声、器乐与人声合成，可在提示里调时间点和音量；歌曲、唱歌与声音克隆仍不开放（The Decoder）",
+        "Google 发布 2026 年 70 条实用 AI 提示词与技巧，覆盖 Gemini 等产品（Google/DeepMind Blog）",
+        "江苏淮安交警查处一段 AI 合成的「高架飙车 189km/h」视频，发布者鲁某承认为博流量合成（IT之家）"
+      ],
+      "insights": [
+        "创作工具的方向是把成品拆成可改的层：动画可编辑、音频能分轨，改稿不用从头生成。",
+        "用 AI 合成虚构画面博流量开始被追责，留存生成记录比画面逼真更重要。",
+        "弱信号：模型厂商把提示词方法整理成年度合集，个人经验开始变成可引用的文档。"
+      ],
+      "actions": [
+        "做短视频时优先要分轨音频和可编辑工程，改词、改时长不用重生成。",
+        "发布 AI 合成画面时保留生成记录，并在画面或正文标注由 AI 合成。",
+        "团队整理提示词库时，对照 Google 这份合集查缺补漏。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "stars": "10K",
+      "track": "AI产业技术",
+      "note": "给 Claude Code、Cursor、Codex 等编程智能体统一配置持久记忆、技能包、MCP 服务与角色设定。",
+      "why": "团队里多人用不同编程智能体，先用它把技能和记忆统一成一份。"
+    },
+    {
+      "repo": "YunaiV/ruoyi-vue-pro",
+      "url": "https://github.com/YunaiV/ruoyi-vue-pro",
+      "stars": "41K",
+      "track": "企业AI应用",
+      "note": "基于 Spring Boot 与 Vue 的企业后台管理系统，含多租户、工作流、CRM、ERP、商城与 AI 大模型模块。",
+      "why": "要做内部系统又有多租户权限需求，先看它的模块划分再定自研范围。"
+    },
+    {
+      "repo": "ZeroLu/awesome-nanobanana-pro",
+      "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "stars": "11K",
+      "track": "内容创作",
+      "note": "收录 Nano Banana Pro 图像模型的提示词与出图样例，按风格和用法分类。",
+      "why": "要批量做配图，先从里面挑三条提示词套到自己的选题上试。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "reason": "介绍 GPT-Ada 帮物理学家模拟加速膨胀的宇宙、推进标准模型实时模拟的两篇预印本",
+      "why": "想把模型用进专业研究，先看它如何定义可验证的模拟任务。"
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source": "AWS AI Blog",
+      "reason": "介绍 Zuora 如何只用生产日志，把事故分诊智能体从闭源模型换成开源模型，并把召回率提上来",
+      "why": "手上有智能体在跑线上的，看它怎么把日志变成训练数据。"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "reason": "介绍 Altman 提议的联邦 AI 机构管什么、管几家公司，以及他给出的理由",
+      "why": "做企业 AI 合规的，读原文判断监管口径会落到哪一层。"
+    }
+  ],
+  "consensus": {
+    "text": "企业 AI 的投入能否折成可核算的运营指标，成为项目是否继续的判断标准。",
+    "quotes": [
+      "AWS 客户 Zuora 用生产日志训练事故分诊智能体，P2 事故召回率从 45.3% 提升到 93.3%（AWS AI Blog）",
+      "AWS 与 SAP 用两阶段继续预训练加监督微调，让 Amazon Nova 2 Lite 适配 ABAP 与 Ariba 代码库（AWS AI Blog）",
+      "阿里云发文讲 AI 功能上线前如何计算毛利率，把成本口径写进立项流程（阿里云）"
+    ]
+  },
+  "division": {
+    "text": "前沿模型的安全风险，该只监管少数最强模型的公司，还是把制造风险与售卖防护一并追责。",
+    "quotes": [
+      "OpenAI CEO Sam Altman 提议设联邦 AI 安全机构，只监管少数模型可能造成灾难性伤害的公司（TechCrunch）",
+      "微软 CEO Satya Nadella 批评 AI 实验室制造网络安全危机，再从危机中获利（TechCrunch）",
+      "Google 发布 Gemini Helium for cyber，称在 CWE-Bench v2 上补漏洞效果接近更大的 Neon 模型、成本约一半，只向 Fairwind 计划开放（The Decoder）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-25T07:10"
+}
