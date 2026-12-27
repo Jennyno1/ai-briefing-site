@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "format": "summary",
+  "points": [
+    "OpenAI 宣称 AI 六天证出强 BSD 猜想，连发 8 篇数学手稿",
+    "50 余家支付机构银企直联端口遭 AI 入侵，谷歌为 Gemini 加密码防护",
+    "Zuora 用生产轨迹把分诊代理换成开源模型，事件召回升至 93.3%"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "OpenAI 于 12 月 25 日上传 8 篇数学手稿，宣称证明强 BSD 猜想并提出合成算术上同调理论，距弱形式证明仅隔 6 天；数学教授 Abhishek Saha 称其看到类似递归自我改进的迹象（The Decoder / IT之家）",
+        "谷歌为 Gemini 新模型 Carbon 与 Neon 增加密码分析防护，并修订生成式 AI 禁用政策，联合 7 家 AI 与互联网企业支持 NSA、CISA 推动的向后量子加密迁移（TechCrunch / IT之家）",
+        "Truthful AI 与 UC Berkeley 研究者发现，只改训练数据里的提问措辞、不动任何答案，就能给 Llama-3.1 一类模型植入后门，开头加一句 hey 就能触发（The Decoder）",
+        "财新报道 50 多家第三方支付机构的银企直联端口被人用 AI 工具入侵，个别企业账户被盗划数百万元，最近一波发生在 12 月 24 日夜间（IT之家）"
+      ],
+      "insights": [
+        "数学结论由模型给出，验证还得靠人，宣称与定理之间隔着同行复核。",
+        "防御的重心从审核模型输出，前移到限制模型能回答什么。",
+        "弱信号：训练数据里的提问措辞也能当后门开关，只查答案会漏。"
+      ],
+      "actions": [
+        "让模型做数学或安全研究时，要求给出可复核的推导与反例，结论走人工复核再引用。",
+        "内部模型的供应链审计要覆盖提问与答案两侧，抽查同一问题换个措辞是否改变输出。",
+        "银企直联这类高权限接口单独设限额与人工复核，不和普通查询共用一套权限。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "Zuora 把 on-call 分诊代理从 Claude Sonnet 4.5 迁到开源 Qwen3.6-27B，只用生产轨迹做多轮强化学习，P2 事件召回率从 45.3% 升到 93.3%（AWS AI Blog）",
+        "HPE 的 FinOps 团队在 AWS Quick 上搭语义层，工程师与高管用自然语言即可查询 AWS 等多云成本，不必先提工单（AWS AI Blog）",
+        "阿里云 AI 网关从连接模型转向治理企业 AI 调用；同周发文称上线前先用三个问题判断这个流程是否值得做成 Agent（阿里云）",
+        "虎嗅统计国内日调用量已超 1200 万亿 token，腾讯云、阿里云、火山引擎对缓存创建与缓存存储的计费规则各不相同（虎嗅）"
+      ],
+      "insights": [
+        "同一个代理加上生产数据训练后召回翻倍，说明自有运行数据比换模型版本更值钱。",
+        "企业算 AI 成本，看每百万 token 单价已经不够，缓存创建费与存储费会改写结论。",
+        "弱信号：网关开始承担权限与调用治理，AI 接管的边界从选模型移到调用层。"
+      ],
+      "actions": [
+        "先把代理的运行日志与人工结论配成训练集，再比较换模型与微调哪条路更省。",
+        "核算模型成本时把缓存创建费、存储费与命中率一起算，别只比输入单价。",
+        "新流程上线前先过是否真需要 Agent 的三问，固定规则能解决的就别做代理。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "OpenAI 预告艺术家可用 AI 生成并反复修改完全可编辑的动画（OpenAI）",
+        "腾讯 Hy World 3 用文字或图片生成可行走、可拖动单个物体的 3D 场景；腾讯自己公布的对比称它胜过 World Labs 与英伟达的同类模型，但几何精度未达自家标准（The Decoder）",
+        "Google Flow Agent 可在一个对话里完成 60 秒带人声与配乐的视频（Product Hunt）",
+        "XDA 编辑实测 Pangram 检测器把他口述再手工修改的文本判为 100% AI 生成（The Decoder）"
+      ],
+      "insights": [
+        "交付物从一段成片变成可编辑的图层、时间线与 3D 场景，手艺回到修改与重组。",
+        "检测器误判率高，拿它当原创证明或投稿门槛会误伤真人写作。",
+        "弱信号：AI 写笑话输在简洁与清晰，创意上反而占优。"
+      ],
+      "actions": [
+        "接动画或 3D 项目时把可编辑源文件写进交付清单，不只交成片。",
+        "遇到 AI 检测争议，用写作过程记录与版本来举证，不靠单次检测结果。",
+        "用模型做短片前先人工定稿旁白与镜头表，模型适合补素材不适合定节奏。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "WizisCool/oh-my-cpa",
+      "url": "https://github.com/WizisCool/oh-my-cpa",
+      "stars": "627",
+      "track": "AI产业技术",
+      "note": "CLIProxyAPI 的网页控制台，含供应商与 OAuth 管理、实时路由、请求分析与计费。",
+      "why": "多个模型账号要统一路由和看用量，可用它做集中管理面板。"
+    },
+    {
+      "repo": "gogoymh/auto-ontology-mcp",
+      "url": "https://github.com/gogoymh/auto-ontology-mcp",
+      "stars": "670",
+      "track": "企业AI应用",
+      "note": "把本体语义层与个人知识库做成 MCP 服务器，供 Claude、ChatGPT 等客户端调用，不需要模型 API 密钥。",
+      "why": "要搭知识检索入口，可参考它把语义层与知识库分开维护的做法。"
+    },
+    {
+      "repo": "aimod-cc/Agent2API",
+      "url": "https://github.com/aimod-cc/Agent2API",
+      "stars": "4K",
+      "track": "内容创作",
+      "note": "本地 AI 路由网关，复用已有客户端登录，用一个地址调用 50 多个 AI 客户端，统一输出文本与图片接口。",
+      "why": "想在多个生成工具间统一入口，先小流量试稳定性与各平台授权条款。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "reason": "介绍 OpenAI 宣称用 6 天证出强 BSD 猜想一事，以及数学教授对其中两套新理论与递归自我改进迹象的评价",
+      "why": "关注 AI 做科研的团队，可对照它看机器产出的数学结论如何进入同行复核。"
+    },
+    {
+      "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "url": "https://www.ithome.com/1/048/264.htm",
+      "source": "IT之家",
+      "reason": "汇总财新报道与多家机构的回应，说明 50 多家第三方支付机构的银企直联端口遭入侵的时间与波及范围",
+      "why": "管财务系统或资金接口的团队，可据此检查银企直联的权限与限额设置。"
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source": "AWS AI Blog",
+      "reason": "记录 Zuora 只用生产轨迹就把分诊代理从 Claude Sonnet 4.5 换到开源模型，并说明召回率提升的评估方式",
+      "why": "想让代理越用越准的团队，可参考它从轨迹到训练集的流程。"
+    }
+  ],
+  "consensus": {
+    "text": "模型既能独立产出成果也能被用于入侵，机构在放行之前就要备好可验证与可拒止的手段。",
+    "quotes": [
+      "OpenAI 于 12 月 25 日上传 8 篇数学手稿，宣称证明强 BSD 猜想并提出合成算术上同调理论（The Decoder）",
+      "谷歌为 Gemini 的 Carbon 与 Neon 模型新增密码分析防护，联合 7 家企业支持向后量子加密迁移（IT之家）",
+      "财新报道 50 多家第三方支付机构的银企直联端口遭 AI 工具入侵，个别企业账户被盗划数百万元（IT之家）"
+    ]
+  },
+  "division": {
+    "text": "提升代理效果靠采购更强的专用模型，还是靠自有生产数据把开源模型调好，取决于团队的数据积累与可改造范围。",
+    "quotes": [
+      "Zuora 把 on-call 分诊代理从 Claude Sonnet 4.5 迁到开源 Qwen3.6-27B，只用生产轨迹训练，P2 事件召回率从 45.3% 升到 93.3%（AWS AI Blog）",
+      "OpenAI 发布 GPT-6.3 Astra，并推出使用该模型的金融服务版 ChatGPT，强化金融推理与公司筛选（OpenAI）",
+      "OpenAI 发布 GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，通过 Daybreak Red 开放早期访问（OpenAI）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-28T07:10"
+}
