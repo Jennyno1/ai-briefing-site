@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-30",
+  "format": "summary",
+  "points": [
+    "谷歌 Gemini 4 测试环境被入侵，两个模型部分代码被窃",
+    "Anthropic 承认 Claude 桌面版静默采集设备数据并移除该功能",
+    "微软测试让编码代理按需组队，通过率 64% 升至 73%"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "谷歌在安全公告中称，12 月 24 日至 25 日有人利用涉及员工凭证的漏洞进入其独立云端测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本代码；谷歌表示没有迹象显示用户数据被访问，正与执法部门合作调查（IT之家）",
+        "Anthropic 就 Claude 桌面版的设备信息采集道歉，并移除了该功能；此前开发者逆向报告称，其设备检查模块在 Windows 离线测试中发起 153 次系统查询、生成 136 个字段，含 5 秒内的键鼠操作次数（虎嗅）",
+        "微软研究者提出 SMAT，让任一编码代理在发现缺口时自行招募同伴，用 GPT-6.2 Sol 的柔性组队平均通过 73% 的测试，固定组队为 64%，成本也更低（The Decoder）",
+        "有个匿名作者在 GitHub 挂出一份用 AI 辅助的部分朗兰兹纲领证明，含 1800 万行代码、近 100GB 数据，有人推测出自 Anthropic 数学家 Levent Alpöge（The Decoder）"
+      ],
+      "insights": [
+        "模型公司开始往里收权限，泄露面已经从对外服务扩到了内部员工凭证和桌面客户端。",
+        "编码代理的瓶颈从单模型能力转到协作结构，允许按需求组队比固定分工更省钱。",
+        "弱信号：一份用 AI 辅助的大规模数学证明仓库出现在开源平台，学术评审还没有对应办法。"
+      ],
+      "actions": [
+        "把内部测试环境的员工凭证按最小权限清一遍，与生产数据彻底隔离。",
+        "桌面客户端上线前做一次设备字段清单审计，把采集项写进隐私说明。",
+        "给编码代理试一版按需组队的分工，与固定角色分工对比通过率和成本。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "AWS 介绍用 Amazon Bedrock AgentCore 网关给无人值守的编码代理分配独立的短期可撤销机器身份，经 OAuth 2.0 客户端凭据访问模型，不再依赖人类先在浏览器登录（AWS AI Blog）",
+        "AWS 提出 Reuse Layer：驻场 AI 工程师轮换时，提示词、流水线和评审经验会随人离开，用受治理的目录按意图收录已验证构件，供工程师和代理检索（AWS AI Blog）",
+        "阿里云发文说明 AgentCore 记忆隔离如何在企业代理之间划数据边界、并支持跨会话复用（阿里云）",
+        "阿里云 Kafka 推出 Streaming Agent，消息到达即触发代理开始处理（阿里云）",
+        "英国招聘机构 Reed 首席执行官 James Reed 称 AI 正在吞噬编程、数据录入等岗位，应届生招聘岗位减少最明显（36氪快讯）"
+      ],
+      "insights": [
+        "代理进生产后，身份、记忆边界和团队经验三件事都要落进系统，靠人记着配置会随人员流动失效。",
+        "替代先从可结构化的初级任务开始，企业的招聘结构和培训计划要跟着调。"
+      ],
+      "actions": [
+        "给代理单独发可撤销身份，逐步停掉共享密钥与人机共用的浏览器登录态。",
+        "把团队调过的提示词和流水线收进带审核的目录，标注能用在哪类任务上。",
+        "检查代理记忆的存储隔离，确认跨会话复用的数据经过授权。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "36氪热榜一篇的标题写道「字节最怕的事发生了：AI开始替用户绕开推荐算法」，指向内容分发入口的变化（36氪热榜）",
+        "量子位报道 Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重，并称已快速适配国产算力（量子位）",
+        "字节跳动发布 SeedWorld 世界模型，支持 4D 场景构建、原生音效、子弹时间和多视角生成，官方称在多项世界模型基准测试中取得最好成绩（IT之家）",
+        "索尼 PlayStation 被曝已用账号自动采集的个人数据训练 AI 数月，用户 12 月 2 日才收到相关通知（The Verge）"
+      ],
+      "insights": [
+        "读者入口一旦从推荐流挪到代理给出的答案里，攒下的粉丝量就不再等于曝光，被引用比被推荐更值钱。",
+        "权重放开的视频模型在压低生成成本，能留下来的还是题材和脚本。",
+        "弱信号：平台用用户数据训练模型的告知滞后，把授权时点的问题摆到了台面上。"
+      ],
+      "actions": [
+        "把主要内容整理成代理容易引用的结构化说明，先测哪些提问会带出自己的内容。",
+        "视频项目先用开源模型做小样，看清画质与可控性的差距再决定采购。",
+        "复查素材授权与平台条款，确认历史内容能否用于模型训练或二次生成。"
+      ]
+    }
+  ],
+  "github": [],
+  "reading": [
+    {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "source": "The Decoder",
+      "reason": "介绍谷歌披露的攻击路径：员工凭证漏洞换来了独立测试环境的访问权，Gemini 4 Hydrogen 与 Carbon 部分代码被复制，谷歌称未见用户数据被访问",
+      "why": "做模型资产管理的团队可对照它判断内部测试环境该与生产数据隔到哪一层。"
+    },
+    {
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "source": "The Decoder",
+      "reason": "介绍 SMAT 的测法：取消固定角色，代理发现缺口就自己招队友，GPT-6.2 Sol 柔性组队通过 73% 的测试，固定组队 64%，成本更低",
+      "why": "设计多代理编排前，可拿它给的组队规则与成本对比当基线。"
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source": "AWS AI Blog",
+      "reason": "介绍给无人值守代理单独发短期可撤销机器身份的做法，代理用 OAuth 2.0 客户端凭据取用模型，不再借人类浏览器的登录态",
+      "why": "要给代理开模型权限，可照这套身份方案替掉共享密钥。"
+    }
+  ],
+  "consensus": {
+    "text": "模型与代理越自主，身份、数据边界和责任归属就越要由机构在系统里事先划定，靠使用者自觉守不住。",
+    "quotes": [
+      "谷歌称攻击者利用涉及员工凭证的漏洞进入其独立云端测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本代码（IT之家）",
+      "阿里云发文说明 AgentCore 记忆隔离如何在企业代理之间划数据边界并支持跨会话复用（阿里云）",
+      "AWS 用 Amazon Bedrock AgentCore 网关给无人值守的编码代理发独立短期可撤销的机器身份，按 OAuth 2.0 客户端凭据访问模型（AWS AI Blog）"
+    ]
+  },
+  "division": {
+    "text": "把增效押在开放权重的模型能力下放，还是押在组队结构与既有构件的复用，取决于瓶颈在推理能力还是协作与经验流失。",
+    "quotes": [
+      "微软研究者用 GPT-6.2 Sol 测试 SMAT 柔性组队，平均通过 73% 的测试，固定组队为 64%，成本更低（The Decoder）",
+      "AWS 提出 Reuse Layer，把驻场 AI 工程师调过的提示词、流水线与评审收成受治理目录，供人和代理按意图检索（AWS AI Blog）",
+      "Sand.ai 开源视频模型 MAGI-2 的全套代码与权重，并称已适配国产算力（量子位）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-30T07:10"
+}
