@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-31",
+  "format": "summary",
+  "points": [
+    "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，称真实场景开箱即用",
+    "字节 TRAE Agent Team 支持本地运行，可直接读写本地文件并连接多台电脑",
+    "Anthropic 对 Claude Opus 5.6 企业客户默认留存提示词与回复 30 天"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "小米发布 Xiaomi-Robotics-2，称这是国内首个「真实场景开箱即用」的通用机器人基座模型（量子位）",
+        "高德发布具身仿真平台 ABot-Sim 0，称已打通具身仿真训练全链路，真机补拣货成功率超 90%（量子位）",
+        "乐享科技旗下元点机器人在苏州交付 5000 台 M1 人形机器人，并开放消费级人形机器人量产工厂（量子位）",
+        "阿里发布新一代语音模型 Qwen-Audio-4，称其语音合成登顶全球第一（量子位）",
+        "字节 TRAE Agent Team 支持本地运行，可直接访问本地文件与工具、连接多台设备，云端与本地按需协同（IT之家）",
+        "玉渊潭天报道智谱等国产大模型企业正推进国产芯片适配；受访专家称国产 AI 芯片份额去年约六成，今年预计升至 80% 以上（IT之家）"
+      ],
+      "insights": [
+        "具身智能的比拼落到交付层：小米要开箱即用，高德先补仿真到真机的训练链路，元点先报量产台数。",
+        "国产算力的卡点从芯片能不能用，转到模型适配与集群规模，份额预测背后是迁移工作量。",
+        "弱信号：编码代理的多角色团队搬到本地设备后，权限边界从云端账号回到个人电脑。"
+      ],
+      "actions": [
+        "评估机器人与智能硬件项目时，先要真实场景的成功率数据，再看基座模型的榜单。",
+        "把模型迁到国产芯片前，先测推理框架与算子支持，别只看份额预测。",
+        "在本地跑编码代理团队前，先划清楚它能读的目录和能调用的工具。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "WEX 与 AWS Professional Services 在 Amazon Bedrock AgentCore 上建成共享的身份感知 MCP 网关，近 6500 名员工与数量渐增的 AI 代理经 Okta 认证访问 Jira、GitHub、Splunk，每次访问都留审计（AWS AI Blog）",
+        "Dropbox 用 AWS Quick 搭了发布准备内容编排平台 LRCOP，把原来 40 小时、跨 20 多个系统汇总发布说明、FAQ 与支持文档的人工流程换成 AI 流水线（AWS AI Blog）",
+        "Amazon Bedrock 推出 Managed Agents for OpenAI 预览版，把 OpenAI 的 Codex 代理循环作为托管能力运行，推理与会话状态留在 Bedrock，工具执行在客户自有算力（AWS AI Blog）",
+        "Anthropic 收紧 Claude Opus 5.6 的零数据保留：即便企业签了 ZDR 协议，提示词与回复默认仍保留 30 天，理由是防范定向越狱、国家级间谍与数据勒索（The Decoder）",
+        "Senpex 在 Amazon Bedrock AgentCore 上搭物流 MCP 服务，调度员用自然语言查实时运营数据，常在 60 秒内返回，司机绩效报告自动生成（AWS AI Blog）"
+      ],
+      "insights": [
+        "代理进企业后，身份、审计与数据留存都回到网关和合同里管，员工与代理共用一套权限比各开账号更可控。",
+        "先回本的是跨系统汇总类流程，Dropbox 换回来的是发布节奏稳定，不只是省了工时。",
+        "模型侧开始用留存数据做安全对抗，企业的零数据保留承诺要重新谈。"
+      ],
+      "actions": [
+        "给代理单独发账号并接入统一身份网关，逐次记录访问对象与操作。",
+        "挑一条跨十几个系统、固定要人天填报的流程做试点，先量一版工时基线。",
+        "把供应商的默认数据留存天数写进采购清单，逐项核对 ZDR 协议的例外条款。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "阿里云发文列出五类能先回本的 AI 视频工作流，并给出按秒预算的投放计划模板与进品牌团队前的评分方法（阿里云）",
+        "阿里发布 Qwen-Image-3.5，称经数百次编辑仍能保留图像细节，最多可合并 10 张参考图，原生输出透明背景（The Decoder）",
+        "B站「AI无限竞技场」发布 2026 AI 测评趋势观察：00 后创作者占比超五成，生活兴趣类测评更受青睐（量子位）",
+        "arXiv 一项受控测量发现，AI 答案引擎从多个来源拼答案时，来源在上下文里的位置会影响它引用哪几条（arXiv cs.CL）"
+      ],
+      "insights": [
+        "视频生成开始按秒计价，能不能批量投放取决于回收周期，画面质量只是门槛。",
+        "多轮编辑能不能保住细节，决定图像模型是生产工具还是灵感玩具。",
+        "弱信号：答案引擎对来源位置敏感，内容优化从堆关键词转到管内容在上下文里的组织方式。"
+      ],
+      "actions": [
+        "用按秒预算模板算清一条视频的生成与重试成本，再决定哪类内容交给 AI。",
+        "需要反复改图的素材，先拿一张图做十轮编辑，看细节稳不稳。",
+        "把核心内容做成标题清晰、要点成表、带 FAQ 的结构化页面，再测它会不会被 AI 答案引用。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "stars": "18K",
+      "track": "AI产业技术",
+      "note": "仓库自述为开源的 CI/CD 可靠性代理，面向持续集成与交付过程中的故障排查。",
+      "why": "流水线失败的重复排查，可以先拿它做小样验证。"
+    },
+    {
+      "repo": "monicahq/monica",
+      "url": "https://github.com/monicahq/monica",
+      "stars": "26K",
+      "track": "企业AI应用",
+      "note": "个人客户关系管理系统，仓库自述同时充当代理的后端，用来记住亲友与业务关系的往来。",
+      "why": "给代理配客户记忆前，可参考它的关系数据模型，再判断自建还是复用。"
+    },
+    {
+      "repo": "museaigen/awesome-muse-prompts",
+      "url": "https://github.com/museaigen/awesome-muse-prompts",
+      "stars": "3K",
+      "track": "内容创作",
+      "note": "收录 Muse 图像与视频模型的提示词汇总，带可视预览、来源与结构化 JSON 数据集。",
+      "why": "做图像或视频生成前可先翻它的案例与提示词，省去自己攒样本。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Five Video Workflows That Pay Back First, and Three That Do Not Yet",
+      "url": "https://www.alibabacloud.com/blog/five-video-workflows-that-pay-back-first-and-three-that-do-not-yet_603945",
+      "source": "阿里云",
+      "reason": "阿里云列出五类能先收回成本的 AI 视频工作流，并点名三类目前还不划算的用法",
+      "why": "要上视频生成，可照这份清单排优先级，避开还没回本的场景。"
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS AI Blog",
+      "reason": "介绍 WEX 如何在 Bedrock AgentCore 上建身份感知的 MCP 网关，让近 6500 名员工与 AI 代理经 Okta 认证访问 Jira、GitHub、Splunk，并逐次审计",
+      "why": "员工与代理共用入口时，可参考它的认证与审计设计。"
+    },
+    {
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "source": "arXiv cs.CL",
+      "reason": "在单一模型上做受控测量，观察 AI 答案引擎拼装多来源答案时，来源落在上下文的哪个位置会影响被引用",
+      "why": "做被 AI 引用的内容优化时，可把它当变量清单，先测位置与顺序的影响。"
+    }
+  ],
+  "consensus": {
+    "text": "AI 投入是否成立，要看它在真实场景里能否交出可计量的结果，演示阶段的分数与画面不再是判据。",
+    "quotes": [
+      "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，称是国内首个「真实场景开箱即用」的产品（量子位）",
+      "Dropbox 用 AWS Quick 搭 LRCOP，把 40 小时、跨 20 多个系统的人工发布准备流程换成 AI 流水线（AWS AI Blog）",
+      "阿里云发文给出 HappyWan 视频按秒预算的投放计划模板，并列出五类先回本的视频工作流（阿里云）"
+    ]
+  },
+  "division": {
+    "text": "分歧在于先把模型能力铺到更多场景，还是先用权限与留存约束把风险关进边界。",
+    "quotes": [
+      "Anthropic 对 Claude Opus 5.6 企业客户默认保留提示词与回复 30 天，即便签有零数据保留协议（The Decoder）",
+      "WEX 用 Amazon Bedrock AgentCore 建身份感知 MCP 网关，近 6500 人经 Okta 认证访问 Jira、GitHub、Splunk，每次访问留审计（AWS AI Blog）",
+      "高德发布具身仿真平台 ABot-Sim 0，称真机补拣货成功率超 90%（量子位）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2026-12-31T07:10"
+}
