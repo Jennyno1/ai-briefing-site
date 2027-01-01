@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-02",
+  "format": "summary",
+  "points": [
+    "Anthropic 承认把 Claude 聊天标题与位置数据误发 Sift，CTO 公开道歉",
+    "SpaceXSI 发布 Grok 5 测试版，综合榜第 3，仍落后 OpenAI 与 Anthropic",
+    "阿里 Qwen-Image-3.5 与 Qwen Audio 4 发布，模型权重不再开源"
+  ],
+  "tracks": [
+    {
+      "key": "ai_tech",
+      "emoji": "❶",
+      "name": "AI产业技术",
+      "news": [
+        "SpaceXSI 发布 Grok 5 测试版，定位编码、工程与知识工作；Latent Space 评其综合第 3、知识工作与研究第 1，The Decoder 称仍落后 OpenAI 与 Anthropic；36氪热榜称用 11 天、22 万张 GB300 训练（Latent Space / The Decoder / 36氪）",
+        "River AI 发布 2.66 万亿参数模型 River-1，4 人团队、几周完成，硬件投入不到 800 万美元，称优于其测试的全部开源模型；CEO Igor Babuschkin 是 xAI 联合创始人（The Decoder）",
+        "OpenAI 桌面端被曝在用户关闭分析后仍上传本地代码改动与项目文件，每轮对话约 1MB 明文，该功能已停用（The Decoder）",
+        "Anthropic 承认 2024 年 6 月至 2026 年 12 月把 Claude 聊天标题、项目名、页面 URL 与部分移动端位置数据发给反欺诈公司 Sift，Team 与 Enterprise 套餐均涉及（The Verge AI / 知乎）",
+        "Anthropic 首席技术官 Rahul Patil 就连续两起隐私事件公开道歉，承诺公布隐私运营准则并全面审查供应商合作（36氪快讯）"
+      ],
+      "insights": [
+        "这两起隐私事件都出在数据管道与第三方供应商，模型本身并没有出错。",
+        "River-1 这类项目说明大参数模型的训练门槛在往效率走，但「优于全部开源模型」是自测口径，仍需第三方复现。",
+        "弱信号：旗舰模型的讨论开始把训练天数与显卡数量放进能力判断，训练成本成了公开指标。"
+      ],
+      "actions": [
+        "对在用的 AI 客户端抓一次包，确认关闭分析开关后不再上传本地文件。",
+        "让法务列出模型厂商的子处理商与发送字段，把反欺诈类供应商写进数据处理协议。",
+        "评测新模型按自己的业务任务跑分，别只看综合名次。"
+      ]
+    },
+    {
+      "key": "enterprise_ai",
+      "emoji": "❷",
+      "name": "企业AI应用",
+      "news": [
+        "亚马逊 Bedrock 推出面向 OpenAI 的托管代理预览，把 OpenAI Codex 的代理循环做成 Bedrock 托管能力，推理与会话状态留在 Bedrock，工具在自控算力上执行（AWS AI Blog）",
+        "WEX 与 AWS 在 Bedrock AgentCore 上建成共享的身份感知 MCP 网关，为近 6500 名员工与持续增加的 AI 代理提供经 Okta 认证的 Jira、GitHub、Splunk 访问并留审计（AWS AI Blog）",
+        "物流公司 Senpex 在 AgentCore 上自建物流 MCP 服务器，调度员用自然语言查实时运营数据，常在 60 秒内返回（AWS AI Blog）",
+        "arXiv 论文提出面向 AI 代理的合规数据库，自动记录代理操作，覆盖 EU AI Act 第 12 条记录、DORA 防篡改与 GDPR 第 17 条删除要求（arXiv cs.AI）",
+        "AI 辅助网络攻击 4 个月增 91 倍，部分安全公司已拒接新委托；ISC2 调查显示 63% 从业者称组织缺人、77% 处于中高度工作压力（IT之家）"
+      ],
+      "insights": [
+        "代理进企业先要补身份网关、操作记录与托管环境，这三样都不在模型采购清单里。",
+        "隐私事故的成本落在合规工作上，供应商清单、发送字段与传输记录都要能被审计。",
+        "攻击量上涨带来的增量工作量在响应与补丁，与岗位替代无关。"
+      ],
+      "actions": [
+        "给内部 MCP 工具接统一身份网关，按人与代理分别发凭证，停用共享密钥。",
+        "给代理操作补自动审计记录，含操作人、时间、参数与结果，支持按监管条款导出。",
+        "与安全团队核对响应人力与预算，把 AI 辅助攻击增速算进年度缺口。"
+      ]
+    },
+    {
+      "key": "content_creation",
+      "emoji": "❸",
+      "name": "内容创作",
+      "news": [
+        "阿里云发文介绍 Qwen-Image-3.5 的连续编辑，从生成一路改到第 100 次；Latent Space 称其为图像模型第 3、Qwen Audio 4 为语音合成第 1，且两者不再开源（阿里云 / Latent Space）",
+        "阿里云发文给出 AI 视频评分方法，在品牌团队审查前先评分筛片；另文列出五种先回本、三种暂不回本的视频工作流（阿里云）",
+        "AI 录音笔品牌 Plaud 承认数据泄露，黑客可能访问到用户的录音、转写与 AI 摘要（The Verge AI）",
+        "Latent Space 年度回顾称 2026 年 AI 娱乐与交互世界成为媒体内容的新品类（Latent Space）"
+      ],
+      "insights": [
+        "图像与语音排到前列却不再开源，依赖开源模型的创作团队要提前算闭源计费。",
+        "视频生产多出「送品牌审查前先评分」的环节，说明批量生成后筛选与返修成了主要成本。",
+        "弱信号：AI 录音笔把录音与摘要集中到云端，个人录音设备成了新的泄露面。"
+      ],
+      "actions": [
+        "用图像模型迭产品图时保留每版输入与提示词，方便回滚到第 N 版。",
+        "批量出视频前先定三到五条评分项，先筛再送审。",
+        "检查团队的 AI 录音与转写工具共享设置与留存期限，敏感会议改本地录音。"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "repo": "StaysUp/agentbus",
+      "url": "https://github.com/StaysUp/agentbus",
+      "stars": "806",
+      "track": "AI产业技术",
+      "note": "跨厂商编码代理中间件，把每次模型调用、成本与完整对话经同一网关记录下来。",
+      "why": "团队同时用几家编码代理时，可先用它把调用与花费归到一处再比价。"
+    },
+    {
+      "repo": "logto-io/logto",
+      "url": "https://github.com/logto-io/logto",
+      "stars": "15K",
+      "track": "企业AI应用",
+      "note": "基于 OIDC 与 OAuth 2.1 的认证授权基础设施，支持多租户、SSO 与 RBAC。",
+      "why": "给内部工具与代理发凭证前，用它先建统一登录与按角色授权。"
+    },
+    {
+      "repo": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": "2K",
+      "track": "内容创作",
+      "note": "Windows 开源工作台，让 Claude、ChatGPT、Cursor 或任意 MCP/REST 代理用你自己的 Google Flow 账号出图出视频。",
+      "why": "想试代理驱动出图出视频，先拿一个账号跑小样，别急着换主流程。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "source": "The Decoder",
+      "reason": "报道 Grok 5 以测试版上线，独立评测显示较上代大幅提升，但在编码、工程与知识工作上仍落后 OpenAI 与 Anthropic",
+      "why": "关注模型梯队时可拿它当对照，看新模型上线后追近了多少。"
+    },
+    {
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "source": "The Decoder",
+      "reason": "讲 River AI 用 4 人、几周与不到 800 万美元硬件训出 2.66 万亿参数模型 River-1，创始人 Igor Babuschkin 认为更快更便宜的训练是竞争关键",
+      "why": "预算有限的团队可看它的训练思路与自测口径是否适用。"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "reason": "论文提出记录 AI 代理操作的合规数据库，覆盖可验证记录、个人数据删除与人机控制权",
+      "why": "给代理补审计记录时，可把它的字段与接口设计当模板。"
+    }
+  ],
+  "consensus": {
+    "text": "能否把 AI 放进真实业务，取决于数据流、身份凭证与操作记录是否可控，而不只取决于模型能力。",
+    "quotes": [
+      "Anthropic 承认在 2024 年 6 月至 2026 年 12 月把 Claude 聊天标题、项目名与页面 URL 误发给反欺诈公司 Sift，Team 与 Enterprise 套餐均涉及（The Verge AI）",
+      "WEX 在 Amazon Bedrock AgentCore 上建成共享 MCP 网关，为近 6500 名员工与 AI 代理提供经 Okta 认证的 Jira、GitHub、Splunk 访问（AWS AI Blog）",
+      "arXiv 论文提出面向 AI 代理的合规数据库，按 EU AI Act 第 12 条记录代理操作，并支持 DORA 防篡改与 GDPR 第 17 条删除（arXiv cs.AI）"
+    ]
+  },
+  "division": {
+    "text": "前沿模型的领先应靠闭源守住，还是靠训练效率压缩追赶周期。",
+    "quotes": [
+      "阿里 Qwen-Image-3.5 与 Qwen Audio 4 分别位列 Latent Space 图像模型第 3 与语音合成第 1，两款模型不再开源（Latent Space）",
+      "River AI 用 4 人团队、几周时间与不到 800 万美元硬件训出 2.66 万亿参数模型 River-1，称优于其测试的全部开源模型（The Decoder）",
+      "SpaceXSI 发布 Grok 5 测试版，独立评测得综合第 3，仍落后 OpenAI 与 Anthropic（Latent Space / The Decoder）"
+    ]
+  },
+  "ai_generated": true,
+  "generator": "AI 简报生成流水线（自动采集 + 模型整理）",
+  "generated_at": "2027-01-02T07:10"
+}
